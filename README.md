@@ -10,15 +10,15 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 
 ## Current status — 22 December 2026
 
-**916 distinct investigations completed across eleven sweeps, with 56 reproducible search scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **Eight potentially novel restoration candidates remain, plus one concrete potential catalogue reconciliation. No novel reading or historical discovery has yet been verified.**
+**1,016 distinct investigations completed across twelve sweeps, with 61 reproducible search scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **Nine potentially novel restoration loci remain, plus one concrete potential catalogue reconciliation. No novel reading or historical discovery has yet been verified.**
 
-The counts represent examined inscriptions, not successful restorations or 916 separate Ithaca inference runs. The initial experiments used the Ithaca interface; subsequent sweeps primarily used reproducible corpus searches, comparison with scholarly editions, and manual/AI-assisted evidence assessment. Known-answer controls, duplicate editions, and extra follow-ups are excluded from the total. The searchable corpus contains 178,551 records; records are not necessarily distinct artifacts, and some include editorial reconstructions.
+The counts represent examined inscriptions, not successful restorations or 1,016 separate Ithaca inference runs. The initial experiments used the Ithaca interface; subsequent sweeps primarily used reproducible corpus searches, comparison with scholarly editions, and manual/AI-assisted evidence assessment. Known-answer controls, duplicate editions, and extra follow-ups are excluded from the total. The searchable corpus contains 178,551 records; records are not necessarily distinct artifacts, and some include editorial reconstructions.
 
 ## Potentially novel contributions — awaiting specialist review
 
 **We have generated plausible candidate readings for real, damaged inscriptions that we have not found stated in the sources examined so far.** These are potentially novel *proposals*, not verified novel discoveries. The prior-publication search is incomplete, especially where the full original commentary or later corpora are unavailable. The searchable transcription alone cannot establish novelty.
 
-Eight particularly concrete candidate loci for specialist assessment are:
+Nine particularly concrete candidate loci for specialist assessment are:
 
 | Proposed contribution | What is new in our investigation | Novelty and verification boundary |
 |---|---|---|
@@ -30,16 +30,17 @@ Eight particularly concrete candidate loci for specialist assessment are:
 | [Athens, Agora XV 21 (AR05)](cases/batch-attic-rosters.md): [Ἀρχέβ]ιος / [Χαρίσ]ιος | Two documented fourth-century men of Lamptrai fit a five-letter gap before ΙΟΣ in a civic list. Archebios is attested in dated Athenian records before and after the estimated date. | Stroud's original 1972 edition and current AIO leave this line unrestored. The complete 2026 Athenian Onomasticon reveals Charisios as a genuine competing candidate, with his contemporaneous Samian cleruchic council service a caveat. Neither reading is established. |
 | [Delphi, FD III.2 170 (DM03)](cases/batch-delphi-manumissions.md): Ἄγω[ν Ἀριστίωνος] | A ten-letter father-name candidate for a witness; two independent documents dated c. 130–129 BC name Agon son of Aristion as a witness under the same priests. | In the older text the missing area could contain a separate witness rather than a patronymic. The 2019/2022 CID V critical edition and stone/squeeze are not checked; no prior proposal ruled out. |
 | [Athens, IG II² 2095 (AE19)](cases/batch-attic-ephebes.md): [Τελεσφόρος] | A wholly lost personal name before the partially preserved father's name Symphoros of Kephisia. A separate roster of AD 169/70 identifies Telesphoros with this father and deme; another matching father/deme supports a possible cohort link. | No physical gap measurement or surviving personal-name letters. A later same-father/deme Philippos is also known. The target is a fragmentary name list, not a securely dated cohort; the linked catalogue and Onomasticon do not supply the proposed name for this line. |
+| [Athens, Theban woman's epitaph, IG II² 8891 (AF15)](cases/batch-attic-funerary-prosopography.md): [Τιμ]άνθα / [Μελ]άνθα | Two conditional three-letter prefixes: the Assos name Timantha is attested as feminine in the third century BCE; a fifth/early-fourth-century BCE Boeotian block at Kreusis prints Melantha, with grammatical interpretation still to be checked. | Ginestí Rosell's 2012 autopsy and photographs (figs. 72–73, inspected) leave the name incomplete; PHI prints three dots but physical width is not established. Longer Kydrantha also exists. No matched person, no new reading established. |
 
 **What would count as a contribution?** A specialist can evaluate these proposals against the original stone, squeeze or photograph, letter placement, dialect and grammar, archaeological context, independent parallels, and all relevant editions. Two separate questions must be answered: (1) is the reconstruction justified by the evidence, and (2) has anyone already published it? A confirmed previously unknown reading or connection could become a new contribution; a confirmed known proposal is a positive methodological check, not novelty. Two focused questions were sent to the relevant editorial teams on 22 December 2026; no independent specialist assessment has yet been received. The source texts and reproducible searches are provided so a reviewer need not rely on an AI prediction.
 
 ## Additional evidence for a published conjecture
 
-**[Locri, SEG 47.1483](cases/batch-italy-sicily-prosopography.md): a rare name on a curse tablet.** D’Amore’s 1997 paper (p. 96, n. 8) questioned whether the proposed M-name [Μ]ελανέα had appropriate historical attestations beyond the material she knew. A separate mid-third-century BCE civic decree from [Kyme, IK 7, line 12](https://epigraphy.packhum.org/text/268277) preserves the relevant name stem in a prytanis’s genitive, Μελάνεο[ς]. This is an independent historical name-form comparator, not a new decipherment or proof of the original nominative, nor evidence of the same person. Whether later scholarship has already compared the two texts remains to be checked. This is separate from the eight potentially novel supplements and the catalogue reconciliation.
+**[Locri, SEG 47.1483](cases/batch-italy-sicily-prosopography.md): a rare name on a curse tablet.** D’Amore’s 1997 paper (p. 96, n. 8) questioned whether the proposed M-name [Μ]ελανέα had appropriate historical attestations beyond the material she knew. A separate mid-third-century BCE civic decree from [Kyme, IK 7, line 12](https://epigraphy.packhum.org/text/268277) preserves the relevant name stem in a prytanis’s genitive, Μελάνεο[ς]. This is an independent historical name-form comparator, not a new decipherment or proof of the original nominative, nor evidence of the same person. The 2010 Oxford LGPN V.A name index explicitly lists Μελανεύς; the full individual entry and whether later scholarship compared the two inscriptions remain to be checked. This is separate from the nine potentially novel loci and the catalogue reconciliation.
 
 ## Catalogue corrections and duplicate records
 
-This is a separate contribution category: correcting scholarly data links and metadata is useful even without deciphering a new letter. One concrete potential reconciliation is ready to raise with the relevant database editors; it is not counted among the eight tentative readings.
+This is a separate contribution category: correcting scholarly data links and metadata is useful even without deciphering a new letter. One concrete potential reconciliation is ready to raise with the relevant database editors; it is not counted among the nine tentative reading loci.
 
 | Case | Evidence and proposed review |
 |---|---|
@@ -120,7 +121,8 @@ This is why a corpus match is only the beginning. The Kos example is particularl
 | Ephesos, Miletos/Didyma, Bithynia, Attic rosters, Argolid/Corinthia/Achaia | 100 | 616 |
 | Smyrna/Erythrai, Delphi manumissions, Pisidia/Pamphylia, Attic ephebes, Kos/Rhodes | 100 | 716 |
 | Egypt/Nubia, Chios/Lesbos/Troas, Cilicia/Cappadocia, Eleusis, Lower Danube | 100 | 816 |
-| Southern Italy/Sicily, Arcadia/Laconia, Pontos/Paphlagonia, Attic votives, Syria/Phoenicia | 100 | **916** |
+| Southern Italy/Sicily, Arcadia/Laconia, Pontos/Paphlagonia, Attic votives, Syria/Phoenicia | 100 | 916 |
+| Cyprus, Crete, Aeolis/Mysia/Pergamon, Attic funerary, Boiotia | 100 | **1,016** |
 
 [Browse all case notes](cases/) · [Reproduce the search tests](scripts/README.md) · [Research protocol](PROTOCOL.md)
 
@@ -334,6 +336,27 @@ All five new scripts reran successfully, including the 2026 Palmyra dataset and 
 - **Athens:** Kalaides of Xypete is independently supported by the matching father and deme, but Paschidis already linked him in 2008. Two possible hoplite-general family leads have unresolved chronological or source problems.
 - **Palmyra:** the new open 2026 dataset ([DOI 10.5281/zenodo.18934260](https://doi.org/10.5281/zenodo.18934260)) helps recover already-published bilingual name readings and suggests two possible family clusters spanning generations. Neither genealogy nor a new supplementation is established.
 - **Delphi follow-up (not counted as a new target):** another decree places Agon son of Aristion and Teison together as councillors; their co-service does not resolve the lost patronymic in FD III.2 170. The printed modern entry is still needed.
+
+### Twelfth research sweep
+
+| Research group | Distinct uncertain targets | Record |
+|---|---:|---|
+| Cyprus | 20 | [Batch notes](cases/batch-cyprus-prosopography.md) |
+| Crete | 20 | [Batch notes](cases/batch-crete-prosopography.md) |
+| Aeolis, Mysia and Pergamon | 20 | [Batch notes](cases/batch-pergamon-mysia-prosopography.md) |
+| Attic funerary prosopography | 20 | [Batch notes](cases/batch-attic-funerary-prosopography.md) |
+| Boiotia | 20 | [Batch notes](cases/batch-boiotia-prosopography.md) |
+| **Twelfth sweep total** | **100** | |
+| **All twelve sweeps** | **1,016** | |
+
+All five new scripts reran successfully. All 100 target IDs are distinct and absent from the preceding committed notes and scripts. One conditional restoration locus added to the review shortlist; no new reading established.
+
+- **Theban epitaph in Athens:** three estimated missing letters before -άνθα; an independently published Assos female name Τιμάνθα fits. Root retrieved Ginestí Rosell's actual 2012 photos, showing upper-left loss and worn inscription, not enough to measure the gap precisely. Further study found a closer Boeotian comparator Μελάνθα on I.Thespies 595, omitted by the PHI exact query and published after the regional name index. Its gender/grammar needs checking; both conditional prefixes remain, with a longer-gap alternative.
+- **Cyprus:** modern IG XV 2.325 revises the Golgoi dedication and uncertain Aphrodite epithet. Kafizin digraphic editions corroborate several established readings. These are source synchronization and verification, not new readings.
+- **Crete:** Hylleis was initially the only exact three-letter tribe-name match at Lato, but the original lacuna is unmeasured; the modern institutional index already considers that possibility and Baldwin Bowsky's 1989 prosopography supports Echanoreis instead. Not promoted.
+- **Pergamon/Mysia:** independently attested priestly father–son pair and architect Nikon suggest constrained leads; exact family generation and identity remain uncertain. Kyme's missing corporate name was proposed previously.
+- **Boiotia:** independent same-city records corroborate Timodamos son of Euthoinos and Epenetos son of Herakon; a modern correction identifies Agrippas as Caesarean. Other family-pair comparisons remain unverified.
+- **Locri follow-up:** directly checked the Oxford LGPN V.A name-index entry, confirming Μελανεύς is indexed in coastal Asia Minor. The person-level record remains inaccessible; no claim that the comparison is novel.
 
 **Leading comparisons from the fourth sweep:**
 

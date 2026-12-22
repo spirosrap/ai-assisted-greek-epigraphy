@@ -1,0 +1,62 @@
+#!/usr/bin/env python3
+"""Constrained PHI comparisons for twenty Boiotian damaged inscriptions."""
+import json,re,sys
+xs=json.load(open(sys.argv[1] if len(sys.argv)>1 else '/tmp/greek-epigraphy-corpus/iphi.json'))
+S='Megaris, Oropia, and Boiotia'
+def norm(t,strict=False):
+ return re.sub(r'\[[^\]]*\]|\([^)]*\)', '#',t) if strict else re.sub(r'[\[\]()]','',t)
+cache=[(x,norm(x['text']),norm(x['text'],True)) for x in xs]
+def check(label,p,region=None,strict=False,limit=30):
+ r=re.compile(p);out=[]
+ for x,inc,exc in cache:
+  if region and x['region_sub']!=region:continue
+  t=exc if strict else inc
+  if (m:=r.search(t)):out.append((x['id'],x['region_sub'],x['date_str'],t[max(0,m.start()-10):m.end()+15]))
+ print(label,p,'bracket-excluded' if strict else 'restored-inclusive',len(out),out[:limit])
+check('314923 Epenetos Herakon',r'επην(?:ε|αι)τ[α-ω]+ ηρακων[α-ω]+')
+check('314923 Ithykleis Orselaos / Timodamos Euthoinos',r'ιθυκλ[α-ω]+ ορσελα[α-ω]+|τιμοδαμ[α-ω]+ ευθοιν[α-ω]+',S)
+check('146603 Dexippos Theokles Epaminondas',r'δεξξ?ιππ[α-ω]+.{0,25}θεοκ[α-ω]+|θεοκ[α-ω]+.{0,30}επαμ[α-ω]+',S)
+check('146603 Trophonios construction formula',r'τρο?φονι[α-ω]+.{0,40}εσδοκ[α-ω]+|εσδοκ[α-ω]+.{0,30}αναλωμα',S)
+check('315234 Mnason gymnasiarch',r'μνασων[α-ω]*.{0,35}γυμνασιαρχ[α-ω]+')
+check('315234 virtue and generosity formula',r'γυμνασιαρχ[α-ω]+ αρετη[α-ω]+ ενεκ[α-ω]+.{0,18}μεγαλοψυχι[α-ω]+',S)
+check('328189 Korbeidas',r'κορβειδ[α-ω]+|κορειδ[α-ω]+',None)
+check('328189 Lysippos Sikyonios',r'λυσιππ[α-ω]+ σικυωνι[α-ω]+.{0,10}εποι{1,2}[ε]?σ[α-ω]+')
+check('315235 Eumaron Berenike',r'ευμαρων[α-ω]+.{0,20}βερενικ[α-ω]+')
+check('315235 Euprax is Kor- family',r'ευπραξιδ[α-ω]+ της κορ[α-ω]+')
+check('147681 Athanias Simalos',r'αθανια[α-ω]*.{0,70}σιμαλ[α-ω]+',S)
+check('147681 sculptor Simalos',r'σιμαλ[α-ω]+ εποιησ[α-ω]+')
+check('145914 Theomnestos Aischrion',r'θεομνηστ[α-ω]+ αισχριων[α-ω]+')
+check('145914 Androkleia Kaphisinos',r'ανδροκλει[α-ω]+ καφισιν[α-ω]+')
+check('147697 Kallineis Lousimachos',r'[α-ω]*νει[ςσ] λουσιμαχ[α-ω]+')
+check('147697 daughters Karais and Melanthis',r'καραιδ[α-ω]+.{0,20}μελανθιδ[α-ω]+')
+check('329296 Antikratinos Po-',r'αντικρατιν[α-ω]+ πο[α-ω]+',S)
+check('329296 men choregos dio dedication',r'ανδρεσσι χοραγεισ[α-ω]+ νικασ[α-ω]+ διωνουσ[α-ω]+',S)
+check('146239 Eukairos Tanagraios',r'ευκαιρ[α-ω]+ ταναγραι[α-ω]+')
+check('146239 Agrippas Kassandreus and Eglektos',r'αγριππα[α-ω]* κασσανδρ[α-ω]+|εγλεκτ[α-ω]+ αθηναι[α-ω]+')
+check('146215 Athanodoros Lousithios',r'αθανοδωρ[α-ω]+ λιουσιθι[α-ω]+')
+check('146215 Sokrateis Eumeilos and Saon',r'σωκρατ[α-ω]+ ευμειλ[α-ω]+|σαων νικομαχ[α-ω]+',S)
+check('147686 Philokles father Akraiphian',r'φιλοκλε[α-ω]+ ακραιφι[α-ω]+')
+check('147686 agon herald trumpet and epic',r'σαλπι[α-ω]+.{0,120}επικο[α-ω]+ ποιητ[α-ω]+',S)
+check('314896 Eukrates Seleukeus',r'ευκρατ[α-ω]+.{0,30}σελευκ[α-ω]+')
+check('314896 six-letter -kleios genitive',r'\b[α-ω]{3}κλι[ε]?[ο]ς\b',S,True)
+check('145933 -sikleidas Seipompos',r'[α-ω]*σικλειδ[α-ω]+ σειπομπ[α-ω]+',S)
+check('145933 Samolas Mnasimachos Xenokles Soixippos',r'σαμολ[α-ω]+ μνασιμαχ[α-ω]+|ξενοκλ[α-ω]+ σοιξιππ[α-ω]+')
+check('146223 Xenoklias Arkesilaos and Heiron',r'ξενοκλι[α-ω]+ αρκεσιλα[α-ω]+|ειρων[α-ω]+ ξεναρτιχ[α-ω]+',S)
+check('146223 Archedamos Epicharinos',r'αρχεδαμ[α-ω]+ επιχαριν[α-ω]+')
+check('327103 Paellias archon',r'αρχοντος παελλι[α-ω]+|παελλι[α-ω]+ αρχοντος',S)
+check('327103 Pouthodoros Thiotelis',r'πουθοδωρ[α-ω]+.{0,10}θιοτελι[α-ω]+',S)
+check('145925 Mnasippos Mnasistratos',r'μνασιππ[α-ω]+ μνασιστρ[α-ω]+')
+check('145925 -omachos Deinios',r'[α-ω]*ομαχ[α-ω]+ δεινιη[α-ω]+',S)
+check('146815 Hermas son Neikanor',r'ερμα[α-ω]* νεικανορ[α-ω]+')
+check('146815 Paramonos Sosous tactical list',r'παραμον[α-ω]+ σωσου',S)
+check('326963 Anthippidas archon',r'ανθιππιδ[α-ω]+ αρχοντ[α-ω]+|αρχοντος ανθιππιδ[α-ω]+',S)
+check('326963 Epikoudis Phenomachos',r'επικουδι[α-ω]+ φηνομαχ[α-ω]+',S)
+check('146829 Dionysodora Mnasilaos',r'διωνου?σοδωρ[α-ω]+ μνασιλα[α-ω]+')
+check('146829 Damatrichos father and son',r'δαματριχ[α-ω]+(?: του)? δαματριχ[α-ω]+')
+check('328189 Lysippos variant spelling',r'λυσιππ[α-ω]+ σικυωνι[α-ω]+.{0,15}επο[ιη]+σ[α-ω]+')
+check('315235 Kor- -anou fits missing six-seven',r'\bκορ[α-ω]{6,7}ανου\b',None,True)
+check('329296 Antikratinos independent personal name',r'\bαντικρατιν[α-ω]+\b',None,True)
+check('146603 Dexippos variant dialect',r'\bδεξξ?ιππ[α-ω]+\b',S,True)
+check('146239 corrected Kaisareus',r'αγριππα[α-ω]* καισαρ[α-ω]+',None)
+check('314896 genitive dialect strict three letters',r'\b[α-ω]{3}κλι(?:ει|ε|ι)?ος\b',S,True)
+check('314923 heading fifth approach',r'πεμπτα[α-ω]* εφοδω απο σ[α-ω]+',S,True)
