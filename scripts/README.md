@@ -170,3 +170,31 @@ python3 scripts/batch_boiotia_prosopography.py data/iphi.json
 ```
 
 All five scripts independently reran successfully, using the same pinned corpus and, for the Attic batch, the 20260803 Onomasticon snapshot. All 100 target IDs are distinct and absent from prior committed case notes and scripts. The source-edition and photo checks, including independent alternatives to corpus-only results, are detailed in the case files.
+
+
+## Thirteenth sweep (200 targets)
+
+```sh
+python3 scripts/batch_attic_civic_prosopography.py data/onomasticon_current.json data/iphi.json
+python3 scripts/batch_attic_associations_prosopography.py data/onomasticon_current.json data/iphi.json
+python3 scripts/batch_delphi_civic_prosopography.py data/iphi.json
+python3 scripts/batch_olympia_epidauros_prosopography.py data/iphi.json
+python3 scripts/batch_rhodes_dodecanese_prosopography.py data/iphi.json --context
+python3 scripts/batch_euboea_prosopography.py data/iphi.json --context
+python3 scripts/batch_phrygia_prosopography.py data/iphi.json
+python3 scripts/batch_lycia_pamphylia_prosopography.py data/iphi.json
+python3 scripts/batch_macedonia_prosopography.py data/iphi.json
+python3 scripts/batch_thessaly_prosopography.py data/iphi.json
+```
+
+Ten scripts, each documenting twenty distinct target records. Attic scripts use the 20260803 Onomasticon snapshot. All 200 targets are unique, in the pinned PHI corpus, and absent from the previous committed case notes and scripts.
+
+### Independent name-form sensitivity checks (no additional targets)
+
+Download the public LGPN-Ling taxonomy from [its source](https://lgpn-ling.huma-num.fr/exist/rest/db/apps/lgpn-ling-data/data/taxonomies/names.xml) and verify the snapshot, SHA-256 `abd2bbb1d60460a6708b690f04cde800bb42f3a44492fb78f17e846185abf66e`:
+
+```sh
+python3 scripts/lgpn_ling_nameform_checks.py data/names.xml
+```
+
+See [the cross-check](../cases/lgpn-ling-nameform-cross-check.md) for what the taxonomy does and does not establish. The XML is not redistributed.

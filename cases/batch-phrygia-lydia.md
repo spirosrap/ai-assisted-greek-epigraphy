@@ -68,3 +68,8 @@ Twenty attempts, not twenty decipherments. PL17 is the highest-priority exact-sh
 ### Eighth-sweep follow-up: Hypaipa original edition access
 
 The publisher's [electronic chapter catalogue](https://www.austriaca.at/3531-9inhalt) links chapter XXVI (pp. 123–132), the index, and plates for Herrmann–Malay (2007), no. 101. The chapter link returns an institutional/login dialog rather than readable PDF. The freely available critical article by Marijana Ricl, [*Epigraphica Anatolica* 44 (2011), 143–152](https://ifa.phil-fak.uni-koeln.de/fileadmin/IfA/EpiAna_pdfs/044143.pdf), discusses ten entries in the corpus but does not address no. 101. No new evidence supporting or rejecting our proposed Ὀν[ησιφό]ρῳ emerged from these sources; the exact primary commentary and plate are still required.
+
+
+### Thirteenth-sweep independent taxonomy check
+
+The [LGPN-Ling cross-check](lgpn-ling-nameform-cross-check.md) matches eleven nominative forms compatible with the exact five missing letters before the dotted rho, not just the four inflected dative forms returned by PHI. These include Onesidoros, Onymandros, Onēsandros and other candidates; period and geography still need filtering. Onesiphoros remains especially plausible in the regional dative comparanda and the neighboring foster-child name, but is not exhaustive or unique. The 2007 primary plate remains uninspected.

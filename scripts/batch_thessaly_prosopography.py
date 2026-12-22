@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""Constrained PHI comparisons for twenty Thessaly damaged inscriptions."""
+import json,re,sys
+xs=json.load(open(sys.argv[1] if len(sys.argv)>1 else '/tmp/greek-epigraphy-corpus/iphi.json'))
+S='Thessaly'
+def norm(t,strict=False):
+ return re.sub(r'\[[^\]]*\]|\([^)]*\)', '#',t) if strict else re.sub(r'[\[\]()]','',t)
+cache=[(x,norm(x['text']),norm(x['text'],True)) for x in xs]
+def check(label,p,region=None,strict=False,limit=30):
+ r=re.compile(p);out=[]
+ for x,inc,exc in cache:
+  if region and x['region_sub']!=region:continue
+  t=exc if strict else inc
+  if (m:=r.search(t)):out.append((x['id'],x['region_sub'],x['date_str'],t[max(0,m.start()-10):m.end()+15]))
+ print(label,p,'bracket-excluded' if strict else 'restored-inclusive',len(out),out[:limit])
+check("149120 pair 1",'ιερητευσ[α-ω]+.{0,20}αρτεμιδι ιωλκιαι',S)
+check("149120 pair 2",'μενανδρ[α-ω]+.{0,20}ιερητευσ[α-ω]+',S)
+check("149108 pair 1",'ητραδωρ[α-ω]+ ευμαρ[α-ω]+',S)
+check("149108 pair 2",'στρατηγουντος μαρκου ουλπι[α-ω]+',S)
+check("148160 pair 1",'ιουλι[α-ω]+ αρμοφιλ[α-ω]+',S)
+check("148160 pair 2",'ευρυδαμαντ[α-ω]+ φοιβ[α-ω]+',S)
+check("193942 pair 1",'αντιμαχ[α-ω]+ φιλινι[α-ω]+',S)
+check("193942 pair 2",'κριτοδημ[α-ω]+ ξανθ[α-ω]+',S)
+check("193771 pair 1",'ξεναρχ[α-ω]+ ιππαρχ[α-ω]+',S)
+check("193771 pair 2",'κονδαι[α-ω]+ προξεν[α-ω]+',S)
+check("296909 pair 1",'τιτ[α-ω]+ κοιγτι[α-ω]+',S)
+check("296909 pair 2",'μητροπολιτων τοις ταγοις',S)
+check("148229 pair 1",'ασκληπιοδωρ[α-ω]+ απολλοδωρ[α-ω]+',S)
+check("148229 pair 2",'απολλοδωρ[α-ω]+ ασκληπιοδωρ[α-ω]+',S)
+check("147867 pair 1",'αντανδρ[α-ω]+ ολυμπιχ[α-ω]+',S)
+check("147867 pair 2",'κασσι[α-ω]+ επαφρ[α-ω]+',S)
+check("193820 pair 1",'[α-ω]+τλ[α-ω]+ετου κραννω[α-ω]+',S)
+check("193820 pair 2",'κραννω[α-ω]+ γοννη ειναι',S)
+check("193997 pair 1",'δαμοκρατ[α-ω]+.{0,30}αριστοκρατ[α-ω]+',S)
+check("193997 pair 2",'δυσμενεων ανδρων',S)
+check("207424 pair 1",'δημοκρατ[α-ω]+ του νικοβουλ[α-ω]+',S)
+check("207424 pair 2",'ανασω απηλευθερωμενη',S)
+check("207381 pair 1",'αιλι[α-ω]+ αντιγεν[α-ω]+',S)
+check("207381 pair 2",'θαλλ[α-ω]+ υπο ευρυδαμαντ[α-ω]+',S)
+check("148384 pair 1",'αρμοδι[α-ω]+ ευδαμει[α-ω]+',S)
+check("148384 pair 2",'ατθονειτ[α-ω]+ ειθιδαι[α-ω]+',S)
+check("296118 pair 1",'στρατηγουντος δικαιοκρατ[α-ω]+',S)
+check("296118 pair 2",'κλειταγορ[α-ω]+.{0,40}χαριλα[α-ω]+',S)
+check("148232 pair 1",'θοινιστ[α-ω]+ και ερμιον[α-ω]+',S)
+check("148232 pair 2",'εισιδοτ[α-ω]+.{0,70}θοινιστ[α-ω]+',S)
+check("297415 pair 1",'φιλολα[α-ω]+ λιοντομεν[α-ω]+',S)
+check("297415 pair 2",'σουσιβι[α-ω]+ αριστομεδοντ[α-ω]+',S)
+check("148434 pair 1",'αριστονικ[α-ω]+ ευαμερι[α-ω]+',S)
+check("148434 pair 2",'λακεδαιμονιων εφορ[α-ω]+',S)
+check("147934 pair 1",'επιγεν[α-ω]+ απο μοντ[α-ω]+',S)
+check("147934 pair 2",'παρμενιων απο φιλων[α-ω]+',S)
+check("207211 pair 1",'φιλοξεν[α-ω]+ του ευδημ[α-ω]+',S)
+check("207211 pair 2",'στρατηγουντος [δ0]αμων[α-ω]+',S)
+check("207239 pair 1",'αρυββ[α-ω]+ νικομαχ[α-ω]+',S)
+check("207239 pair 2",'αριστον[α-ω]+ αρυββ[α-ω]+',S)
+check('149120 alternative Nikandros priestess',r'νικανδρ[α-ω]+.{0,15}ιερητευσ[α-ω]+',S)
+check('148160 candidate treasurer genitive Neikostratos',r'ταμιευοντος (?:της πολεως )?νεικοστρατ[α-ω]+',S)
+check('147867 corrected Aristandros',r'αριστανδρ[α-ω]+ ολυμπιχ[α-ω]+',S)
+check('193771 intact Xenarchos pair',r'ξεναρχ[α-ω]+ ιππαρχ[α-ω]+',S,True)
+check('193820 name ending -l-etou',r'\b[α-ω]*τλ[α-ω]ετου\b',S,True)
+check('148384 Eudameios two children',r'[α-ω]*ορκει[ςσ] ευδαμει[α-ω]+ αρμοδιος ευδαμει[α-ω]+',S)
+check('297415 Epikrateis patronymic Ap-',r'επικρατεις α[α-ω]+ειος',S)
+check('207239 -gon Pausaniou',r'\b[α-ω]*γων παυσανιου\b',S,True)

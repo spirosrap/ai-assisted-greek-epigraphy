@@ -10,9 +10,11 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 
 ## Current status — 22 December 2026
 
-**1,016 distinct investigations completed across twelve sweeps, with 61 reproducible search scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **Nine potentially novel restoration loci remain, plus one concrete potential catalogue reconciliation. No novel reading or historical discovery has yet been verified.**
+**1,216 distinct investigations completed across thirteen sweeps, with 72 reproducible search and cross-check scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **Nine potentially novel restoration loci remain, plus one concrete potential catalogue reconciliation. No novel reading or historical discovery has yet been verified.**
 
-The counts represent examined inscriptions, not successful restorations or 1,016 separate Ithaca inference runs. The initial experiments used the Ithaca interface; subsequent sweeps primarily used reproducible corpus searches, comparison with scholarly editions, and manual/AI-assisted evidence assessment. Known-answer controls, duplicate editions, and extra follow-ups are excluded from the total. The searchable corpus contains 178,551 records; records are not necessarily distinct artifacts, and some include editorial reconstructions.
+The counts represent examined inscriptions, not successful restorations or 1,216 separate Ithaca inference runs. The initial experiments used the Ithaca interface; subsequent sweeps primarily used reproducible corpus searches, comparison with scholarly editions, and manual/AI-assisted evidence assessment. Known-answer controls, duplicate editions, and extra follow-ups are excluded from the total. The searchable corpus contains 178,551 records; records are not necessarily distinct artifacts, and some include editorial reconstructions.
+
+**Latest 200-case sweep:** a rare Rhodian double patronymic, a possible Attic–Delian person match, and independent support for an old Phrygian spouse-name conjecture are documented as comparison leads, not new readings. A new [Oxford LGPN-Ling name-form cross-check](cases/lgpn-ling-nameform-cross-check.md) tests earlier candidates against 39,739 taxonomy entries; it exposes additional alternatives and checks apparent corpus singleton results. The main shortlist remains nine loci. See the [thirteenth sweep](#thirteenth-research-sweep) for all 200 cases and outcomes.
 
 ## Potentially novel contributions — awaiting specialist review
 
@@ -22,7 +24,7 @@ Nine particularly concrete candidate loci for specialist assessment are:
 
 | Proposed contribution | What is new in our investigation | Novelty and verification boundary |
 |---|---|---|
-| [Hypaipa, SEG 57.1168](cases/batch-phrygia-lydia.md): Ὀν[ησιφό]ρῳ | A five-letter supplement for a foster child's damaged name, with two matching regional attestations of the name. | No exact proposal located in the checked sources; the 2007 chapter is identified but access is gated, and the plate has not been inspected. Other exact-length names exist. |
+| [Hypaipa, SEG 57.1168](cases/batch-phrygia-lydia.md): Ὀν[ησιφό]ρῳ | A five-letter supplement for a foster child's damaged name, with two matching regional attestations of the name. | No exact proposal located in the checked sources; the 2007 chapter is identified but access is gated, and the plate has not been inspected. The LGPN-Ling name taxonomy independently supplies eleven matching nominative forms, subject to inflection/date/geography; it is not person-level evidence. |
 | [Stratos, IG IX.1² 2:393](cases/batch-western-mainland.md): Φοι[τιανός] | An ethnic designation with two regional comparanda fitting the estimated gap. | The original printed apparatus inspected leaves it incomplete and debates the person's role. An exhaustive later-literature check and physical verification are lacking. |
 | [Iasos, I.Iasos 217](cases/batch-caria.md): Κρυασσεύς / Μυλασσεύς | A constrained shortlist of regional ethnics for a donor whose origin is missing. | Crowther's catalogue leaves the donor unidentified. Neither candidate is unique; the first edition's photograph must be inspected and earlier/later proposals checked. |
 | [Delos, ID 1442](cases/batch-delos.md): Κτησίππου | A proposed donor-name supplement based on the same gift sequence in two later inventories. | Bruneau (1970) and Van Straten (1981) already identified the objects across the inventories. Bruneau names Ktesippos from ID 1444, not the specific supplement in ID 1442; the 1935 apparatus and later RICIS 202/0428 commentary have not been checked. The archival photograph did not settle the reading. |
@@ -60,7 +62,7 @@ Ordered by the strength and specificity of the available evidence and the practi
 | Priority / inscription | Candidate | Why it is interesting | What remains to check |
 |---|---|---|---|
 | **1. [Delos, ID 1442 (DE04)](cases/batch-delos.md)** | **Κτησίππου** (Ktesippos), donor of votive eyes | Two later inventories preserve the same donor in the same unusually specific sequence of gifts. | Van Straten already linked the objects in 1981. The [EFA archival photograph](https://archimage.efa.gr/?r=fiche_publique&id=1135555) has now been inspected at full resolution, but its crowded, weathered lines could not be securely registered to the exact lacuna. Check the 1935 apparatus and gap; registers may share a source. |
-| **2. [Hypaipa, SEG 57.1168 (PL17)](cases/batch-phrygia-lydia.md)** | **Ὀν[ησιφό]ρῳ** (Onesiphoros), foster child | Fits the five missing letters; both exact Lydian name matches have this form. The neighbouring name Elpidephoros lends a suggestive thematic parallel. | Other names fit the letters. Inspect Herrmann–Malay 2007, no. 101, including its original photograph and commentary. |
+| **2. [Hypaipa, SEG 57.1168 (PL17)](cases/batch-phrygia-lydia.md)** | **Ὀν[ησιφό]ρῳ** (Onesiphoros), foster child | Fits the five missing letters; both exact Lydian name matches have this form. The neighbouring name Elpidephoros lends a suggestive thematic parallel. | Eleven matching name forms in the [LGPN-Ling sensitivity check](cases/lgpn-ling-nameform-cross-check.md) make lexical uniqueness untenable. Inspect Herrmann–Malay 2007, no. 101, including its original photograph and commentary. |
 | **3. [Olympia, IvO 112 (O05)](cases/batch-olympia.md)** | **Εὔπορος Διός**, sacred flute player | Two lists give the same two preceding flute players followed by Euporos son of Dios; IvO 110 preserves the three names. | The [original 1896 facsimile and commentary](https://api.onb.ac.at/iiif/image/v3/131FB500/uk4nGb4ncnBE1Qvd/full/max/0/default.jpg) have now been inspected: 107 and 110 were already the editors’ basis for the reconstructed roster. No next-line letters can support the specific name. Lower priority; possible extrapolation, not a decipherment. |
 | **4. [Iasos, I.Iasos 217 (CA07)](cases/batch-caria.md)** | **Κρυασσεύς** or **Μυλασσεύς**, donor's place of origin | Both fit the approximate five-letter gap before -σεύς; regional examples support each. Another donor on the same block has the shorter Μυλασεύς spelling. | Inspect the original photo (ASAA 45–46, 1967–68, fig. 45, p. 476) and compare the lettering. Migeotte (1993) locates the entry at the lower right of the block and cautions about its date; the gap length and locality alone cannot choose. |
 | **5. [Balboura, SEG 28.1217](cases/batch-lycia-pamphylia.md)** | **Στέφανος**, unnamed benefactor | A distinct local dedication by Stephanos names the same unusually specific wife, Ammia alias Tertia, daughter of Hermaios, in an imperial priesthood context. | Read the 1978 publication and check the damaged head. The connection may already be known; no physical reading is established. |
@@ -122,7 +124,8 @@ This is why a corpus match is only the beginning. The Kos example is particularl
 | Smyrna/Erythrai, Delphi manumissions, Pisidia/Pamphylia, Attic ephebes, Kos/Rhodes | 100 | 716 |
 | Egypt/Nubia, Chios/Lesbos/Troas, Cilicia/Cappadocia, Eleusis, Lower Danube | 100 | 816 |
 | Southern Italy/Sicily, Arcadia/Laconia, Pontos/Paphlagonia, Attic votives, Syria/Phoenicia | 100 | 916 |
-| Cyprus, Crete, Aeolis/Mysia/Pergamon, Attic funerary, Boiotia | 100 | **1,016** |
+| Cyprus, Crete, Aeolis/Mysia/Pergamon, Attic funerary, Boiotia | 100 | 1,016 |
+| Attic civic and associations, Delphi, Olympia/Epidauros, Rhodes, Euboea, Phrygia, Lycia/Pamphylia, Macedonia, Thessaly | 200 | **1,216** |
 
 [Browse all case notes](cases/) · [Reproduce the search tests](scripts/README.md) · [Research protocol](PROTOCOL.md)
 
@@ -358,6 +361,35 @@ All five new scripts reran successfully. All 100 target IDs are distinct and abs
 - **Boiotia:** independent same-city records corroborate Timodamos son of Euthoinos and Epenetos son of Herakon; a modern correction identifies Agrippas as Caesarean. Other family-pair comparisons remain unverified.
 - **Locri follow-up:** directly checked the Oxford LGPN V.A name-index entry, confirming Μελανεύς is indexed in coastal Asia Minor. The person-level record remains inaccessible; no claim that the comparison is novel.
 
+### Thirteenth research sweep
+
+| Research group | Distinct uncertain targets | Record |
+|---|---:|---|
+| Attic civic records | 20 | [Batch notes](cases/batch-attic-civic-prosopography.md) |
+| Attic association and financial records | 20 | [Batch notes](cases/batch-attic-associations-prosopography.md) |
+| Delphi civic decrees and official lists | 20 | [Batch notes](cases/batch-delphi-civic-prosopography.md) |
+| Olympia and Epidauros | 20 | [Batch notes](cases/batch-olympia-epidauros-prosopography.md) |
+| Rhodes and southern Dodecanese | 20 | [Batch notes](cases/batch-rhodes-dodecanese-prosopography.md) |
+| Euboea | 20 | [Batch notes](cases/batch-euboea-prosopography.md) |
+| Phrygia | 20 | [Batch notes](cases/batch-phrygia-prosopography.md) |
+| Lycia and Pamphylia | 20 | [Batch notes](cases/batch-lycia-pamphylia-prosopography.md) |
+| Macedonia | 20 | [Batch notes](cases/batch-macedonia-prosopography.md) |
+| Thessaly | 20 | [Batch notes](cases/batch-thessaly-prosopography.md) |
+| **Thirteenth sweep total** | **200** | |
+| **All thirteen sweeps** | **1,216** | |
+
+The 200 target identifiers were checked for uniqueness, corpus membership, and absence from the preceding committed notes and scripts. Ten separate search scripts support these investigations. The name-taxonomy cross-check and three further source follow-ups on earlier loci are not extra targets. The selected records contain missing or uncertain text, and individual notes distinguish duplicate editions, conjectures and independent comparanda.
+
+- **Attic associations, IG II² 2453 (AA01):** a lost personal name before the patronymic Diognetos of Rhamnous may be Diogeiton, independently documented in the Athenian Onomasticon and ID 1505 on Delos. The index and corpus date that comparator slightly differently (147/6 versus 146/5 or 145/4 BCE). The target’s broad late-second-century dating and entirely absent personal name prevent an identification. A secondary follow-up, not a new restoration locus.
+- **Rhodes, PHI 138652 and 190458:** the uncommon double father/adoptive-father pairing of Samiades and Sosigenes recurs in a family dedication and naval list; the naval entry actually preserves only the beginnings of the two names, not the patronymic or adoption formula. The apparent match could reflect a previously supplied reading based on the family text, so the 1932 edition and 1933 correction must be checked before claiming independence.
+- **Phrygia, PHI 270933:** an alternate transcription (270932) conjectures a wife named Meltine. A separate monument, SEG 28.1127 (271405), records Aurelius Zenodotos and wife Meltine; MAMA XI P172 confirms the distinct monument. This corroborates the *previously proposed* name, not the same couple or the damaged text. Competing readings, other bearers and physical fit remain unresolved.
+- **Delphi, PHI 238013:** the name Philutas is no new comparative finding: Bousquet and Daux discussed the Pellanian comparator in 1940/1, and Bousquet’s 1977 correction on p. 462 explicitly reads Philuta rather than Archyta in FD III.4 403 VIII. The original paper and the later printed correction were checked. No new reading in the target.
+- **Euboea, Macedonia, Thessaly:** Cairns’s previously published fragment join recovers names in an older Euboean text; independent deeds corroborate Olynthian names; later editions correct name readings and dates at Hypata and Atrax. Chronologically incompatible matches were rejected rather than promoted.
+- **Lycia/Pamphylia, Attic civic, Olympia/Epidauros:** additional precise institutional, athletic, family and roster parallels include already published identifications and plausible alternatives; missing letters and uncertain dates were not converted into asserted readings.
+- **Earlier-candidate recheck:** [LGPN-Ling taxonomy](cases/lgpn-ling-nameform-cross-check.md) gives eleven matching nominative patterns for Hypaipa (instead of the much smaller exact inflected-text shortlist); Kallilaos is the sole matching nine-letter headword for Samos under the assumed pattern. The taxonomy is not exhaustive and does not establish identities, region, or editorial independence. The Theban and Tegean alternatives remain open, and the 2017 Stratos study does not settle the damaged ethnic.
+
+No new high-priority candidate is added merely because a name matches; nine potentially novel loci and the separate catalogue reconciliation remain under review.
+
 **Leading comparisons from the fourth sweep:**
 
 - **Iasos, I.Iasos 217:** two regional place-of-origin names (ethnics), Κρυασσεύς and Μυλασσεύς, fit a five-letter estimated gap preceding preserved -σεύς; neither can be assigned to the donor without additional evidence. Crowther's published catalogue also leaves this ethnic incomplete.
@@ -420,6 +452,7 @@ See [research protocol](PROTOCOL.md) and [reproducible corpus search](scripts/RE
 - [I.PHI processed corpus project](https://github.com/sommerschield/iphi).
 - [Packard Humanities Institute Greek Inscriptions](https://epigraphy.packhum.org/).
 - [Attic Inscriptions Online](https://www.atticinscriptions.com/).
+- [Oxford Lexicon of Greek Personal Names, LGPN-Ling](https://www.lgpn.ox.ac.uk/lgpn-ling) (name-form taxonomy; not a person-level identification source).
 - [Krateros at the Institute for Advanced Study](https://albert.ias.edu/communities/d0bded61-66b7-4f14-aa5d-ba45d9dcf31a).
 
-Individual editions and figures are credited on the case pages. This repository contains original exploratory notes and search scripts, limited cited excerpts and query strings, and links to source editions; it does not redistribute the I.PHI or Onomasticon datasets, Ithaca model weights, or source photographs and scans. The I.PHI processing code is Apache-2.0 licensed; that does not automatically grant rights over underlying third-party editions or images. Consult each source’s usage terms before redistributing those materials. AI assisted the search, experiment design and documentation. This is independent work, not an official project of the source institutions. The findings remain subject to checking by specialists.
+Individual editions and figures are credited on the case pages. This repository contains original exploratory notes and search scripts, limited cited excerpts and query strings, and links to source editions; it does not redistribute the I.PHI, Onomasticon or LGPN-Ling datasets, Ithaca model weights, or source photographs and scans. The I.PHI processing code is Apache-2.0 licensed; that does not automatically grant rights over underlying third-party editions or images. Consult each source’s usage terms before redistributing those materials. AI assisted the search, experiment design and documentation. This is independent work, not an official project of the source institutions. The findings remain subject to checking by specialists.

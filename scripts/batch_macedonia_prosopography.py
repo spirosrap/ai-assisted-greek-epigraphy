@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""Constrained PHI comparisons for twenty Macedonia damaged inscriptions."""
+import json,re,sys
+xs=json.load(open(sys.argv[1] if len(sys.argv)>1 else '/tmp/greek-epigraphy-corpus/iphi.json'))
+S='Macedonia'
+def norm(t,strict=False):
+ return re.sub(r'\[[^\]]*\]|\([^)]*\)', '#',t) if strict else re.sub(r'[\[\]()]','',t)
+cache=[(x,norm(x['text']),norm(x['text'],True)) for x in xs]
+def check(label,p,region=None,strict=False,limit=30):
+ r=re.compile(p);out=[]
+ for x,inc,exc in cache:
+  if region and x['region_sub']!=region:continue
+  t=exc if strict else inc
+  if (m:=r.search(t)):out.append((x['id'],x['region_sub'],x['date_str'],t[max(0,m.start()-10):m.end()+15]))
+ print(label,p,'bracket-excluded' if strict else 'restored-inclusive',len(out),out[:limit])
+check("150673 pair 1",'κανεινι[α-ω]+ ρεβιλ[α-ω]+',S)
+check("150673 pair 2",'στηλην απεναντι το[υ]? βουλευτηριου',S)
+check("138281 pair 1",'ποντι[α-ω]+ αυρηλι[α-ω]+ θεοτειμ[α-ω]+',S)
+check("138281 pair 2",'αυρηλι[α-ω]+ ατελαι[α-ω]+ φουσκιαν[α-ω]+',S)
+check("152138 pair 1",'σωλην[α-ω]+.{0,90}νεικοπολειτ[α-ω]+',S)
+check("152138 pair 2",'γρατου και σελευκου',S)
+check("312567 pair 1",'φλαουι[α-ω]+ φιλιππ?[α-ω]+.{0,50}αρχιερε[α-ω]+',S)
+check("312567 pair 2",'εορδαι[α-ω]+ η βουλη',S)
+check("152307 pair 1",'παπι[α-ω]+ θαυμαστ[α-ω]+',S)
+check("152307 pair 2",'ευγενειδ[α-ω]+.{0,90}παραμον[α-ω]+',S)
+check("150048 pair 1",'ιουλι[α-ω]+ ζωσιμ[α-ω]+.{0,24}κληρονομ[α-ω]+',S)
+check("150048 pair 2",'ουετραν[α-ω]+ λεγιωνος η σεβαστης',S)
+check("138269 pair 1",'νεικανδρ[α-ω]+ ωφελιων[α-ω]+',S)
+check("138269 pair 2",'εορδαι[α-ω]+ κραννεστ[α-ω]+',S)
+check("152267 pair 1",'αυρηλιαν[α-ω]+ αμυντιαν[α-ω]+',S)
+check("152267 pair 2",'θεοφιλ[α-ω]+.{0,110}εχαρισ[α-ω]+',S)
+check("151752 pair 1",'αντιδοτ[α-ω]+ [π0]ολυκλε[α-ω]+',S)
+check("151752 pair 2",'ιερε[α-ω]+ αντιδοτ[α-ω]+',S)
+check("152532 pair 1",'καλλιππιδ[α-ω]+ μενεκλ[α-ω]+',S)
+check("152532 pair 2",'επιθερσ[α-ω]+.{0,70}ιππαρχ[α-ω]+',S)
+check("152524 pair 1",'ιγιε[α-ω]+.{0,20}επριατ[α-ω]+',S)
+check("152524 pair 2",'τεισων[α-ω]+ επι [ε]?πιστατ[α-ω]+ σπαργ[α-ω]+',S)
+check("152525 pair 1",'σπαργε[α-ω]+ επιστατ[α-ω]+',S)
+check("152525 pair 2",'ιερε[α-ω]+.{0,25}ανδρων[α-ω]+',S)
+check("151979 pair 1",'απο ταβουλαριων',S)
+check("151979 pair 2",'αυ[ρ]? σεββ[α-ω]*',S)
+check("137418 pair 1",'φουλβ[α-ω]+ αυι[α-ω]+ αυρηλ[α-ω]+',S)
+check("137418 pair 2",'αιλ[α-ω]+ νικι[α-ω]*.{0,20}βασσ[α-ω]+',S)
+check("150509 pair 1",'κλωδιαν[α-ω]+.{0,60}επιτροπ[α-ω]+',S)
+check("150509 pair 2",'μουσειω σειτουμεν[α-ω]+',S)
+check("152493 pair 1",'αμμωνι[α-ω]+ αλεξανδρ[α-ω]+',S)
+check("152493 pair 2",'ιερε[α-ω]+ αντιλεοντ[α-ω]+',S)
+check("152242 pair 1",'αιλι[α-ω]+ ορεστ[α-ω]+',S)
+check("152242 pair 2",'κομινι[α-ω]+ ιερωνυμ[α-ω]+',S)
+check("137586 pair 1",'φλαβι[α-ω]+ βιλισαρι[α-ω]+',S)
+check("137586 pair 2",'νοεμβριου κα ημερα δ',S)
+check("150695 pair 1",'ασκληπιοδωρ[α-ω]+ μαξιμ[α-ω]+',S)
+check("150695 pair 2",'μαντω.{0,30}ζωντες',S)
+check("151195 pair 1",'ποσειδωνι[α-ω]+ ουετραν[α-ω]+',S)
+check("151195 pair 2",'βενεφικιαρ[α-ω]+.{0,80}μαρκελλειν[α-ω]+',S)
+check('151752 priest intact',r'αντιδοτ[α-ω]+ πολυκλε[α-ω]+',S,True)
+check('152532 priest intact',r'καλλιππιδ[α-ω]+ μενεκλ[α-ω]+',S,True)
+check('152267 epimeletes and priest',r'αυρηλιαν[α-ω]+ αμυντιαν[α-ω]+.{0,70}ιερε[α-ω]+|ιερε[α-ω]+.{0,100}αυρηλιαν[α-ω]+ αμυντιαν[α-ω]+',S)
+check('152242 priest and manager pair',r'αιλι[α-ω]+ ορεστ[ει]+ν[α-ω]+.{0,50}κομινι[α-ω]+ ιερωνυμ[α-ω]+',S,True)
+check('150695 alternative Asklepiodotos',r'ασκληπιοδοτ[α-ω]+ μαξιμ[α-ω]+',S)
+check('137418 Nikias Bassos or Nikeratos Bassos',r'νικι[α-ω]{0,5} βασσ[α-ω]+',S)
+check('152524 152525 Sp-. office in either order',r'σπαργ[α-ω]+.{0,12}επιστατ[α-ω]+|επιστατ[α-ω]+ σπαργ[α-ω]+',S)
+check('150673 corrected Caninius elsewhere',r'κανινι[α-ω]+ ρεβιλ[α-ω]+')
