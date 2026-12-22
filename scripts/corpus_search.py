@@ -76,10 +76,22 @@ def severan(data):
     print('exegete records', len(matches))
     print('exegete matches', sorted(matches))
 
+def dodekais(data):
+    patterns = [
+        r'διονυσοδωρ.{0,12}διονυσιου', r'ηροδοτ.{0,12}μουσαι',
+        r'επαιν.{0,12}ευφρονι', r'ευφρονι.{0,12}φαληρ',
+        r'πρωτορθ', r'πρωτοβο', r'βουπρωι?ρ', r'μηνοδωρ.{0,12}μηνοδωρ',
+    ]
+    normalized = [(x['id'], re.sub(r'[\[\]()]', '', x['text'])) for x in data]
+    for q in patterns:
+        p = re.compile(q)
+        hits = sorted(i for i, t in normalized if p.search(t))
+        print(q, len(hits), hits)
+
 if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('corpus', help='Path to iphi.json')
-    p.add_argument('--case', choices=['03', '04', '05', 'all'], default='all')
+    p.add_argument('--case', choices=['03', '04', '05', 'dodekais', 'all'], default='all')
     args = p.parse_args()
     with open(args.corpus, encoding='utf-8') as f:
         data = json.load(f)
@@ -90,3 +102,5 @@ if __name__ == '__main__':
         imperial(data)
     if args.case in ('05', 'all'):
         severan(data)
+    if args.case in ('dodekais', 'all'):
+        dodekais(data)

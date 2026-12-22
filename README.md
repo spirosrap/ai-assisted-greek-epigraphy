@@ -19,6 +19,7 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 | [SEG 70.39: honorand Medon?](cases/03-medon.md) | Search for repeated names and inscription layout across 178,551 corpus records | Two broader formula parallels found; neither resolves the name or exact formula. |
 | [AIUK 4.7 no. 4: possible imperial letter](cases/04-imperial-letter.md) | Test chronological distribution of proposed proclamation language | 54 exact-form records; no securely dated late-antique match located. Supports editorial caution, not a new reading. |
 | [Agora XVI 340: Severan decree](cases/05-severan-exegete.md) | Search for civic decisions following the advice of a Pythian interpreter | One independent Delphic comparandum, in two editions; no decision between competing restorations. |
+| [Delphic Dodekais, four inscription cases](cases/06-09-dodekais.md) | Test three personal identifications and one disputed ritual word | Same-year councillor candidate for Dionysodoros; possible family links; one lexical comparison reinforces existing emendation. No identification established. |
 
 The next useful question is whether retrieval across an inscription corpus, combined with independent visual and historical constraints, can reveal a connection not already identified in the literature. We will distinguish hypotheses, sources, negative results and independently checkable evidence.
 
