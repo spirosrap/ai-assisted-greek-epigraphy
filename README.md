@@ -20,6 +20,7 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 | [AIUK 4.7 no. 4: possible imperial letter](cases/04-imperial-letter.md) | Test chronological distribution of proposed proclamation language | 54 exact-form records; no securely dated late-antique match located. Supports editorial caution, not a new reading. |
 | [Agora XVI 340: Severan decree](cases/05-severan-exegete.md) | Search for civic decisions following the advice of a Pythian interpreter | One independent Delphic comparandum, in two editions; no decision between competing restorations. |
 | [Delphic Dodekais, four inscription cases](cases/06-09-dodekais.md) | Test three personal identifications and one disputed ritual word | Same-year councillor candidate for Dionysodoros; possible family links; one lexical comparison reinforces existing emendation. No identification established. |
+| [Two Marathon-list fragments](cases/10-11-marathon-fragments.md) | Photograph and letter-group comparison against the known names | Neither matches the full preserved sequence. The letters do not determine new names. |
 
 The next useful question is whether retrieval across an inscription corpus, combined with independent visual and historical constraints, can reveal a connection not already identified in the literature. We will distinguish hypotheses, sources, negative results and independently checkable evidence.
 

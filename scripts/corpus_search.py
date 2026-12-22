@@ -88,10 +88,29 @@ def dodekais(data):
         hits = sorted(i for i, t in normalized if p.search(t))
         print(q, len(hits), hits)
 
+def marathon(data):
+    names = 'δρακοντιδες αντιφον αφσερες χσενον γλαυκιαδες τιμοξενος θεογνις διοδορος ευχσιας ευφρονιαδες ευκτεμον καλλιας αραιθιδες αντιας τολμις θουκυδιδες διος αμυνομαχος λεπτινες αισχραιος περον φαιδριας'.split()
+    for groups in [['ι','αν','ρι','τε','φαγ','κι','ο'], ['γ','θι','ογ','σ','ε']]:
+        scores = [sum(g in w for g,w in zip(groups, names[i:])) for i in range(len(names)-len(groups)+1)]
+        print('fragment',len(groups),'rows; maximum matching',max(scores))
+    for q in ['φαγ','θι','ογ']:
+        words = {}
+        for x in data:
+            b = bounds(x)
+            if x['region_main'] != 'Attica' or not b or b[0] > -450 or b[1] < -520:
+                continue
+            t = re.sub(r'[\[\]()]','',x['text'])
+            for w in set(re.findall('[α-ω]+',t)):
+                if q in w:
+                    words.setdefault(w,[]).append(x['id'])
+        print(q,len(words),sum(len(v) for v in words.values()))
+        if q=='φαγ':
+            print(words)
+
 if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('corpus', help='Path to iphi.json')
-    p.add_argument('--case', choices=['03', '04', '05', 'dodekais', 'all'], default='all')
+    p.add_argument('--case', choices=['03', '04', '05', 'dodekais', 'marathon', 'all'], default='all')
     args = p.parse_args()
     with open(args.corpus, encoding='utf-8') as f:
         data = json.load(f)
@@ -104,3 +123,5 @@ if __name__ == '__main__':
         severan(data)
     if args.case in ('dodekais', 'all'):
         dodekais(data)
+    if args.case in ('marathon', 'all'):
+        marathon(data)
