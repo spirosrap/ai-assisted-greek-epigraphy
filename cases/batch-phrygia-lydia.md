@@ -64,3 +64,7 @@ Alexandreia's verse epitaph names her father Φλ. Ἰουλ[— — —]νος 
 
 ## Outcome
 Twenty attempts, not twenty decipherments. PL17 is the highest-priority exact-shape candidate; PL12 and PL09 are plausible but less constrained. Two earlier candidate records were **excluded** from the count because corpus alternate editions 270877 and 272863 already supply alternative readings to damaged 270876 and 272861 respectively; counting those as new decipherments would misrepresent the evidence. No new historical fact claimed, no expert review or exhaustive novelty check. Live access failures are noted, and no restoration is presented as physically verified.
+
+### Eighth-sweep follow-up: Hypaipa original edition access
+
+The publisher's [electronic chapter catalogue](https://www.austriaca.at/3531-9inhalt) links chapter XXVI (pp. 123–132), the index, and plates for Herrmann–Malay (2007), no. 101. The chapter link returns an institutional/login dialog rather than readable PDF. The freely available critical article by Marijana Ricl, [*Epigraphica Anatolica* 44 (2011), 143–152](https://ifa.phil-fak.uni-koeln.de/fileadmin/IfA/EpiAna_pdfs/044143.pdf), discusses ten entries in the corpus but does not address no. 101. No new evidence supporting or rejecting our proposed Ὀν[ησιφό]ρῳ emerged from these sources; the exact primary commentary and plate are still required.

@@ -102,3 +102,21 @@ python3 scripts/batch_macedonia_thrace.py data/iphi.json
 ```
 
 All five scripts reran successfully on the same pinned snapshot. Twenty distinct targets in each group, with mapped IDs checked against prior case notes. The paired notes record the actual searches, accessible images and inspected editions; failed source retrievals and non-independent edition duplicates are explicitly distinguished. Revised assessments of Syros and Olympia are follow-ups, not additional targets.
+
+## Eighth sweep
+
+```sh
+python3 scripts/batch_ephesos.py data/iphi.json
+python3 scripts/batch_miletos_didyma.py data/iphi.json
+python3 scripts/batch_bithynia.py data/iphi.json
+python3 scripts/batch_attic_rosters.py data/iphi.json
+python3 scripts/batch_argolid_corinthia.py data/iphi.json
+```
+
+All five scripts executed successfully after the batch was complete. The 100 distinct target IDs do not appear in preceding case notes. For the independent Attic onomasticon test, download the publicly offered [JSON snapshot](https://athnames.org/onomasticon_current.json), version 20260803, and pass it as a second argument:
+
+```sh
+python3 scripts/batch_attic_rosters.py data/iphi.json data/onomasticon_current.json
+```
+
+This returned 17 eight-letter -ιος entries mentioning Lamptrai; the contemporary alternative Charisios demonstrates why a singleton direct-demotic regex is not a uniqueness result. The third-party dataset itself is not redistributed in this project.
