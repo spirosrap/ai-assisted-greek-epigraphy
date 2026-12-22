@@ -1,0 +1,60 @@
+#!/usr/bin/env python3
+"""Constrained PHI comparisons for twenty peloponnese damaged inscriptions."""
+import json,re,sys
+xs=json.load(open(sys.argv[1] if len(sys.argv)>1 else '/tmp/greek-epigraphy-corpus/iphi.json'))
+S=['Arkadia', 'Lakonia and Messenia']
+def norm(t,strict=False):
+ return re.sub(r'\[[^\]]*\]|\([^)]*\)', '#',t) if strict else re.sub(r'[\[\]()]','',t)
+cache=[(x,norm(x['text']),norm(x['text'],True)) for x in xs]
+def check(label,p,region=None,strict=False,limit=30):
+ r=re.compile(p);out=[]
+ for x,inc,exc in cache:
+  if region and x['region_sub'] not in region:continue
+  t=exc if strict else inc
+  if (m:=r.search(t)):out.append((x['id'],x['region_sub'],x['date_str'],t[max(0,m.start()-10):m.end()+15]))
+ print(label,p,'bracket-excluded' if strict else 'restored-inclusive',len(out),out[:limit])
+check("30870 pair 1",'μεμμι[α-ω]+ λυσινεικ[α-ω]+',S)
+check("30870 pair 2",'γοργιππιδ[α-ω]+ φιλαδελφ[α-ω]+',S)
+check("30496 pair 1",'κλεων σωσικρατ[α-ω]+',S)
+check("30496 pair 2",'σωσιδαμ[α-ω]+ αγαθοκλε[α-ω]+',S)
+check("30735 pair 1",'ιουλι[α-ω]+ αγησιλα[α-ω]+',S)
+check("30735 pair 2",'φλαβι[α-ω]+ αγησιλα[α-ω]+',S)
+check("31832 pair 1",'αγριππειν[α-ω]+.{0,60}γερμανικ[α-ω]+',S)
+check("31832 pair 2",'[α-ω]*ιας φιλοκρατους',S)
+check("30867 pair 1",'ιουλι[α-ω]+ θεοφραστ[α-ω]+',S)
+check("30867 pair 2",'μεγαλοψυχως γυμνασιαρχ[α-ω]+',S)
+check("30456 pair 1",'κλεανδρ[α-ω]+ ευπορ[α-ω]+',S)
+check("30456 pair 2",'αγαθοκλ[α-ω]+ φιλιππ[α-ω]+',S)
+check("30485 pair 1",'αυρηλι[α-ω]+ ελεν[α-ω]+',S)
+check("30485 pair 2",'τειμοκλε[α-ω]+ του και κλεαρετ[α-ω]+',S)
+check("31943 pair 1",'πετραιαν.{0,35}καταδουλιζ[α-ω]+',S)
+check("31943 pair 2",'λιμνατι.{0,20}προστατευ[α-ω]+',S)
+check("30644 pair 1",'κλαυδι[α-ω]+ αττικ[α-ω]+',S)
+check("30644 pair 2",'παιδικον καθθηρατοριον',S)
+check("30889 pair 1",'κλαυδι[α-ω]+ αριστοτελ[α-ω]+',S)
+check("30889 pair 2",'αιωνιον γυμνασιαρχ[α-ω]+',S)
+check("31940 pair 1",'αγαπητ[α-ω]+ αγαπητ[α-ω]+',S)
+check("31940 pair 2",'απολλωνι[α-ω]+ αγαπητ[α-ω]+',S)
+check("30658 pair 1",'κλαυδι[α-ω]+ βρασιδ[α-ω]+',S)
+check("30658 pair 2",'αρχιερε[α-ω]+ δι[σςρ] των σεβαστων',S)
+check("30856 pair 1",'πομπωνι[α-ω]+ αριστε[α-ω]+ αλκαστ[α-ω]+',S)
+check("30856 pair 2",'θεματικ[α-ω]+ χρηματ[α-ω]+',S)
+check("30517 pair 1",'ιουλι[α-ω]+ δαμαινετ[α-ω]+ ξεναρχιδ[α-ω]+',S)
+check("30517 pair 2",'ιουλι[α-ω]+ λυσικρατ[α-ω]+',S)
+check("30512 pair 1",'κλουβι[α-ω]+ καλλικρατ[α-ω]+',S)
+check("30512 pair 2",'καλλικρατ[α-ω]+ ο και σαπ?φφιων',S)
+check("32139 pair 1",'αδριαν[α-ω]+.{0,40}πανελληνι[α-ω]+',S)
+check("32139 pair 2",'βαλανει[α-ω]+.{0,50}στοαν',S)
+check("32539 pair 1",'φρικιν αριστ[α-ω]*',S)
+check("32539 pair 2",'θεαροδοκ[α-ω]+.{0,80}λουσοι',S)
+check("32506 pair 1",'λουσιατ[α-ω]+.{0,50}στυμφαλι[α-ω]+',S)
+check("32506 pair 2",'στυμφαλι[α-ω]+.{0,45}πολιτει[α-ω]+',S)
+check("32058 pair 1",'ακτιω ναυμαχιας',S)
+check("32058 pair 2",'αδριαν[α-ω]+.{0,35}επιδημι[α-ω]+',S)
+check('31557 Philomelos name',r'φιλομηλ[α-ω]+ φιλιππιδ[α-ω]+',S)
+check('31557 Asopitan ethnic',r'ασωπιτ[α-ω]+.{0,30}επιδ[α-ω]+',S)
+check('30856 Pomponius alternative glyph',r'[π0]ομπωνι[α-ω]+ αριστε[α-ω]+ αλκαστ[α-ω]+',S)
+check('30889 co-gymnasiarchs',r'γυμνασιαρχ[α-ω]+ μετα διονυσιου',S)
+check('30512 alias spellings',r'καλλικρατ[α-ω]+ ο και σα(?:πφ|φφ)ιων',S)
+check('30456 Agathokles pair unbracketed',r'αγαθοκλ[α-ω]+ φιλιππ[α-ω]+',S,True)
+check('30735 Gaius Julius Agesilaos intact',r'γαι[α-ω]+ ιουλι[α-ω]+ αγησιλα[α-ω]+',S,True)

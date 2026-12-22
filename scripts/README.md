@@ -216,3 +216,21 @@ python3 scripts/batch_north_black_sea_contextual.py data/iphi.json
 ```
 
 All ten scripts reran successfully on the pinned snapshots; all 200 target record IDs are distinct and absent from the previous committed case notes and scripts. The Attic scripts use the 20260803 Athenian Onomasticon index. The earlier LGPN-Ling script was expanded and rerun for the Thyrrheion and Amphissa conditional name-form comparisons, with the printed critical apparatus independently inspected. These are not added target counts.
+
+
+## Fifteenth sweep (200 targets)
+
+```sh
+python3 scripts/batch_chios_contextual.py data/iphi.json --context
+python3 scripts/batch_lesbos_tenedos_contextual.py data/iphi.json --context
+python3 scripts/batch_boiotia_contextual.py data/iphi.json
+python3 scripts/batch_delphi_manumission_contextual.py data/iphi.json
+python3 scripts/batch_ionia_contextual.py data/iphi.json
+python3 scripts/batch_mysia_pergamon_contextual.py data/iphi.json
+python3 scripts/batch_peloponnese_contextual.py data/iphi.json
+python3 scripts/batch_epirus_corcyra_contextual.py data/iphi.json
+python3 scripts/batch_attic_demes_contextual.py data/iphi.json data/onomasticon_current.json
+python3 scripts/batch_attic_decrees_inventories_contextual.py data/iphi.json data/onomasticon_current.json
+```
+
+All ten scripts reran successfully on the pinned snapshots, including the 20260803 Athenian Onomasticon index for the two Attic groups. All 200 unique target IDs were checked against earlier committed cases and scripts. Original-source follow-ups to Iasos and Stratos do not increase the count.
