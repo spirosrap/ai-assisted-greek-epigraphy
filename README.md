@@ -10,9 +10,26 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 
 ## Current status — 22 December 2026
 
-**416 distinct investigations completed across six sweeps, with 31 reproducible search scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **No novel reading or historical discovery has yet been verified.**
+**416 distinct investigations completed across six sweeps, with 31 reproducible search scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **Potentially novel proposals have been identified; no novel reading or historical discovery has yet been verified.**
 
 The counts represent examined inscriptions, not successful restorations. Known-answer controls, duplicate editions, and extra follow-ups are excluded from the total. The searchable corpus contains 178,551 records; records are not necessarily distinct artifacts, and some include editorial reconstructions.
+
+## Potentially novel contributions — awaiting specialist review
+
+**We have generated plausible candidate readings for real, damaged inscriptions that we have not found stated in the sources examined so far.** These are potentially novel *proposals*, not verified novel discoveries. The prior-publication search is incomplete, especially where the full original commentary or later corpora are unavailable. The searchable transcription alone cannot establish novelty.
+
+A few particularly concrete candidates for specialist assessment are:
+
+| Proposed contribution | What is new in our investigation | Novelty and verification boundary |
+|---|---|---|
+| [Hypaipa, SEG 57.1168](cases/batch-phrygia-lydia.md): Ὀν[ησιφό]ρῳ | A five-letter supplement for a foster child's damaged name, with two matching regional attestations of the name. | No exact proposal located in the checked sources; the full 2007 commentary and photograph have not been inspected. Other exact-length names exist. |
+| [Termessos, SEG 57.1524](cases/batch-inland-anatolia.md): [Θεο]δότῃ | A three-letter supplement for the wife in a sarcophagus inscription, independently attested as a name in the same city. | The accessible text leaves the gap; the 2007 apparatus and image are needed to establish prior-publication status and physical fit. |
+| [Stratos, IG IX.1² 2:393](cases/batch-western-mainland.md): Φοι[τιανός] | An ethnic designation with two regional comparanda fitting the estimated gap. | The original printed apparatus inspected leaves it incomplete and debates the person's role. An exhaustive later-literature check and physical verification are lacking. |
+| [Iasos, I.Iasos 217](cases/batch-caria.md): Κρυασσεύς / Μυλασσεύς | A constrained shortlist of regional ethnics for a donor whose origin is missing. | Crowther's catalogue leaves the donor unidentified. Neither candidate is unique; the first edition's photograph must be inspected and earlier/later proposals checked. |
+| [Syros, IG XII.5 712,84](cases/batch-cyclades.md): [Εὐνομ]ίου | A five-letter supplement motivated by a separate local maritime prayer naming Eunomios. | The sources examined do not determine the name; religious markers differ and chronology is unresolved. Full edition and prior proposals still need checking. |
+| [Delos, ID 1442](cases/batch-delos.md): Κτησίππου | A proposed donor-name supplement based on the same gift sequence in two later inventories. | Van Straten already identified the objects across the inventories. The exact donor-name supplement may also be published; the 1935 apparatus has not been checked. The archival photograph did not settle the reading. |
+
+**What would count as a contribution?** A specialist can evaluate these proposals against the original stone, squeeze or photograph, letter placement, dialect and grammar, archaeological context, independent parallels, and all relevant editions. Two separate questions must be answered: (1) is the reconstruction justified by the evidence, and (2) has anyone already published it? A confirmed previously unknown reading or connection could become a new contribution; a confirmed known proposal is a positive methodological check, not novelty. Expert review is requested in principle, but has not yet been obtained. The source texts and reproducible searches are provided so a reviewer need not rely on an AI prediction.
 
 ## Most promising unresolved candidates
 
