@@ -1,6 +1,6 @@
 # Narrow questions for specialist review
 
-These are unsent queries, not claims of new readings. A database correction and a conjectural supplement are different types of possible contribution. Both can be evaluated without asking a specialist to review the entire project. Source links are public; no permission to reproduce images is implied.
+These are narrow research questions, not claims of new readings. The first two were sent on 22 December 2026; no specialist response has yet been received. The third is deferred pending the modern edition. A database correction and a conjectural supplement are different types of possible contribution. Both can be evaluated without asking a specialist to review the entire project. Source links are public; no permission to reproduce images is implied.
 
 ## 1. Copenhagen Inventory of Ancient Associations: potential duplicate record
 
