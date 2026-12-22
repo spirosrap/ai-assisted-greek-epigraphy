@@ -10,7 +10,7 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 
 ## Current status — 22 December 2026
 
-**114 distinct uncertain-inscription investigations completed on 22 December 2026** (63 in the first sweep, 51 in the second), plus known-answer controls and a supplementary dating test (not counted). The task was to make at least 50 evidence-tested attempts, not to claim 50 decipherments. We tested proposed letters, missing names, formulae, identifications, and interpretations; some cases have candidate completions and others have useful negative results. **No new epigraphic reading or historical discovery is established.**
+**165 distinct uncertain-inscription investigations completed on 22 December 2026** (63 + 51 + 51 across three sweeps), plus known-answer controls and a supplementary dating test (not counted). The task was to make at least 50 evidence-tested attempts, not to claim 50 decipherments. We tested proposed letters, missing names, formulae, identifications, and interpretations; some cases have candidate completions and others have useful negative results. **No new epigraphic reading or historical discovery is established.**
 
 | Case | What we tested | Outcome |
 |---|---|---|
@@ -44,31 +44,52 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 | Rhodes and Kos | 10 | [Batch notes](cases/batch-dodecanese.md) |
 | Boeotia and Thespiai | 10 | [Batch notes](cases/batch-boeotia.md) |
 | **Second sweep total** | **51** | |
-| **Combined total** | **114** | |
+| **First two sweeps** | **114** | |
 
 Each of the five additional scripts was executed successfully on the same 178,551-record snapshot. Duplicate editions are comparators, not additional targets. One extra Dodecanese published-restoration control was excluded. The totals count attempted investigations (not independent discoveries); some uncertainties turn out to have been resolved or discussed in printed commentary not visible in the searchable transcription.
 
+### Third research sweep
+
+| Research group | Distinct uncertain targets | Record |
+|---|---:|---|
+| Euboea (Eretria) | 10 | [Batch notes](cases/batch-euboea.md) |
+| Olympia sanctuary staff rosters | 10 | [Batch notes](cases/batch-olympia.md) |
+| Cyprus | 10 | [Batch notes](cases/batch-cyprus.md) |
+| Black Sea Greek inscriptions | 11 | [Batch notes](cases/batch-black-sea.md) |
+| Thessaly | 10 | [Batch notes](cases/batch-thessaly.md) |
+| **Third sweep total** | **51** | |
+| **All three sweeps** | **165** | |
+
+All five additional scripts ran successfully. The 51 new targets have distinct PHI identifiers; the regional groups do not overlap the previous sweeps. Later editions and published alternative readings were checked when available; a candidate recovered from a known source is not a new discovery.
+
+**Leading candidates and comparisons from the third sweep:**
+
+- **Olbia, IosPE I² 117 (B07):** a lost magistrate's given name stands before the partly preserved father-name Maniagos. A separate same-city magistrate dedication, IosPE I² 86, explicitly names Πουρθάκης Μανιάγου. Same office, unusual father-name and roughly overlapping dates give a specific identity hypothesis; no name letters survive in the target and the adjacent father's name is not unique.
+- **Olympia, IvO 112 (O05):** two other sanctuary rosters contain the same two sacred flute players, followed by Euporos son of Dios (Εὔπορος Διός). The damaged third name may match, but the tiny surviving trace and line width need examination. Both names preceding the gap are partially supplied.
+- **Atrax, I.Atrax 17:** an independent local dedication names Alexandros son of Thrasylochos, apparently fitting the approximate gap and the tentatively restored patronymic in a civic decree. A specialist study confirms the actual family and period, not the proposed identification. A distinctive Phalanna decree also supports one of the competing city names.
+- **Eretria, Eretria XI 312.17:** an independent Iasos record provides a grain donation with the same quantity, one thousand medimnoi of wheat. It supports the proposed commodity without establishing it.
+- **Salamis, Salamine XIII 77:** the proposed 12-letter official title was already published by Mitford, alongside an equally long alternative dependent on the uncertain provenance. The full 1987 commentary was located and checked. This is a retrospective reproduction, not novelty.
+
 **Leading candidates and useful comparative results from the second sweep:**
 
-- **Kos, IG XII 4.3.2729 ([D02](cases/batch-dodecanese.md))**: a Roman family name is missing two letters before -ίου. Κos's independent family altar IG XII 4.3.1293 names Publius Seius Ptolemaios, a plausible father of the burial-boundary owner; [Ση]ΐου fits both missing letters. Maiuri's older reading υἱοῦ is an important alternative. Modern editions still leave the gap; identity and novelty unproved.
-- **Delos, ID 1442 (DE04)**: the missing donor Κτησίππου is recorded in precisely the same sequence of votive offerings in ID 1443 and 1444. The adjacent silver-plated cake and anonymous further eyes make this more specific than a generic formula match. Physical extent of the gap and original commentary remain to be checked.
+- **Kos, IG XII 4.3.2729 ([D02](cases/batch-dodecanese.md))**: a Roman family name is missing two letters before -ίου. Κos's independent family altar IG XII 4.3.1293 names Publius Seius Ptolemaios, a plausible father of the burial-boundary owner; [Ση]ΐου fits both missing letters. Maiuri's older reading υἱοῦ is an important alternative. Modern editions still leave the gap; the Academy lists a squeeze, but it has not been examined. Identity and novelty unproved.
+- **Delos, ID 1442 (DE04)**: the missing donor Κτησίππου is recorded in precisely the same sequence of votive offerings in ID 1443 and 1444. Van Straten already connected the votive eyes across these registers in 1981. The specific missing name, physical extent and original apparatus remain to be checked; the registers may share antecedents.
 - **Delos, ID 1450 (DE06)**: an earlier inventory with the same neighbouring donors suggests Simmias the Macedonian; the ethnic is partly restored and a patronymic remains an alternative.
 - **Gortyna, IC IV 73**: independent contemporary Gortyn laws attest the legal predicate ἄπατον ἔμεν, strengthening one of two existing restorations of a water-regulation clause. The disputed letters are lost, so the choice is not established.
 - **Tanagra, SEG 32.485B**: another Tanagra proxeny decree preserves the same month and sixth departing day, strengthening an existing tentative calendar restoration.
 - **Sounion, IG I³ 8**: one independent maritime and sacred-finance inscription gives a rare proposed harbour-fee term, supporting comparison rather than establishing the damaged letters.
 
-**Retrospective checks against printed commentary:** first-sweep Delphi D07 exactly rediscovered the missing councillor name in Daux's 1954 footnote, which also shows that the two reconstructed rosters were editorially linked. This is a successful retrospective test, not novelty. For IThesp 21 in the second sweep, the proposed standalone invocation ΘΕΟΣ was already considered by Roesch, who preferred an archon-name opening because no other local proxeny decree has such an invocation. These cases illustrate why older apparatus and commentary must be checked before claiming discoveries.
+**Retrospective checks against printed commentary:** first-sweep Delphi D05 recovered Daux's existing tentative Ἀριστομάχου in his 1943 chronology (G7, Archiadas rather than Archias); D07 exactly rediscovered the missing councillor name in Daux's 1954 footnote, which also shows that the two reconstructed rosters were editorially linked. This is a successful retrospective test, not novelty. For IThesp 21 in the second sweep, the proposed standalone invocation ΘΕΟΣ was already considered by Roesch, who preferred an archon-name opening because no other local proxeny decree has such an invocation. These cases illustrate why older apparatus and commentary must be checked before claiming discoveries.
 
 **Most promising candidates from the first sweep still requiring deeper checks:**
 
-- **Delphi, FD III 1:301 (D05)**: the name Ἀριστομάχου fits the eight missing letters after ΑΡΙ (preserved in the parallel grant) and the same archon and two councillors recur in other grants. One comparator itself has restored letters. This is a concrete, checkable proposed completion—not a verified reading or a claim of priority.
 - **Eleutheroupolis, SEG 51.816 (N11)**: a Beroian inscription of approximately the same period independently attests the disputed name form Μαντοῦς; that favors, but cannot prove, the M alternative over D.
 - **Thessalonike, IG X.2.1 602 (N02)**: two contemporary local formula parallels suggest a treasury as the recipient of a tomb penalty; the end of the clause is missing.
 - **Attic funerary Polla, IG II² 11883a**: a distinct inscription in Metropolis has the corresponding daughter-of-Quintus form, lending support to one of the existing name interpretations.
 - **Attic funerary IG II² 11134**: Δαμώ is a third four-letter candidate for a name ending -μώ, alongside the editors’ Δημώ and Τιμώ. An independently dated Attic epitaph confirms that Δαμώ was a real name. This is a candidate for further physical checking, not a new reading.
 - **Dodekais, F.Delphes III 2:61 (case 06)**: a man named Dionysodoros appears in a councillor list from the same archonship, with two members also present in the delegation. The patronymics and deme are insufficient for an identification; the damaged spaces need inspection.
 
-The highest-value next work is checking the remaining shortlisted candidates against original editions, measurements, photos/squeezes, and specialist prosopographical work, particularly the Kos family name and Delos votive-donor sequence; no new reading should be published without those checks.
+The highest-value next work is checking the remaining shortlisted candidates against original editions, measurements, photos/squeezes, and specialist prosopographical work, particularly the Kos family name, the Delos donor-name supplement, the Olbian magistrate and Olympia roster; no new reading should be published without those checks.
 
 The next useful question is whether retrieval across an inscription corpus, combined with independent visual and historical constraints, can reveal a connection not already identified in the literature. We will distinguish hypotheses, sources, negative results and independently checkable evidence.
 

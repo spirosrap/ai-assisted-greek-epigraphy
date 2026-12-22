@@ -42,3 +42,15 @@ python3 scripts/batch_boeotia.py data/iphi.json
 ```
 
 All five scripts ran successfully on the same snapshot. See the paired case notes for the precise target, candidate, competing readings and limits. Published-comparison checks distinguish existing supplementary readings from discoveries.
+
+## Third sweep
+
+```sh
+python3 scripts/batch_euboea.py data/iphi.json
+python3 scripts/batch_olympia.py data/iphi.json
+python3 scripts/batch_cyprus.py data/iphi.json
+python3 scripts/batch_black_sea.py data/iphi.json
+python3 scripts/batch_thessaly.py data/iphi.json
+```
+
+All five completed successfully on the same pinned corpus. The case notes flag modern corrections, alternative editions, possible forgeries, definite published prior proposals, and unresolved physical evidence.
