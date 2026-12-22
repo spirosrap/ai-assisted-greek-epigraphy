@@ -10,7 +10,7 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 
 ## Current status — 22 December 2026
 
-**216 distinct uncertain-inscription investigations completed on 22 December 2026** (63 + 51 + 51 + 51 across four sweeps), plus known-answer controls and a supplementary dating test (not counted). The task was to make at least 50 evidence-tested attempts, not to claim 50 decipherments. We tested proposed letters, missing names, formulae, identifications, and interpretations; some cases have candidate completions and others have useful negative results. **No new epigraphic reading or historical discovery is established.**
+**316 distinct uncertain-inscription investigations completed on 22 December 2026** (63 + 51 + 51 + 51 + 100 across five sweeps), plus known-answer controls and a supplementary dating test (not counted). The task was to make at least 50 evidence-tested attempts, not to claim 50 decipherments. We tested proposed letters, missing names, formulae, identifications, and interpretations; some cases have candidate completions and others have useful negative results. **No new epigraphic reading or historical discovery is established.**
 
 | Case | What we tested | Outcome |
 |---|---|---|
@@ -76,6 +76,31 @@ All five additional scripts ran successfully. The 51 new targets have distinct P
 
 Reproducible corpus comparisons and checks against editions were performed for all five groups. An extra control from Messina was excluded: an already-published fragment join recovers the merchant's epitaph. Earlier literature and duplicate editions remain decisive controls.
 
+### Fifth research sweep
+
+| Research group | Distinct uncertain targets | Record |
+|---|---:|---|
+| Lycia and Pamphylia | 20 | [Batch notes](cases/batch-lycia-pamphylia.md) |
+| Phrygia and Lydia | 20 | [Batch notes](cases/batch-phrygia-lydia.md) |
+| Levant and Arabia | 20 | [Batch notes](cases/batch-levant.md) |
+| Northern Aegean islands | 20 | [Batch notes](cases/batch-north-aegean.md) |
+| Western mainland Greece | 20 | [Batch notes](cases/batch-western-mainland.md) |
+| **Fifth sweep total** | **100** | |
+| **All five sweeps** | **316** | |
+
+**Selected evidence and remaining candidates:**
+
+- **Hypaipa, SEG 57.1168 (PL17):** a funerary inscription for a painter has a second fostered person's damaged name. Ὀν[ησιφό]ρῳ fits the five missing letters and has two regional exact-name parallels; other names fit too. The original plate and apparatus must be inspected before proposing a new reading.
+- **Thasos, SEG 17.422 (NA12):** another local fragment IG XII.8 303 appears to preserve complementary parts of Apollodoros son of Kyknos. Both published texts contain supplements; the relationship may already be known or editorially circular. The underlying photographs and commentary are needed.
+- **Balboura (PHI 283684):** a distinct local inscription supports the identification of the deceased through the wife's double name. The proposed connection remains unverified against the full published commentary.
+- **Thyrrheion, IG IX.1² 2:243:** [Ἀλυ]πήτου fits both the missing letters and regional name evidence. Direct inspection of the printed apparatus shows it was already considered alongside [Ἀγα]πήτου. **Stratos, IG IX.1² 2:393:** Φοι[τιανός] has exact-length regional support; the printed apparatus leaves it incomplete and discusses the role of guarantors versus a secretary. The stone was not located by the editor, and neither reading is verified.
+- **Perge, Palmyra and Aigion:** targeted searches recovered previously published personal-name restorations or identifications from separate monuments. In particular Rizakis (2008), citing Holleaux, explicitly identifies the Thespian hostage Nikias son of Korrinadas with a later land commissioner; our independent search reproduces the connection. These are useful controls, not discoveries.
+- **Evron (SEG 37.1516):** a damaged priest's name, Samakon, is complete on a separate mosaic dated about 27 years later. Meimaris and collaborators already print the proposed restoration; the identification is not a discovery.
+- **Kos follow-up:** the Academy's public squeeze and printed edition for IG XII 4.3.2729 were retrieved and directly inspected. The exact name [Ση]ΐου is already in Segre's conjecture, cited in the 2016 apparatus. Lost letters cannot be distinguished from the squeeze; remove this from the novelty shortlist.
+- **Iasos follow-up:** the first publication and exact photographic figure reference for I.Iasos 217 were located; the two nine-letter regional ethnics remain possibilities. Another donor on the same block uses the shorter single-sigma Mylasian spelling, so the approximate gap length alone cannot decide. The figure itself remains uninspected.
+
+These are 100 further actual investigations, not 100 successful readings. The five new groups exclude previous targets and their scripts preserve the specific search tests. No new reading has been established.
+
 **Leading comparisons from the fourth sweep:**
 
 - **Iasos, I.Iasos 217:** two regional place-of-origin names (ethnics), Κρυασσεύς and Μυλασσεύς, fit a five-letter estimated gap preceding preserved -σεύς; neither can be assigned to the donor without additional evidence. Crowther's published catalogue also leaves this ethnic incomplete.
@@ -97,7 +122,7 @@ Reproducible corpus comparisons and checks against editions were performed for a
 
 **Leading candidates and useful comparative results from the second sweep:**
 
-- **Kos, IG XII 4.3.2729 ([D02](cases/batch-dodecanese.md))**: a Roman family name is missing two letters before -ίου. Κos's independent family altar IG XII 4.3.1293 names Publius Seius Ptolemaios, a plausible father of the burial-boundary owner; [Ση]ΐου fits both missing letters. Maiuri's older reading υἱοῦ is an important alternative. Modern editions still leave the gap; the Academy lists a squeeze, but it has not been examined. Identity and novelty unproved.
+- **Kos, IG XII 4.3.2729 ([D02](cases/batch-dodecanese.md))**: a Roman family name is missing two letters before -ίου. Κos's independent family altar IG XII 4.3.1293 names Publius Seius Ptolemaios, a plausible father of the burial-boundary owner; [Ση]ΐου fits both missing letters. Maiuri's older reading υἱοῦ is an important alternative. The Academy’s printed apparatus explicitly attributes this exact conjecture to Segre. The squeeze was inspected during the fifth sweep and cannot distinguish the missing letters. This is a retrospective recovery, not novelty; family identity is unproved.
 - **Delos, ID 1442 (DE04)**: the missing donor Κτησίππου is recorded in precisely the same sequence of votive offerings in ID 1443 and 1444. Van Straten already connected the votive eyes across these registers in 1981. The specific missing name, physical extent and original apparatus remain to be checked; the registers may share antecedents.
 - **Delos, ID 1450 (DE06)**: an earlier inventory with the same neighbouring donors suggests Simmias the Macedonian; the ethnic is partly restored and a patronymic remains an alternative.
 - **Gortyna, IC IV 73**: independent contemporary Gortyn laws attest the legal predicate ἄπατον ἔμεν, strengthening one of two existing restorations of a water-regulation clause. The disputed letters are lost, so the choice is not established.
@@ -114,7 +139,7 @@ Reproducible corpus comparisons and checks against editions were performed for a
 - **Attic funerary IG II² 11134**: Δαμώ is a third four-letter candidate for a name ending -μώ, alongside the editors’ Δημώ and Τιμώ. A contemporary epitaph of a Herakleian woman confirms the name in Attica, but the published photograph cannot distinguish the proposed names; the onomasticon favors the more common editorial options. Lower-priority hypothesis, not a new reading.
 - **Dodekais, F.Delphes III 2:61 (case 06)**: a man named Dionysodoros appears in a councillor list from the same archonship, with two members also present in the delegation. The patronymics and deme are insufficient for an identification; the damaged spaces need inspection.
 
-The highest-value next work is checking the remaining shortlisted candidates against original editions, measurements, photos/squeezes, and specialist prosopographical work, particularly the Kos family name, the Delos donor-name supplement, the Olbian magistrate and Olympia roster; no new reading should be published without those checks.
+The highest-value next work is checking the remaining shortlisted candidates against original editions, measurements, photos/squeezes, and specialist prosopographical work, particularly the Delos donor-name supplement, the Olbian magistrate and Olympia roster (the Kos conjecture is already published); no new reading should be published without those checks.
 
 The next useful question is whether retrieval across an inscription corpus, combined with independent visual and historical constraints, can reveal a connection not already identified in the literature. We will distinguish hypotheses, sources, negative results and independently checkable evidence.
 

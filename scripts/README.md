@@ -66,3 +66,15 @@ python3 scripts/batch_aeolis_mysia.py data/iphi.json
 ```
 
 The five regional scripts use the same pinned corpus. Case notes identify actual uncertainties, successful and unsuccessful comparative tests, and published corrections or proposals that should not be counted as discoveries.
+
+## Fifth sweep
+
+```sh
+python3 scripts/batch_lycia_pamphylia.py data/iphi.json
+python3 scripts/batch_phrygia_lydia.py data/iphi.json
+python3 scripts/batch_levant.py data/iphi.json
+python3 scripts/batch_north_aegean.py data/iphi.json
+python3 scripts/batch_western_mainland.py data/iphi.json
+```
+
+Each group tests twenty distinct genuinely uncertain targets, excludes earlier targets, and distinguishes literal search matches from secure independent attestations. Where an older or updated edition supplies the same proposed reading, it is a retrospective comparison, not novelty. Inspection of the Kos squeeze and printed apparatus is documented in the existing Dodecanese case note.
