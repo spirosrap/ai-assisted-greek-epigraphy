@@ -246,3 +246,17 @@ python3 scripts/sweep16_west_north.py data/iphi.json
 ```
 
 All five ran successfully and were independently rerun. Each contains 100 explicit target IDs and targeted searches; corresponding case headings match these IDs exactly. No repeated PHI IDs or exact normalized target-text collisions were found within the 500. The prior-case check found one unrelated numeric Persée article URL suffix (3133), not a PHI reference. The existing LGPN-Ling script was expanded and rerun for the Thespiai epichoric omega/omicron comparison; the taxonomy is not a person-level database. Neither name frequency nor a printed gap establishes missing letters.
+
+## Seventeenth sweep (500 targets)
+
+```sh
+python3 scripts/sweep17_islands.py data/iphi.json
+python3 scripts/sweep17_central_greece.py data/iphi.json
+python3 scripts/sweep17_anatolia.py data/iphi.json
+python3 scripts/sweep17_attica.py data/iphi.json data/onomasticon_current.json
+python3 scripts/sweep17_diaspora.py data/iphi.json
+```
+
+All five scripts were independently rerun. The Attic script uses the 20260803 Athenian Onomasticon index; the other four use the pinned PHI corpus. Source checks in the individual case files distinguish original apparatus, later editions, and independent inscription comparanda. No search count or editorial gap alone is a decipherment.
+
+The 500 target IDs were independently compared with their case headings, the pinned corpus and the preceding committed notes/scripts. One normalized duplicate in Attica was replaced and the revised script rerun. No exact normalized-text collisions or prior-ID overlaps remain within the counted set.
