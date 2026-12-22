@@ -90,3 +90,15 @@ python3 scripts/batch_peloponnese.py data/iphi.json
 ```
 
 All five passed a fresh execution on the pinned snapshot. Twenty targets per group, with no repeated target ID across the five groups or the prior committed case notes. The two Cycladic stale-index controls are excluded from the total. Primary source availability and physical evidence are documented separately from lexical counts.
+
+## Seventh sweep
+
+```sh
+python3 scripts/batch_aphrodisias.py data/iphi.json
+python3 scripts/batch_samos.py data/iphi.json
+python3 scripts/batch_roman_diaspora.py data/iphi.json
+python3 scripts/batch_attic_sanctuaries.py data/iphi.json
+python3 scripts/batch_macedonia_thrace.py data/iphi.json
+```
+
+All five scripts reran successfully on the same pinned snapshot. Twenty distinct targets in each group, with mapped IDs checked against prior case notes. The paired notes record the actual searches, accessible images and inspected editions; failed source retrievals and non-independent edition duplicates are explicitly distinguished. Revised assessments of Syros and Olympia are follow-ups, not additional targets.

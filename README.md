@@ -10,7 +10,7 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 
 ## Current status — 22 December 2026
 
-**416 distinct investigations completed across six sweeps, with 31 reproducible search scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **Potentially novel proposals have been identified; no novel reading or historical discovery has yet been verified.**
+**516 distinct investigations completed across seven sweeps, with 36 reproducible search scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **Potentially novel proposals have been identified; no novel reading or historical discovery has yet been verified.**
 
 The counts represent examined inscriptions, not successful restorations. Known-answer controls, duplicate editions, and extra follow-ups are excluded from the total. The searchable corpus contains 178,551 records; records are not necessarily distinct artifacts, and some include editorial reconstructions.
 
@@ -26,8 +26,8 @@ A few particularly concrete candidates for specialist assessment are:
 | [Termessos, SEG 57.1524](cases/batch-inland-anatolia.md): [Θεο]δότῃ | A three-letter supplement for the wife in a sarcophagus inscription, independently attested as a name in the same city. | The accessible text leaves the gap; the 2007 apparatus and image are needed to establish prior-publication status and physical fit. |
 | [Stratos, IG IX.1² 2:393](cases/batch-western-mainland.md): Φοι[τιανός] | An ethnic designation with two regional comparanda fitting the estimated gap. | The original printed apparatus inspected leaves it incomplete and debates the person's role. An exhaustive later-literature check and physical verification are lacking. |
 | [Iasos, I.Iasos 217](cases/batch-caria.md): Κρυασσεύς / Μυλασσεύς | A constrained shortlist of regional ethnics for a donor whose origin is missing. | Crowther's catalogue leaves the donor unidentified. Neither candidate is unique; the first edition's photograph must be inspected and earlier/later proposals checked. |
-| [Syros, IG XII.5 712,84](cases/batch-cyclades.md): [Εὐνομ]ίου | A five-letter supplement motivated by a separate local maritime prayer naming Eunomios. | The sources examined do not determine the name; religious markers differ and chronology is unresolved. Full edition and prior proposals still need checking. |
 | [Delos, ID 1442](cases/batch-delos.md): Κτησίππου | A proposed donor-name supplement based on the same gift sequence in two later inventories. | Van Straten already identified the objects across the inventories. The exact donor-name supplement may also be published; the 1935 apparatus has not been checked. The archival photograph did not settle the reading. |
+| [Samos, IG XII 6.1.178](cases/batch-samos.md): [Κα]λ̣[λι]λάου | Rare nine-letter name fits the dots and preserved suffix of a festival organizer; one unbracketed comparator from Delphi (196 BC). | The printed IG apparatus and BBAW image were inspected: no such proposal in that apparatus, but the worn image cannot settle the letters. The 1999 article and later scholarship need checking. |
 
 **What would count as a contribution?** A specialist can evaluate these proposals against the original stone, squeeze or photograph, letter placement, dialect and grammar, archaeological context, independent parallels, and all relevant editions. Two separate questions must be answered: (1) is the reconstruction justified by the evidence, and (2) has anyone already published it? A confirmed previously unknown reading or connection could become a new contribution; a confirmed known proposal is a positive methodological check, not novelty. Expert review is requested in principle, but has not yet been obtained. The source texts and reproducible searches are provided so a reviewer need not rely on an AI prediction.
 
@@ -39,7 +39,7 @@ Ordered by the strength and specificity of the available evidence and the practi
 |---|---|---|---|
 | **1. [Delos, ID 1442 (DE04)](cases/batch-delos.md)** | **Κτησίππου** (Ktesippos), donor of votive eyes | Two later inventories preserve the same donor in the same unusually specific sequence of gifts. | Van Straten already linked the objects in 1981. The [EFA archival photograph](https://archimage.efa.gr/?r=fiche_publique&id=1135555) has now been inspected at full resolution, but its crowded, weathered lines could not be securely registered to the exact lacuna. Check the 1935 apparatus and gap; registers may share a source. |
 | **2. [Hypaipa, SEG 57.1168 (PL17)](cases/batch-phrygia-lydia.md)** | **Ὀν[ησιφό]ρῳ** (Onesiphoros), foster child | Fits the five missing letters; both exact Lydian name matches have this form. The neighbouring name Elpidephoros lends a suggestive thematic parallel. | Other names fit the letters. Inspect Herrmann–Malay 2007, no. 101, including its original photograph and commentary. |
-| **3. [Olympia, IvO 112 (O05)](cases/batch-olympia.md)** | **Εὔπορος Διός**, sacred flute player | Two lists give the same two preceding flute players followed by Euporos son of Dios; IvO 110 preserves the three names. | First two names in the damaged target are partly supplied. Check the surviving trace and gap size, and whether the editions already connect the rosters. A later homonym is possible. |
+| **3. [Olympia, IvO 112 (O05)](cases/batch-olympia.md)** | **Εὔπορος Διός**, sacred flute player | Two lists give the same two preceding flute players followed by Euporos son of Dios; IvO 110 preserves the three names. | The [original 1896 facsimile and commentary](https://api.onb.ac.at/iiif/image/v3/131FB500/uk4nGb4ncnBE1Qvd/full/max/0/default.jpg) have now been inspected: 107 and 110 were already the editors’ basis for the reconstructed roster. No next-line letters can support the specific name. Lower priority; possible extrapolation, not a decipherment. |
 | **4. [Iasos, I.Iasos 217 (CA07)](cases/batch-caria.md)** | **Κρυασσεύς** or **Μυλασσεύς**, donor's place of origin | Both fit the approximate five-letter gap before -σεύς; regional examples support each. Another donor on the same block has the shorter Μυλασεύς spelling. | Inspect the original photo (ASAA 45–46, 1967–68, fig. 45, p. 476) and compare the lettering. The gap length and locality alone cannot choose. |
 | **5. [Balboura, SEG 28.1217](cases/batch-lycia-pamphylia.md)** | **Στέφανος**, unnamed benefactor | A distinct local dedication by Stephanos names the same unusually specific wife, Ammia alias Tertia, daughter of Hermaios, in an imperial priesthood context. | Read the 1978 publication and check the damaged head. The connection may already be known; no physical reading is established. |
 | **6. [Thasos, SEG 17.422 (NA12)](cases/batch-north-aegean.md)** | **Ἀπολλόδωρος Κύκνου**, official | Another Thasian text appears to preserve complementary parts of the same rare name/patronymic combination. | Both records include supplements. Check original editions for circular dependence and assess adjacent officers, dates and surviving traces. |
@@ -47,10 +47,12 @@ Ordered by the strength and specificity of the available evidence and the practi
 | **8. [Stratos, IG IX.1² 2:393](cases/batch-western-mainland.md)** | **Φοι[τιανός]**, ethnic designation | Fits the approximate missing letters and two regional attestations. The printed apparatus inspected so far leaves the word incomplete. | Only ΦΟΙ is secure. The role of the person is debated and the editor could not locate the stone; compare earlier and later editions. |
 | **9. [Olbia, IosPE I² 117 (B07)](cases/batch-black-sea.md)** | **Πουρθάκης Μανιάγου**, magistrate | A separate local list names a strategos with the matching uncommon patronymic in an overlapping period. | Given name is entirely lost; another Maniagos is documented. Check original apparatus, chronology and prosopography rather than transferring an identity. |
 
-Two additional sixth-sweep candidates merit follow-up:
+Sixth-sweep follow-up:
 
 - **[Termessos, SEG 57.1524](cases/batch-inland-anatolia.md):** [Θεο]δότῃ fits the three missing letters of a wife's name on a sarcophagus; a separate Termessos inscription attests Θεοδότη. Other names fit too; the 2007 edition/plate is not inspected and this is not an identification of the same woman.
-- **[Syros, IG XII.5 712,84](cases/batch-cyclades.md):** [Εὐνομ]ίου fits the five missing letters before -ίου in a voyage prayer. A separate local maritime prayer attests Eunomios; different religious markers and uncertain dates prevent assuming that the voyages or people are identical.
+- **[Syros, IG XII.5 712,84](cases/batch-cyclades.md): candidate rejected.** The 2000 re-edition (Kiourtzian no. 117) instead reads Isidoros son of Apikrantios of Gyaros. A published concordance explicitly connects these records. Our earlier Eunomios proposal had been based on an obsolete transcription; it is removed from the novelty shortlist.
+
+**Seventh-sweep follow-up:** Samos IG XII 6.1.178 offers the tentative rare name Καλλιλάου in line 2 and Δεινοκράτης in line 7; the printed apparatus also offers the shorter Δημοκράτης for line 7. The public image is too worn to decide. A separate [Thessaloniki donor/victor comparison](cases/batch-macedonia-thrace.md) corroborates an existing reconstructed rare name (Baebius Terraeus Neikostratos) from a dated local victor list rather than establishing a new reading.
 
 Other candidates, including the [Macedonian name Mantous](cases/batch-northern.md), [the Thessaloniki tomb penalty](cases/batch-northern.md) and the [Selinous curse tablet](cases/batch-western-greek.md), remain in the linked notes. Prioritization is provisional and can change after examining primary material.
 
@@ -85,7 +87,8 @@ This is why a corpus match is only the beginning. The Kos example is particularl
 | Euboea, Olympia, Cyprus, Black Sea, Thessaly | 51 | 165 |
 | Ionia, Caria, Egypt, Sicily/Magna Graecia, Aeolis/Mysia | 51 | 216 |
 | Lycia/Pamphylia, Phrygia/Lydia, Levant, Northern Aegean, western mainland Greece | 100 | 316 |
-| Inland and Northern Anatolia, Cyrenaica/North Africa, Cyclades, Peloponnese | 100 | **416** |
+| Inland and Northern Anatolia, Cyrenaica/North Africa, Cyclades, Peloponnese | 100 | 416 |
+| Aphrodisias, Samos/Ikaria, Roman diaspora, Attic sanctuaries, Macedonia/Thrace | 100 | **516** |
 
 [Browse all case notes](cases/) · [Reproduce the search tests](scripts/README.md) · [Research protocol](PROTOCOL.md)
 
@@ -195,6 +198,27 @@ These are 100 further actual investigations, not 100 successful readings. The fi
 
 The 100 target IDs are distinct and absent from the preceding committed case notes. All five new scripts independently reran successfully. Existing supplements were corroborated through the Cyrene priestess and Lepcis household records, the Tegea and Sparta name comparisons, and the Megalopolis annual wall-repair lists. Northern Anatolia produced several plausible name completions and an occupational-term countercheck against recent scholarship. Two already-solved Cycladic controls are explicitly excluded. The Delos archival photograph and Thasian family-name follow-up concern old targets and are not additional investigations. No new decipherment established.
 
+### Seventh research sweep
+
+| Research group | Distinct uncertain targets | Record |
+|---|---:|---|
+| Aphrodisias | 20 | [Batch notes](cases/batch-aphrodisias.md) |
+| Samos and Ikaria | 20 | [Batch notes](cases/batch-samos.md) |
+| Roman Greek diaspora | 20 | [Batch notes](cases/batch-roman-diaspora.md) |
+| Attic sanctuaries | 20 | [Batch notes](cases/batch-attic-sanctuaries.md) |
+| Macedonia and Thrace | 20 | [Batch notes](cases/batch-macedonia-thrace.md) |
+| **Seventh sweep total** | **100** | |
+| **All seven sweeps** | **516** | |
+
+All five additional scripts independently reran successfully on the same corpus. The Aphrodisias edition identifiers and PHI identifiers, including the mapped Aphrodisias IDs, were checked against the earlier target notes. Published photographs/squeezes were directly inspected where accessible, not assumed legible. Examples:
+
+- **Samos (SM04):** Καλλιλάου is an exact-shape but rare candidate for the festival organizer. The printed edition and public BBAW image are now checked. Δεινοκράτης fits another lacuna, but the apparatus explicitly suggests Δημοκράτης, warning against mechanically equating every dot with a mandatory missing letter.
+- **Thessaloniki:** a separate victor catalogue dated 252/253 gives the reconstructed donor's very rare name; this corroborates a prior supplement, not a new reading.
+- **Aphrodisias:** six physical images/squeezes were inspected; no decisive new strokes emerged. A long family name and cult title already had published commentary.
+- **Rome/Latium:** multiple editions of the Veleda oracle are one artifact, and the source of the Faustus chronological correction was located. Neither is new evidence for a decipherment.
+- **Attica:** updated AIO commentary displaced an older reconstructed demonym/name in an image-linked dedication; alternative names remain unresolved.
+- **Earlier candidates re-audited:** the Syros name proposal is explicitly contradicted by the 2000 re-edition, identified via published concordance. The Olympia 1896 original drawing and commentary were retrieved, and show the editors already used the comparison rosters; the surviving fragment cannot substantiate the extrapolated name.
+
 **Leading comparisons from the fourth sweep:**
 
 - **Iasos, I.Iasos 217:** two regional place-of-origin names (ethnics), Κρυασσεύς and Μυλασσεύς, fit a five-letter estimated gap preceding preserved -σεύς; neither can be assigned to the donor without additional evidence. Crowther's published catalogue also leaves this ethnic incomplete.
@@ -233,7 +257,7 @@ The 100 target IDs are distinct and absent from the preceding committed case not
 - **Attic funerary IG II² 11134**: Δαμώ is a third four-letter candidate for a name ending -μώ, alongside the editors’ Δημώ and Τιμώ. A contemporary epitaph of a Herakleian woman confirms the name in Attica, but the published photograph cannot distinguish the proposed names; the onomasticon favors the more common editorial options. Lower-priority hypothesis, not a new reading.
 - **Dodekais, F.Delphes III 2:61 (case 06)**: a man named Dionysodoros appears in a councillor list from the same archonship, with two members also present in the delegation. The patronymics and deme are insufficient for an identification; the damaged spaces need inspection.
 
-The highest-value next work is checking the remaining shortlisted candidates against original editions, measurements, photos/squeezes, and specialist prosopographical work, particularly the Delos donor-name supplement, the Olbian magistrate and Olympia roster (the Kos conjecture is already published); no new reading should be published without those checks.
+The highest-value next work is checking the remaining shortlisted candidates against original editions, measurements, photos/squeezes, and specialist prosopographical work, particularly the Delos donor-name supplement, the Olbian magistrate, the Samos festival organizer and the Hypaipa foster child (the Olympia extrapolation is now lower priority and the Kos conjecture is already published); no new reading should be published without those checks.
 
 The next useful question is whether retrieval across an inscription corpus, combined with independent visual and historical constraints, can reveal a connection not already identified in the literature. We will distinguish hypotheses, sources, negative results and independently checkable evidence.
 
