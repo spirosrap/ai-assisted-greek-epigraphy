@@ -234,3 +234,15 @@ python3 scripts/batch_attic_decrees_inventories_contextual.py data/iphi.json dat
 ```
 
 All ten scripts reran successfully on the pinned snapshots, including the 20260803 Athenian Onomasticon index for the two Attic groups. All 200 unique target IDs were checked against earlier committed cases and scripts. Original-source follow-ups to Iasos and Stratos do not increase the count.
+
+## Sixteenth sweep (500 targets)
+
+```sh
+python3 scripts/sweep16_aegean.py data/iphi.json
+python3 scripts/sweep16_central_greece.py data/iphi.json
+python3 scripts/sweep16_western_anatolia.py data/iphi.json
+python3 scripts/sweep16_attica.py data/iphi.json
+python3 scripts/sweep16_west_north.py data/iphi.json
+```
+
+All five ran successfully and were independently rerun. Each contains 100 explicit target IDs and targeted searches; corresponding case headings match these IDs exactly. No repeated PHI IDs or exact normalized target-text collisions were found within the 500. The prior-case check found one unrelated numeric Persée article URL suffix (3133), not a PHI reference. The existing LGPN-Ling script was expanded and rerun for the Thespiai epichoric omega/omicron comparison; the taxonomy is not a person-level database. Neither name frequency nor a printed gap establishes missing letters.

@@ -24,6 +24,7 @@ QUERIES = {
     "Amphissa_exact_two_prefix": r"[α-ω]{2}ιδαμασ",
     "Amphissa_relax_iota": r"[α-ω]{3}δαμασ",
     "Locri_nominative_options": r"μελανευσ|μελανησ|πελλανευσ|πελανευσ|πελληνευσ",
+    "Thespiai_epichoric_omega": r"[α-ω]{5}[οω]νδασ",
 }
 
 def main():

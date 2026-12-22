@@ -73,3 +73,7 @@ The publisher's [electronic chapter catalogue](https://www.austriaca.at/3531-9in
 ### Thirteenth-sweep independent taxonomy check
 
 The [LGPN-Ling cross-check](lgpn-ling-nameform-cross-check.md) matches eleven nominative forms compatible with the exact five missing letters before the dotted rho, not just the four inflected dative forms returned by PHI. These include Onesidoros, Onymandros, Onēsandros and other candidates; period and geography still need filtering. Onesiphoros remains especially plausible in the regional dative comparanda and the neighboring foster-child name, but is not exhaustive or unique. The 2007 primary plate remains uninspected.
+
+### Sixteenth-sweep contextual follow-up
+
+A separate Roman Imperial Lydian funerary monument, [Sardis catalogue no. 671 (2019), Manisa Museum inv. 504](https://sardisexpedition.org/en/artifacts/m14-671), groups five foster children, including Onesimos, Telesphoros and Elpidephoros. It is an independent example of related auspicious names in a foster-family register, relevant to the co-occurrence of Elpidephoros and the incomplete On- name on PL17. But Onesimos does not fit the Hypaipa gap, and the two different inscriptions do not identify the same people. This contextual parallel shows why themed naming is plausible without making the proposed -phoros completion mandatory. No change to confidence in the exact missing letters; the original Hypaipa plate remains unchecked.

@@ -10,17 +10,17 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 
 ## Current status — 22 December 2026
 
-**1,616 distinct investigations completed across fifteen sweeps, with 92 reproducible search and cross-check scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **Nine potentially novel restoration loci remain, plus one concrete potential catalogue reconciliation. No novel reading or historical discovery has yet been verified.**
+**2,116 distinct investigations completed across sixteen sweeps, with 97 reproducible search and cross-check scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **Ten potentially novel restoration loci remain, plus one concrete potential catalogue reconciliation. No novel reading or historical discovery has yet been verified.**
 
-The counts represent examined inscriptions, not successful restorations or 1,616 separate Ithaca inference runs. The initial experiments used the Ithaca interface; subsequent sweeps primarily used reproducible corpus searches, comparison with scholarly editions, and manual/AI-assisted evidence assessment. Known-answer controls, duplicate editions, and extra follow-ups are excluded from the total. The searchable corpus contains 178,551 records; records are not necessarily distinct artifacts, and some include editorial reconstructions.
+The counts represent examined inscriptions, not successful restorations or 2,116 separate Ithaca inference runs. The initial experiments used the Ithaca interface; subsequent sweeps primarily used reproducible corpus searches, comparison with scholarly editions, and manual/AI-assisted evidence assessment. Known-answer controls, duplicate editions, and extra follow-ups are excluded from the total. The searchable corpus contains 178,551 records; records are not necessarily distinct artifacts, and some include editorial reconstructions.
 
-**Latest 200-case sweep:** independently recovered a cross-city Roman family comparison discussed by Thonemann in 2022 and corroborated several published Athenian and Spartan restorations. We also finally inspected the original Iasos photograph and printed transcription, and found an additional contemporary parallel supporting the proposed Stratos ethnic. Neither provides a conclusive missing-letter reading. The nine main review loci remain. See the [fifteenth sweep](#fifteenth-research-sweep) for all 200 cases and outcomes.
+**Latest 500-case sweep:** one new conditional name-restoration locus from the Thespian war memorial (probably 424 BCE) joins the shortlist. Both published transcriptions leave a five-letter opening before ΟΝΔΑΣ, and a fifth-century Boeotian name-form fits it. Independent name taxonomy shows competing possibilities, so neither the reading nor its novelty is verified. Further checks on the Locri curse tablet revealed that the artifact was reported missing after photography; existing photographs now matter more than an assumed autopsy. See the [sixteenth sweep](#sixteenth-research-sweep) for all 500 cases.
 
 ## Potentially novel contributions — awaiting specialist review
 
 **We have generated plausible candidate readings for real, damaged inscriptions that we have not found stated in the sources examined so far.** These are potentially novel *proposals*, not verified novel discoveries. The prior-publication search is incomplete, especially where the full original commentary or later corpora are unavailable. The searchable transcription alone cannot establish novelty.
 
-Nine particularly concrete candidate loci for specialist assessment are:
+Ten particularly concrete candidate loci for specialist assessment are:
 
 | Proposed contribution | What is new in our investigation | Novelty and verification boundary |
 |---|---|---|
@@ -33,16 +33,17 @@ Nine particularly concrete candidate loci for specialist assessment are:
 | [Delphi, FD III.2 170 (DM03)](cases/batch-delphi-manumissions.md): Ἄγω[ν Ἀριστίωνος] | A ten-letter father-name candidate for a witness; two independent documents dated c. 130–129 BC name Agon son of Aristion as a witness under the same priests. | In the older text the missing area could contain a separate witness rather than a patronymic. The 2019/2022 CID V critical edition and stone/squeeze are not checked; no prior proposal ruled out. |
 | [Athens, IG II² 2095 (AE19)](cases/batch-attic-ephebes.md): [Τελεσφόρος] | A wholly lost personal name before the partially preserved father's name Symphoros of Kephisia. A separate roster of AD 169/70 identifies Telesphoros with this father and deme; another matching father/deme supports a possible cohort link. | No physical gap measurement or surviving personal-name letters. A later same-father/deme Philippos is also known. The target is a fragmentary name list, not a securely dated cohort; the linked catalogue and Onomasticon do not supply the proposed name for this line. |
 | [Athens, Theban woman's epitaph, IG II² 8891 (AF15)](cases/batch-attic-funerary-prosopography.md): [Τιμ]άνθα / [Μελ]άνθα | Two conditional three-letter prefixes: the Assos name Timantha is attested as feminine in the third century BCE; a fifth/early-fourth-century BCE Boeotian block at Kreusis prints Melantha with a doubtful final alpha; its grammatical interpretation and gender remain uncertain. | Ginestí Rosell's 2012 autopsy and photographs (figs. 72–73, inspected) leave the name incomplete; PHI prints three dots but physical width is not established. Longer Kydrantha also exists. No matched person, no new reading established. |
+| [Thespiai, IG VII 1888 C.12 = IThesp 485 (CG060)](cases/sweep16-central-greece.md#cg060--phi-145376): [ΑΕΣΧΡ]ΟΝΔΑΣ / [ΑΙΣΧΡ]ΟΝΔΑΣ | The war-dead list retains ΟΝΔΑΣ with five printed missing positions; the archaic Tanagra attestation of the first spelling is a regional fifth-century comparator. | The target is stoichedon, but neither a measured photograph nor the full apparatus was checked. LGPN-Ling yields nine matching forms under epichoric omicron/omega equivalence; the Tanagra PHI record is undated and the attestation range is from the name taxonomy and grammars. No unique name or identity, novelty unestablished. |
 
 **What would count as a contribution?** A specialist can evaluate these proposals against the original stone, squeeze or photograph, letter placement, dialect and grammar, archaeological context, independent parallels, and all relevant editions. Two separate questions must be answered: (1) is the reconstruction justified by the evidence, and (2) has anyone already published it? A confirmed previously unknown reading or connection could become a new contribution; a confirmed known proposal is a positive methodological check, not novelty. Two focused questions were sent to the relevant editorial teams on 22 December 2026; no independent specialist assessment has yet been received. The source texts and reproducible searches are provided so a reviewer need not rely on an AI prediction.
 
 ## Additional evidence for a published conjecture
 
-**[Locri, SEG 47.1483](cases/batch-italy-sicily-prosopography.md): a rare name on a curse tablet.** D’Amore’s 1997 paper (p. 96, n. 8) questioned whether the proposed M-name [Μ]ελανέα had appropriate historical attestations beyond the material she knew. A separate mid-third-century BCE civic decree from [Kyme, IK 7, line 12](https://epigraphy.packhum.org/text/268277) preserves the relevant name stem in a prytanis’s genitive, Μελάνεο[ς]. This is an independent historical name-form comparator, not a new decipherment or proof of the original nominative, nor evidence of the same person. The 2010 Oxford LGPN V.A name index explicitly lists Μελανεύς; the full individual entry and whether later scholarship compared the two inscriptions remain to be checked. This is separate from the nine potentially novel loci and the catalogue reconciliation.
+**[Locri, SEG 47.1483](cases/batch-italy-sicily-prosopography.md): a rare name on a curse tablet.** D’Amore’s 1997 paper (p. 96, n. 8) questioned whether the proposed M-name [Μ]ελανέα had appropriate historical attestations beyond the material she knew. A separate mid-third-century BCE civic decree from [Kyme, IK 7, line 12](https://epigraphy.packhum.org/text/268277) preserves the relevant name stem in a prytanis’s genitive, Μελάνεο[ς]. This is an independent historical name-form comparator, not a new decipherment or proof of the original nominative, nor evidence of the same person. The 2010 Oxford LGPN V.A name index explicitly lists Μελανεύς. Lazzarini and Poccetti (2018, pp. 243–245, no. 9) still leave both name forms open and report that the tablet has gone missing; the 2019 discussion reproduces the 2013 edition without filling the initials. The full 1999 and 2013 apparatus and LGPN individual entry remain to be checked. The comparison’s priority is unestablished. This is separate from the ten potentially novel loci and the catalogue reconciliation.
 
 ## Catalogue corrections and duplicate records
 
-This is a separate contribution category: correcting scholarly data links and metadata is useful even without deciphering a new letter. One concrete potential reconciliation is ready to raise with the relevant database editors; it is not counted among the nine tentative reading loci.
+This is a separate contribution category: correcting scholarly data links and metadata is useful even without deciphering a new letter. One concrete potential reconciliation is ready to raise with the relevant database editors; it is not counted among the ten tentative reading loci.
 
 | Case | Evidence and proposed review |
 |---|---|
@@ -128,7 +129,8 @@ This is why a corpus match is only the beginning. The Kos example is particularl
 | Cyprus, Crete, Aeolis/Mysia/Pergamon, Attic funerary, Boiotia | 100 | 1,016 |
 | Attic civic and associations, Delphi, Olympia/Epidauros, Rhodes, Euboea, Phrygia, Lycia/Pamphylia, Macedonia, Thessaly | 200 | 1,216 |
 | Aitolia/Akarnania, Lokris/Phokis, Kos, Cyclades, Lydia, Caria, Attic ephebic and funerary, Thrace/Danube, northern Black Sea | 200 | 1,416 |
-| Chios, Lesbos/Tenedos, Boiotia, Delphi manumissions, Ionia, Mysia/Pergamon, Peloponnese, Epirus/Corcyra, Attic demes, Attic decrees/inventories | 200 | **1,616** |
+| Chios, Lesbos/Tenedos, Boiotia, Delphi manumissions, Ionia, Mysia/Pergamon, Peloponnese, Epirus/Corcyra, Attic demes, Attic decrees/inventories | 200 | 1,616 |
+| Aegean, central Greece, western Anatolia, Attica, western and northern Greece | 500 | **2,116** |
 
 [Browse all case notes](cases/) · [Reproduce the search tests](scripts/README.md) · [Research protocol](PROTOCOL.md)
 
@@ -450,6 +452,29 @@ All 200 new target IDs are in the pinned corpus, unique and absent from earlier 
 - **Earlier-candidate follow-ups:** the original Iasos 1969 figure 45 and transcription no. 47 are finally visually checked via the public embedded reader: the initial edition leaves the ethnic wholly blank, while no. 45 on the same block has the single-sigma Mylasian form. The reproduction is too worn to measure the gap or confirm letters. Stratos' proposed Φοι[τιᾶνος] is correctly accented as a genitive, and a third-century Delphic decree supplies a third comparison with the same official-list usage, but the preceding personal name is conjectural and the target's stone remains missing.
 
 No new high-priority candidate is added solely on the strength of a name-shape match. Nine provisional restoration loci and one possible catalogue reconciliation remain under review.
+
+### Sixteenth research sweep
+
+| Region / document group | New targets | Detailed cases |
+|---|---:|---|
+| Aegean (Chios, Lesbos/Tenedos, Rhodes and Kos) | 100 | [Case notes](cases/sweep16-aegean.md) |
+| Central Greece (Boiotia, Delphi, Thessaly and Phokis/Lokris) | 100 | [Case notes](cases/sweep16-central-greece.md) |
+| Western Anatolia (Ionia, Mysia, Caria, Lydia, Phrygia) | 100 | [Case notes](cases/sweep16-western-anatolia.md) |
+| Attica (civic records, inventories, rosters and dedications) | 100 | [Case notes](cases/sweep16-attica.md) |
+| Western and northern Greece (Peloponnese, Epirus, Macedonia, Thrace) | 100 | [Case notes](cases/sweep16-west-north.md) |
+| **Sixteenth sweep total** | **500** | |
+| **All sixteen sweeps** | **2,116** | |
+
+All five new scripts were independently rerun successfully. The 500 explicitly listed target IDs are present in the pinned corpus, unique across the five groups and absent as PHI IDs from earlier committed notes and scripts. They all have corresponding individual case entries. Known alternate editions are comparanda, not new targets; distinct record IDs do not guarantee distinct physical stones. This enlarged pass mixes unresolved-lacuna screening and retrospective checks of editorial supplements rather than claiming 500 independent decipherments.
+
+- **Thespiai (new conditional review locus):** [IG VII 1888 C.12](cases/sweep16-central-greece.md#cg060--phi-145376) is a name on a war memorial, traditionally dated 424 BCE. Two editions preserve the same five-position mask before ΟΝΔΑΣ. The regional comparator ΑΕΣΧΡΟΝΔΑΣ fits the archaic alphabet and printed width; independent taxonomy and dialect checks reveal alternatives, and the original apparatus and photograph remain unavailable. Added as the tenth tentative locus, not a discovery.
+- **Attica:** a lost sponsor's name in a 327/6 BCE Dionysia dedication might be Ktesippos son of Chabrias, but a scholarly thesis explicitly excludes that year for his recorded victory. The original 1837 copy of the lost comparison inscription was visually inspected; it has no preserved Aixone demotic and no date. No restoration promoted.
+- **Aegean:** an undated Chios corpus entry supplies consular names independently corresponding to 148 CE, a known dating rather than new chronology. Separate personal-name and office comparisons show plausible connections but not identity; later Kos and Lesbos editions contain already-published corrections.
+- **Western Anatolia:** the rare joint priestly titles in Miletos/Didyma, a Pergamon dual cult and Thyateiran high-priestly family genealogy were corroborated via separate inscriptions. Missing text and name identity are not recoverable solely from these parallels.
+- **Western/northern Greece:** independent Spartan honorific texts and Butrint manumissions corroborate existing name and title restorations. A matched Leukopetra pair shares the same AD 239 date and officials, confirming published context. A Thracian family comparison recovers a previously published correction of a Roman prefect's identity.
+- **Previous-locus follow-ups, not counted as new targets:** Locri's 2018 and 2019 publications leave the incomplete name unresolved and the former reports the tablet missing; the 1999 and 2013 critical apparatus still need checking. The digital RICIS search returns 27 Delos entries but none for the relevant ID 1442 record, so the printed 2005 entry remains needed. Sardis catalogue no. 671 supplies a separate foster-family naming comparison for Hypaipa without forcing the proposed name.
+
+Ten tentative restoration loci, one possible catalogue reconciliation and the Locri name-form comparator remain separate categories. No verified new decipherment or confirmed priority.
 
 **Leading comparisons from the fourth sweep:**
 
