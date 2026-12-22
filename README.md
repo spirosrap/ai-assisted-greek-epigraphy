@@ -10,7 +10,7 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 
 ## Current status — 22 December 2026
 
-**716 distinct investigations completed across nine sweeps, with 46 reproducible search scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **Potentially novel proposals have been identified; no novel reading or historical discovery has yet been verified.**
+**816 distinct investigations completed across ten sweeps, with 51 reproducible search scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **Eight potentially novel restoration candidates remain, plus one concrete potential catalogue reconciliation. No novel reading or historical discovery has yet been verified.**
 
 The counts represent examined inscriptions, not successful restorations. Known-answer controls, duplicate editions, and extra follow-ups are excluded from the total. The searchable corpus contains 178,551 records; records are not necessarily distinct artifacts, and some include editorial reconstructions.
 
@@ -25,13 +25,28 @@ Eight particularly concrete candidate loci for specialist assessment are:
 | [Hypaipa, SEG 57.1168](cases/batch-phrygia-lydia.md): Ὀν[ησιφό]ρῳ | A five-letter supplement for a foster child's damaged name, with two matching regional attestations of the name. | No exact proposal located in the checked sources; the 2007 chapter is identified but access is gated, and the plate has not been inspected. Other exact-length names exist. |
 | [Stratos, IG IX.1² 2:393](cases/batch-western-mainland.md): Φοι[τιανός] | An ethnic designation with two regional comparanda fitting the estimated gap. | The original printed apparatus inspected leaves it incomplete and debates the person's role. An exhaustive later-literature check and physical verification are lacking. |
 | [Iasos, I.Iasos 217](cases/batch-caria.md): Κρυασσεύς / Μυλασσεύς | A constrained shortlist of regional ethnics for a donor whose origin is missing. | Crowther's catalogue leaves the donor unidentified. Neither candidate is unique; the first edition's photograph must be inspected and earlier/later proposals checked. |
-| [Delos, ID 1442](cases/batch-delos.md): Κτησίππου | A proposed donor-name supplement based on the same gift sequence in two later inventories. | Bruneau (1970) and Van Straten (1981) already identified the objects across the inventories. Bruneau names Ktesippos from ID 1444, not the specific supplement in ID 1442; the 1935 apparatus has not been checked. The archival photograph did not settle the reading. |
+| [Delos, ID 1442](cases/batch-delos.md): Κτησίππου | A proposed donor-name supplement based on the same gift sequence in two later inventories. | Bruneau (1970) and Van Straten (1981) already identified the objects across the inventories. Bruneau names Ktesippos from ID 1444, not the specific supplement in ID 1442; the 1935 apparatus and later RICIS 202/0428 commentary have not been checked. The archival photograph did not settle the reading. |
 | [Samos, IG XII 6.1.178](cases/batch-samos.md): [Κα]λ̣[λι]λάου | Rare nine-letter name fits the dots and preserved suffix of a festival organizer; one unbracketed comparator from Delphi (196 BC). | The printed IG apparatus and BBAW image were inspected: no such proposal in that apparatus, but the worn image cannot settle the letters. The 1999 article and later scholarship need checking. |
 | [Athens, Agora XV 21 (AR05)](cases/batch-attic-rosters.md): [Ἀρχέβ]ιος / [Χαρίσ]ιος | Two documented fourth-century men of Lamptrai fit a five-letter gap before ΙΟΣ in a civic list. Archebios is attested in dated Athenian records before and after the estimated date. | Stroud's original 1972 edition and current AIO leave this line unrestored. The complete 2026 Athenian Onomasticon reveals Charisios as a genuine competing candidate, with his contemporaneous Samian cleruchic council service a caveat. Neither reading is established. |
 | [Delphi, FD III.2 170 (DM03)](cases/batch-delphi-manumissions.md): Ἄγω[ν Ἀριστίωνος] | A ten-letter father-name candidate for a witness; two independent documents dated c. 130–129 BC name Agon son of Aristion as a witness under the same priests. | In the older text the missing area could contain a separate witness rather than a patronymic. The 2019/2022 CID V critical edition and stone/squeeze are not checked; no prior proposal ruled out. |
 | [Athens, IG II² 2095 (AE19)](cases/batch-attic-ephebes.md): [Τελεσφόρος] | A wholly lost personal name before the partially preserved father's name Symphoros of Kephisia. A separate roster of AD 169/70 identifies Telesphoros with this father and deme; another matching father/deme supports a possible cohort link. | No physical gap measurement or surviving personal-name letters. A later same-father/deme Philippos is also known. The target is a fragmentary name list, not a securely dated cohort; the linked catalogue and Onomasticon do not supply the proposed name for this line. |
 
 **What would count as a contribution?** A specialist can evaluate these proposals against the original stone, squeeze or photograph, letter placement, dialect and grammar, archaeological context, independent parallels, and all relevant editions. Two separate questions must be answered: (1) is the reconstruction justified by the evidence, and (2) has anyone already published it? A confirmed previously unknown reading or connection could become a new contribution; a confirmed known proposal is a positive methodological check, not novelty. Expert review is requested in principle, but has not yet been obtained. The source texts and reproducible searches are provided so a reviewer need not rely on an AI prediction.
+
+## Catalogue corrections and duplicate records
+
+This is a separate contribution category: correcting scholarly data links and metadata is useful even without deciphering a new letter. One concrete potential reconciliation is ready to raise with the relevant database editors; it is not counted among the eight tentative readings.
+
+| Case | Evidence and proposed review |
+|---|---|
+| **Fayoum, Louvre MND 856 / Ma 4979 — likely duplicate association records** | Both [CAPInv. 73](https://assocgr.saxo.sc.ku.dk/CAPI/viewing.php?id=73&view=resultassoc) and [CAPInv. 1914](https://ancientassociations.ku.dk/assoc/viewing.php?id=1914&view=resultassoc) cite TM 6544 and refer to the same inscription, yet give different locations, military-title readings (*laarches* vs *ilarches*) and certainty about an association. The [Louvre catalogue](https://collections.louvre.fr/ark:/53355/cl010278459) and [Oxford CPI 257 (2025)](https://cpi.csad.ox.ac.uk/CPI-II/CPI-257.html) support Fayoum and *ilarches*. Ask the Inventory editors whether these distinct database identifiers should be linked or reconciled. Same-object evidence is checkable now; whether to merge or amend records remains their decision. [Full case](cases/batch-egypt-prosopography.md). |
+
+**Previously published corrections located in older corpus records (not new discoveries):**
+
+- **Bechet amphora, SEG 49.1021:** a 2023 autopsy supersedes the older Euphranor/Eukrates reading with Euanor/Damokrates III; two distinct stamps support the revised date and eponym/month pairing. [Lower Danube notes](cases/batch-lower-danube.md).
+- **Meydancık Kalesi, PHI 286885:** Brixhe's 1989 revised text, reproduced in Fischer-Bovet (2023), identifies Meas son of Molesis, an Aspendian lampadarch. The earlier record is still fragmentary; inconsistent SEG reference numbers need checking. [Cilicia notes](cases/batch-cilicia-cappadocia.md).
+
+[Prepared specialist questions and official feedback routes](cases/review-queries.md) for the catalogue case and the Athenian roster. No outreach or editor acceptance yet.
 
 ## Most promising unresolved candidates
 
@@ -99,7 +114,8 @@ This is why a corpus match is only the beginning. The Kos example is particularl
 | Inland and Northern Anatolia, Cyrenaica/North Africa, Cyclades, Peloponnese | 100 | 416 |
 | Aphrodisias, Samos/Ikaria, Roman diaspora, Attic sanctuaries, Macedonia/Thrace | 100 | 516 |
 | Ephesos, Miletos/Didyma, Bithynia, Attic rosters, Argolid/Corinthia/Achaia | 100 | 616 |
-| Smyrna/Erythrai, Delphi manumissions, Pisidia/Pamphylia, Attic ephebes, Kos/Rhodes | 100 | **716** |
+| Smyrna/Erythrai, Delphi manumissions, Pisidia/Pamphylia, Attic ephebes, Kos/Rhodes | 100 | 716 |
+| Egypt/Nubia, Chios/Lesbos/Troas, Cilicia/Cappadocia, Eleusis, Lower Danube | 100 | **816** |
 
 [Browse all case notes](cases/) · [Reproduce the search tests](scripts/README.md) · [Research protocol](PROTOCOL.md)
 
@@ -271,6 +287,27 @@ All five new scripts were rerun. One new target (PHI 4230) had appeared previous
 - **Pisidia:** distinct Tymandos dedication supports the rare Plouristr- ethnic stem; another Termessos monument corroborates a priest's daughter and son-in-law, and a Selge family dedication corroborates a long restored name. No uniquely established new reading.
 - **Kos and Rhodes:** five printed IG editions and a high-resolution squeeze were inspected. The squeeze shows that the geographical supplement in IG XII4.1.5 is a prior conjecture, not surviving letters. Local name and patronymic comparisons from dated civic lists corroborate several existing suggestions.
 - **Previous shortlist:** actual Termessos 2007 apparatus and photograph now checked: Θεοδότη was already proposed. Removed from potential novelty. The Iasos 1993 study supplies an exact stone location and wider dating, but no restored ethnic.
+
+### Tenth research sweep
+
+| Research group | Distinct uncertain targets | Record |
+|---|---:|---|
+| Egyptian and Nubian personnel and dedications | 20 | [Batch notes](cases/batch-egypt-prosopography.md) |
+| Chios, Lesbos, and Troas | 20 | [Batch notes](cases/batch-chios-lesbos-troas.md) |
+| Cilicia and Cappadocia | 20 | [Batch notes](cases/batch-cilicia-cappadocia.md) |
+| Eleusinian prosopography | 20 | [Batch notes](cases/batch-eleusis-prosopography.md) |
+| Lower Danube, Scythia Minor, Moesia and Dacia | 20 | [Batch notes](cases/batch-lower-danube.md) |
+| **Tenth sweep total** | **100** | |
+| **All ten sweeps** | **816** | |
+
+The 100 distinct PHI target IDs were checked against all earlier case notes; none occurred in them. No additions or withdrawals from the eight strongest restoration candidates. One new, separate catalogue correction candidate was documented.
+
+- **Egypt:** one likely duplicate CAPInv association with conflicting metadata, cross-checked against the official Louvre catalogue and 2025 Oxford translation. Two devotional graffiti by a cavalryman named Crispus with the same two brothers support a probable family linkage; different units and missing chronology caution against transferring names or identifying his horse.
+- **Chios:** the original 1913 edition confirms the six-slot personal-name gap before -τος Ἀντιμάχου, but dates it to the late third century BCE. The independent Rhodian comparator Eukleitos son of Antimachos is dated c. 100–68 BCE. Thus the same-person hypothesis fails chronologically; a name-shape candidate alone is not promoted to the shortlist. Clodius and Archiades remain weaker, conditional name completions.
+- **Cilicia:** the later edition already supplies the missing patronymic, origin and office of Meas. Independent comparanda corroborate known civic titles and priestly offices without establishing newly deciphered names.
+- **Eleusis:** an uncommon ΤΥ?ΙΧΙΔΟΥ pattern has no literal match; the closest attested Boeotian form requires additional letters. The proposed Claudius Lysiades has an independently attested civic role but exceeds the apparent width. Both remain unpromoted.
+- **Lower Danube:** 2023 examination of the Bechet amphora supersedes an older conjecture; corrected stamps have independently attested parallels. Newer editions also correct other records and expose alternate editions as duplicate evidence.
+- **Delos follow-up:** the exact RICIS 202/0428 reference has been identified; digital retrieval failed for it and neighbouring controls. Roussel's 1915 study supplies independent known donor and gift evidence but not the particular lost name in ID 1442. Current candidate remains tentative.
 
 **Leading comparisons from the fourth sweep:**
 

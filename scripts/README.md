@@ -132,3 +132,15 @@ python3 scripts/batch_attic_ephebes.py data/onomasticon_current.json
 ```
 
 The last script tests the independent public [Athenian Onomasticon dataset](https://athnames.org/onomasticon_current.json) (version 20260803), rather than running a PHI corpus search. The paired case note records each PHI target and relevant distinct inscriptions. One record appeared earlier as a comparator only; all 100 are new targets. The Termessos and Iasos original-edition follow-ups are not counted as additional targets.
+
+## Tenth sweep
+
+```sh
+python3 scripts/batch_egypt_prosopography.py data/iphi.json
+python3 scripts/batch_chios_lesbos_troas.py data/iphi.json
+python3 scripts/batch_cilicia_cappadocia.py data/iphi.json
+python3 scripts/batch_lower_danube.py data/iphi.json
+python3 scripts/batch_eleusis_prosopography.py data/onomasticon_current.json data/iphi.json
+```
+
+The Eleusinian script uses the 20260803 Athenian Onomasticon snapshot and PHI corpus in that order. The 100 unique targets were checked against all earlier case notes. The case files report negative searches, edition supersessions and independent comparanda separately from potential new readings. The Delos and Chios primary-edition follow-ups were not counted as extra targets.
