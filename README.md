@@ -10,7 +10,7 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 
 ## Current status — 22 December 2026
 
-**Exploratory. No new epigraphic reading or historical discovery is claimed.**
+**63 distinct uncertain-inscription investigations completed on 22 December 2026**, plus known-answer controls and a supplementary dating test (not counted). The task was to make at least 50 evidence-tested attempts, not to claim 50 decipherments. We tested proposed letters, missing names, formulae, identifications, and interpretations; some cases have candidate completions and others have useful negative results. **No new epigraphic reading or historical discovery is established.**
 
 | Case | What we tested | Outcome |
 |---|---|---|
@@ -21,6 +21,30 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 | [Agora XVI 340: Severan decree](cases/05-severan-exegete.md) | Search for civic decisions following the advice of a Pythian interpreter | One independent Delphic comparandum, in two editions; no decision between competing restorations. |
 | [Delphic Dodekais, four inscription cases](cases/06-09-dodekais.md) | Test three personal identifications and one disputed ritual word | Same-year councillor candidate for Dionysodoros; possible family links; one lexical comparison reinforces existing emendation. No identification established. |
 | [Two Marathon-list fragments](cases/10-11-marathon-fragments.md) | Photograph and letter-group comparison against the known names | Neither matches the full preserved sequence. The letters do not determine new names. |
+
+### Extended research sweep
+
+| Research group | Distinct uncertain targets | Record |
+|---|---:|---|
+| Initial cases and further Delphi/Marathon comparisons (cases 02–11) | 10 | Individual case notes above |
+| Rhamnous decrees | 12 | [Batch notes](cases/batch-rhamnous.md) |
+| Attic leases and property records | 10 | [Batch notes](cases/batch-attic-leases.md) |
+| Delphi council rosters | 10 | [Batch notes](cases/batch-delphic.md) |
+| Northern Greece and Macedonia | 11 | [Batch notes](cases/batch-northern.md) |
+| Funerary inscriptions | 10 | [Batch notes](cases/batch-funerary.md) (plus one dating check) |
+| **Total** | **63** | |
+
+**Most promising candidates for a second pass:**
+
+- **Delphi, FD III 1:301 (D05)**: the name Ἀριστομάχου fits the eight missing letters after ΑΡΙ (preserved in the parallel grant) and the same archon and two councillors recur in other grants. One comparator itself has restored letters. This is a concrete, checkable proposed completion—not a verified reading or a claim of priority.
+- **Delphi, FD III 1:437 (D07)**: Κλεοβούλου exactly fits the nine-letter gap followed by upsilon; another decree attests a closely matching councillor roster and preserves Κλεοβού-. The archon is uncertain and source editions require further examination.
+- **Eleutheroupolis, SEG 51.816 (N11)**: a Beroian inscription of approximately the same period independently attests the disputed name form Μαντοῦς; that favors, but cannot prove, the M alternative over D.
+- **Thessalonike, IG X.2.1 602 (N02)**: two contemporary local formula parallels suggest a treasury as the recipient of a tomb penalty; the end of the clause is missing.
+- **Attic funerary Polla, IG II² 11883a**: a distinct inscription in Metropolis has the corresponding daughter-of-Quintus form, lending support to one of the existing name interpretations.
+- **Attic funerary IG II² 11134**: Δαμώ is a third four-letter candidate for a name ending -μώ, alongside the editors’ Δημώ and Τιμώ. An independently dated Attic epitaph confirms that Δαμώ was a real name. This is a candidate for further physical checking, not a new reading.
+- **Dodekais, F.Delphes III 2:61 (case 06)**: a man named Dionysodoros appears in a councillor list from the same archonship, with two members also present in the delegation. The patronymics and deme are insufficient for an identification; the damaged spaces need inspection.
+
+The highest-value next work is checking these particular candidates against original editions, measurements, photos/squeezes, and specialist prosopographical work; no new reading should be published without those checks.
 
 The next useful question is whether retrieval across an inscription corpus, combined with independent visual and historical constraints, can reveal a connection not already identified in the literature. We will distinguish hypotheses, sources, negative results and independently checkable evidence.
 
