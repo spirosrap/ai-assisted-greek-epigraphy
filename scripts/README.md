@@ -54,3 +54,15 @@ python3 scripts/batch_thessaly.py data/iphi.json
 ```
 
 All five completed successfully on the same pinned corpus. The case notes flag modern corrections, alternative editions, possible forgeries, definite published prior proposals, and unresolved physical evidence.
+
+## Fourth sweep
+
+```sh
+python3 scripts/batch_ionia.py data/iphi.json
+python3 scripts/batch_caria.py data/iphi.json
+python3 scripts/batch_egypt.py data/iphi.json
+python3 scripts/batch_western_greek.py data/iphi.json
+python3 scripts/batch_aeolis_mysia.py data/iphi.json
+```
+
+The five regional scripts use the same pinned corpus. Case notes identify actual uncertainties, successful and unsuccessful comparative tests, and published corrections or proposals that should not be counted as discoveries.

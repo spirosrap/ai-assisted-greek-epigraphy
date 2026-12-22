@@ -1,0 +1,47 @@
+#!/usr/bin/env python3
+"""Aeolis/Mysia epigraphic tests; corpus forms are normalized, not diplomatic."""
+import json,re,sys
+xs=json.load(open(sys.argv[1] if len(sys.argv)>1 else '/tmp/greek-epigraphy-corpus/iphi.json'))
+local_regions={'Aeolis','Mysia','Mysia Kaikos, Pergamon','Mysia Upper Kaikos / Lydia'}
+def clean(t):return re.sub(r'[\[\]()]','',t)
+def masked(t):return re.sub(r'\[[^\]]*\]|\([^)]*\)', '#',t)
+def check(label,p,local=True,strict=True,limit=30):
+    r=re.compile(p);out=[]
+    for x in xs:
+        if local and x['region_sub'] not in local_regions:continue
+        t=(masked if strict else clean)(x['text'])
+        if (m:=r.search(t)):out.append((x['id'],x['region_sub'],x['date_str'],t[max(0,m.start()-10):m.end()+15]))
+    print(label,p,'bracket-excluded' if strict else 'restored-inclusive',len(out),out[:limit])
+check('268280 incomplete Aristo- with Pergamene ethnic',r'\bαριστ[α-ω]+ περγαμηνωι?\b',False,True)
+check('268280 local Aeolian benefactor grammar',r'ευεργετα εοντι δεδοσθ',True,True)
+check('268280 local privilege sequence',r'προξενιαν και προεδριαν και ατελειαν παντων',True,True)
+check('268254 Demetrios son of Poseidippos',r'δ[ηα]μ[ηα]τρι[α-ω]+ ποσειδιππ[α-ω]+',False,True)
+check('268254 uncertain benefaction verb',r'κα(?:ι)? ευεργετει ταμ πολιν',True,True)
+check('268254 Aeolian house ownership',r'οικιας εγκτησιν',True,True)
+check('268254 tribe clause',r'φυλαν.{0,15}βολλ[α-ω]+',True,False)
+check('301865 Alexander Pergamene',r'αλεξανδρ[α-ω]+(?: [α-ω]+)? περγαμην[α-ω]+',False,True)
+check('301865 announcement formula Aeolian',r'αν[αγγ]{2,5}[α-ω]+.{0,15}ταν? τιμαν|αν[αγγ]{2,5}[α-ω]+.{0,15}ταν? τιμαν',True,False)
+check('288472 Hippomedon regional name',r'ιππομεδον[α-ω]+',True,True)
+check('288472 royal panegyris',r'πανηγυρ[α-ω]+.{0,18}βασιλ[α-ω]+|βασιλ[α-ω]+.{0,18}πανηγυρ[α-ω]+',False,True)
+check('301899 right thigh/skin terms',r'σκελος δεξιον.{0,15}δερμα|δερμα.{0,15}σκελος δεξιον',False,True)
+check('301899 Athena Nikephoros sacrifice',r'θυ[α-ω]+.{0,15}νικηφορωι? αθηναι?',True,True)
+check('355906 Laonikos son of Euippos',r'λαονικ[α-ω]+ ευιππ[α-ω]+',False,True)
+check('355906 Ep(i)nikos etc father Euippos',r'\b(?:επινικ|ευνικ)[α-ω]+ ευιππ[α-ω]+',False,True)
+check('355906 reversed names',r'ευιππ[α-ω]+ λαονικ[α-ω]+',False,True)
+check('355906 candidate name roots',r'\b(?:λαονικ|επινικ|ευνικ|ευιππ)[α-ω]+\b',True,True,limit=40)
+check('355923 Menekrates Menonos',r'μενεκρατ[α-ω]+ μενων[α-ω]+',False,True)
+check('355923 Asklep(i)odorus Artemonos',r'ασκληπιοδωρ[α-ω]+ αρτεμων[α-ω]+',False,True)
+check('355923 Asklepiades Artemonos',r'ασκληπιαδ[α-ω]+ αρτεμων[α-ω]+',False,True)
+check('355915 Nikias Hermogenes',r'νικια[α-ω]+ ερμογεν[α-ω]+',False,True)
+check('355915 Aeolian council motion',r'γνωμα στραταγων',True,True)
+check('302058 Aelianus Laibius',r'αιλιαν[α-ω]+ λαιβ[α-ω]+',False,False)
+check('302058 Aelianus variants',r'αιλιαν[α-ω]+ (?:λαιβ|λαβ|λαιου)[α-ω]+',True,True)
+check('302058 Aelius Theodotos',r'αιλι[α-ω]+ θεοδοτ[α-ω]+',True,True)
+check('301883 Megistermos son of Attalos',r'μεγιστερμ[α-ω]+ ατταλου',False,True)
+check('301883 Megistermos general',r'μεγιστερμ[α-ω]+',False,True)
+check('301883 other delegates pair',r'βακχι[α-ω]+ ευδημου|σκαμων[α-ω]+ ασκλαπωνος',False,True)
+check('355906 Euippos son of Laonikos inclusive',r'ευιππ[α-ω]+ λαονικ[α-ω]+',True,False)
+check('301883 Megistermos restored-inclusive',r'μεγιστερμ[α-ω]+',False,False)
+check('288472 Hippomedon both nominative and inflected',r'ιππομεδ[οω]ν[α-ω]*',False,True)
+check('268254 Demetrios son Poseidippos inclusive',r'δ[ηα]μ[ηα]τρι[α-ω]+ ποσειδιππ[α-ω]+',False,False)
+check('301865 proclamation in dialect',r'αναγγελ[α-ω]+.{0,20}ποιησ[α-ω]+',True,True)

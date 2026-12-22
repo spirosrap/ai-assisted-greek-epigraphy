@@ -10,7 +10,7 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 
 ## Current status — 22 December 2026
 
-**165 distinct uncertain-inscription investigations completed on 22 December 2026** (63 + 51 + 51 across three sweeps), plus known-answer controls and a supplementary dating test (not counted). The task was to make at least 50 evidence-tested attempts, not to claim 50 decipherments. We tested proposed letters, missing names, formulae, identifications, and interpretations; some cases have candidate completions and others have useful negative results. **No new epigraphic reading or historical discovery is established.**
+**216 distinct uncertain-inscription investigations completed on 22 December 2026** (63 + 51 + 51 + 51 across four sweeps), plus known-answer controls and a supplementary dating test (not counted). The task was to make at least 50 evidence-tested attempts, not to claim 50 decipherments. We tested proposed letters, missing names, formulae, identifications, and interpretations; some cases have candidate completions and others have useful negative results. **No new epigraphic reading or historical discovery is established.**
 
 | Case | What we tested | Outcome |
 |---|---|---|
@@ -58,9 +58,34 @@ Each of the five additional scripts was executed successfully on the same 178,55
 | Black Sea Greek inscriptions | 11 | [Batch notes](cases/batch-black-sea.md) |
 | Thessaly | 10 | [Batch notes](cases/batch-thessaly.md) |
 | **Third sweep total** | **51** | |
-| **All three sweeps** | **165** | |
+| **First three sweeps** | **165** | |
 
 All five additional scripts ran successfully. The 51 new targets have distinct PHI identifiers; the regional groups do not overlap the previous sweeps. Later editions and published alternative readings were checked when available; a candidate recovered from a known source is not a new discovery.
+
+### Fourth research sweep
+
+| Research group | Distinct uncertain targets | Record |
+|---|---:|---|
+| Ionia (Miletos and Priene) | 10 | [Batch notes](cases/batch-ionia.md) |
+| Caria | 10 | [Batch notes](cases/batch-caria.md) |
+| Egypt | 11 | [Batch notes](cases/batch-egypt.md) |
+| Sicily and Magna Graecia | 10 | [Batch notes](cases/batch-western-greek.md) |
+| Aeolis and Mysia | 10 | [Batch notes](cases/batch-aeolis-mysia.md) |
+| **Fourth sweep total** | **51** | |
+| **All four sweeps** | **216** | |
+
+Reproducible corpus comparisons and checks against editions were performed for all five groups. An extra control from Messina was excluded: an already-published fragment join recovers the merchant's epitaph. Earlier literature and duplicate editions remain decisive controls.
+
+**Leading comparisons from the fourth sweep:**
+
+- **Iasos, I.Iasos 217:** two regional place-of-origin names (ethnics), Κρυασσεύς and Μυλασσεύς, fit a five-letter estimated gap preceding preserved -σεύς; neither can be assigned to the donor without additional evidence. Crowther's published catalogue also leaves this ethnic incomplete.
+- **Selinous, Bettarini Defixiones 4:** a partly lost name on a curse tablet may be Διόνδας, found in another approximately contemporary curse tablet from the same city. The comparator is itself uncertain, and the missing left edge may hide a longer name. The modern catalogue identifies the exact artifact and relevant published plate.
+- **Philae 41:** a separate contemporary-region inscription explicitly confirms a strategist's combined Pathyrite and Latopolite jurisdictions, supporting the proposed lost district but not the official's identity.
+- **Miletos VI.3 1222:** an alternative reading of a sacrificial regulation follows the same formula elsewhere in the city. Carbon published this correction in 2021; independent reproduction is a methodological check, not novelty.
+- **Antinooupolis, SEG 27.1031:** the distinctive proposed imperial title identifying Augustus with Zeus Eleutherios is independently attested in a Dandara dedication from the same regnal year (18). Bingen had already published the restoration.
+- **Kyme, SEG 47.1658:** a different local decree attests the same two names in reversed father/son order, supporting the plausibility of one existing restoration only; this is not a genealogical identification.
+
+**Additional follow-ups on previous sweeps:** the actual photograph and current personal-name catalogue for the Attic stele ending -μώ do not favor Δαμώ over the editors' more common alternatives; the damaged area is lost. For Olbia, another contemporary magistrate named Maniagos provides an alternative father-name context. For Atrax, the complete commentary is in the printed 2016 corpus; no freely readable copy was found. These results reduce certainty rather than inflate the shortlist.
 
 **Leading candidates and comparisons from the third sweep:**
 
@@ -86,7 +111,7 @@ All five additional scripts ran successfully. The 51 new targets have distinct P
 - **Eleutheroupolis, SEG 51.816 (N11)**: a Beroian inscription of approximately the same period independently attests the disputed name form Μαντοῦς; that favors, but cannot prove, the M alternative over D.
 - **Thessalonike, IG X.2.1 602 (N02)**: two contemporary local formula parallels suggest a treasury as the recipient of a tomb penalty; the end of the clause is missing.
 - **Attic funerary Polla, IG II² 11883a**: a distinct inscription in Metropolis has the corresponding daughter-of-Quintus form, lending support to one of the existing name interpretations.
-- **Attic funerary IG II² 11134**: Δαμώ is a third four-letter candidate for a name ending -μώ, alongside the editors’ Δημώ and Τιμώ. An independently dated Attic epitaph confirms that Δαμώ was a real name. This is a candidate for further physical checking, not a new reading.
+- **Attic funerary IG II² 11134**: Δαμώ is a third four-letter candidate for a name ending -μώ, alongside the editors’ Δημώ and Τιμώ. A contemporary epitaph of a Herakleian woman confirms the name in Attica, but the published photograph cannot distinguish the proposed names; the onomasticon favors the more common editorial options. Lower-priority hypothesis, not a new reading.
 - **Dodekais, F.Delphes III 2:61 (case 06)**: a man named Dionysodoros appears in a councillor list from the same archonship, with two members also present in the delegation. The patronymics and deme are insufficient for an identification; the damaged spaces need inspection.
 
 The highest-value next work is checking the remaining shortlisted candidates against original editions, measurements, photos/squeezes, and specialist prosopographical work, particularly the Kos family name, the Delos donor-name supplement, the Olbian magistrate and Olympia roster; no new reading should be published without those checks.
