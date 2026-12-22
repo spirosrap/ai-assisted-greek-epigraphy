@@ -18,6 +18,7 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 | [AIO 3709: a damaged agricultural lease](cases/02-aio-3709.md) | Examine an unresolved potential month name, compare readings and test a known rental clause | No month in the two exploratory restoration lists; the control also missed its known month but retrieved the source. Published photograph inspected, letter not independently resolved. |
 | [SEG 70.39: honorand Medon?](cases/03-medon.md) | Search for repeated names and inscription layout across 178,551 corpus records | Two broader formula parallels found; neither resolves the name or exact formula. |
 | [AIUK 4.7 no. 4: possible imperial letter](cases/04-imperial-letter.md) | Test chronological distribution of proposed proclamation language | 54 exact-form records; no securely dated late-antique match located. Supports editorial caution, not a new reading. |
+| [Agora XVI 340: Severan decree](cases/05-severan-exegete.md) | Search for civic decisions following the advice of a Pythian interpreter | One independent Delphic comparandum, in two editions; no decision between competing restorations. |
 
 The next useful question is whether retrieval across an inscription corpus, combined with independent visual and historical constraints, can reveal a connection not already identified in the literature. We will distinguish hypotheses, sources, negative results and independently checkable evidence.
 

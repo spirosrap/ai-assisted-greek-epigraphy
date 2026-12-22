@@ -63,10 +63,23 @@ def imperial(data):
         print(word, len(matches), 'Attica', [x['id'] for x in matches if x['region_main']=='Attica'],
               'all IDs', sorted(x['id'] for x in matches))
 
+def severan(data):
+    p = re.compile(r'πυθοχρηστ.{0,40}εξηγητ|εξηγητ.{0,40}πυθοχρηστ')
+    matches = []
+    for x in data:
+        t = re.sub(r'[\[\]()]', '', x['text'])
+        m = p.search(t)
+        if m:
+            context = t[max(0, m.start()-100):m.start()]
+            matches.append((x['id'], x['region_main'], x['date_str'],
+                            bool(re.search(r'κατα την (?:εξηγησιν|εισηγησιν)', context))))
+    print('exegete records', len(matches))
+    print('exegete matches', sorted(matches))
+
 if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('corpus', help='Path to iphi.json')
-    p.add_argument('--case', choices=['03', '04', 'all'], default='all')
+    p.add_argument('--case', choices=['03', '04', '05', 'all'], default='all')
     args = p.parse_args()
     with open(args.corpus, encoding='utf-8') as f:
         data = json.load(f)
@@ -75,3 +88,5 @@ if __name__ == '__main__':
         medon(data)
     if args.case in ('04', 'all'):
         imperial(data)
+    if args.case in ('05', 'all'):
+        severan(data)
