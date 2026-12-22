@@ -10,7 +10,7 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 
 ## Current status — 22 December 2026
 
-**616 distinct investigations completed across eight sweeps, with 41 reproducible search scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **Potentially novel proposals have been identified; no novel reading or historical discovery has yet been verified.**
+**716 distinct investigations completed across nine sweeps, with 46 reproducible search scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **Potentially novel proposals have been identified; no novel reading or historical discovery has yet been verified.**
 
 The counts represent examined inscriptions, not successful restorations. Known-answer controls, duplicate editions, and extra follow-ups are excluded from the total. The searchable corpus contains 178,551 records; records are not necessarily distinct artifacts, and some include editorial reconstructions.
 
@@ -18,17 +18,18 @@ The counts represent examined inscriptions, not successful restorations. Known-a
 
 **We have generated plausible candidate readings for real, damaged inscriptions that we have not found stated in the sources examined so far.** These are potentially novel *proposals*, not verified novel discoveries. The prior-publication search is incomplete, especially where the full original commentary or later corpora are unavailable. The searchable transcription alone cannot establish novelty.
 
-Seven particularly concrete candidate loci for specialist assessment are:
+Eight particularly concrete candidate loci for specialist assessment are:
 
 | Proposed contribution | What is new in our investigation | Novelty and verification boundary |
 |---|---|---|
 | [Hypaipa, SEG 57.1168](cases/batch-phrygia-lydia.md): Ὀν[ησιφό]ρῳ | A five-letter supplement for a foster child's damaged name, with two matching regional attestations of the name. | No exact proposal located in the checked sources; the 2007 chapter is identified but access is gated, and the plate has not been inspected. Other exact-length names exist. |
-| [Termessos, SEG 57.1524](cases/batch-inland-anatolia.md): [Θεο]δότῃ | A three-letter supplement for the wife in a sarcophagus inscription, independently attested as a name in the same city. | The accessible text leaves the gap; the 2007 apparatus and image are needed to establish prior-publication status and physical fit. |
 | [Stratos, IG IX.1² 2:393](cases/batch-western-mainland.md): Φοι[τιανός] | An ethnic designation with two regional comparanda fitting the estimated gap. | The original printed apparatus inspected leaves it incomplete and debates the person's role. An exhaustive later-literature check and physical verification are lacking. |
 | [Iasos, I.Iasos 217](cases/batch-caria.md): Κρυασσεύς / Μυλασσεύς | A constrained shortlist of regional ethnics for a donor whose origin is missing. | Crowther's catalogue leaves the donor unidentified. Neither candidate is unique; the first edition's photograph must be inspected and earlier/later proposals checked. |
 | [Delos, ID 1442](cases/batch-delos.md): Κτησίππου | A proposed donor-name supplement based on the same gift sequence in two later inventories. | Bruneau (1970) and Van Straten (1981) already identified the objects across the inventories. Bruneau names Ktesippos from ID 1444, not the specific supplement in ID 1442; the 1935 apparatus has not been checked. The archival photograph did not settle the reading. |
 | [Samos, IG XII 6.1.178](cases/batch-samos.md): [Κα]λ̣[λι]λάου | Rare nine-letter name fits the dots and preserved suffix of a festival organizer; one unbracketed comparator from Delphi (196 BC). | The printed IG apparatus and BBAW image were inspected: no such proposal in that apparatus, but the worn image cannot settle the letters. The 1999 article and later scholarship need checking. |
 | [Athens, Agora XV 21 (AR05)](cases/batch-attic-rosters.md): [Ἀρχέβ]ιος / [Χαρίσ]ιος | Two documented fourth-century men of Lamptrai fit a five-letter gap before ΙΟΣ in a civic list. Archebios is attested in dated Athenian records before and after the estimated date. | Stroud's original 1972 edition and current AIO leave this line unrestored. The complete 2026 Athenian Onomasticon reveals Charisios as a genuine competing candidate, with his contemporaneous Samian cleruchic council service a caveat. Neither reading is established. |
+| [Delphi, FD III.2 170 (DM03)](cases/batch-delphi-manumissions.md): Ἄγω[ν Ἀριστίωνος] | A ten-letter father-name candidate for a witness; two independent documents dated c. 130–129 BC name Agon son of Aristion as a witness under the same priests. | In the older text the missing area could contain a separate witness rather than a patronymic. The 2019/2022 CID V critical edition and stone/squeeze are not checked; no prior proposal ruled out. |
+| [Athens, IG II² 2095 (AE19)](cases/batch-attic-ephebes.md): [Τελεσφόρος] | A wholly lost personal name before the partially preserved father's name Symphoros of Kephisia. A separate roster of AD 169/70 identifies Telesphoros with this father and deme; another matching father/deme supports a possible cohort link. | No physical gap measurement or surviving personal-name letters. A later same-father/deme Philippos is also known. The target is a fragmentary name list, not a securely dated cohort; the linked catalogue and Onomasticon do not supply the proposed name for this line. |
 
 **What would count as a contribution?** A specialist can evaluate these proposals against the original stone, squeeze or photograph, letter placement, dialect and grammar, archaeological context, independent parallels, and all relevant editions. Two separate questions must be answered: (1) is the reconstruction justified by the evidence, and (2) has anyone already published it? A confirmed previously unknown reading or connection could become a new contribution; a confirmed known proposal is a positive methodological check, not novelty. Expert review is requested in principle, but has not yet been obtained. The source texts and reproducible searches are provided so a reviewer need not rely on an AI prediction.
 
@@ -41,7 +42,7 @@ Ordered by the strength and specificity of the available evidence and the practi
 | **1. [Delos, ID 1442 (DE04)](cases/batch-delos.md)** | **Κτησίππου** (Ktesippos), donor of votive eyes | Two later inventories preserve the same donor in the same unusually specific sequence of gifts. | Van Straten already linked the objects in 1981. The [EFA archival photograph](https://archimage.efa.gr/?r=fiche_publique&id=1135555) has now been inspected at full resolution, but its crowded, weathered lines could not be securely registered to the exact lacuna. Check the 1935 apparatus and gap; registers may share a source. |
 | **2. [Hypaipa, SEG 57.1168 (PL17)](cases/batch-phrygia-lydia.md)** | **Ὀν[ησιφό]ρῳ** (Onesiphoros), foster child | Fits the five missing letters; both exact Lydian name matches have this form. The neighbouring name Elpidephoros lends a suggestive thematic parallel. | Other names fit the letters. Inspect Herrmann–Malay 2007, no. 101, including its original photograph and commentary. |
 | **3. [Olympia, IvO 112 (O05)](cases/batch-olympia.md)** | **Εὔπορος Διός**, sacred flute player | Two lists give the same two preceding flute players followed by Euporos son of Dios; IvO 110 preserves the three names. | The [original 1896 facsimile and commentary](https://api.onb.ac.at/iiif/image/v3/131FB500/uk4nGb4ncnBE1Qvd/full/max/0/default.jpg) have now been inspected: 107 and 110 were already the editors’ basis for the reconstructed roster. No next-line letters can support the specific name. Lower priority; possible extrapolation, not a decipherment. |
-| **4. [Iasos, I.Iasos 217 (CA07)](cases/batch-caria.md)** | **Κρυασσεύς** or **Μυλασσεύς**, donor's place of origin | Both fit the approximate five-letter gap before -σεύς; regional examples support each. Another donor on the same block has the shorter Μυλασεύς spelling. | Inspect the original photo (ASAA 45–46, 1967–68, fig. 45, p. 476) and compare the lettering. The gap length and locality alone cannot choose. |
+| **4. [Iasos, I.Iasos 217 (CA07)](cases/batch-caria.md)** | **Κρυασσεύς** or **Μυλασσεύς**, donor's place of origin | Both fit the approximate five-letter gap before -σεύς; regional examples support each. Another donor on the same block has the shorter Μυλασεύς spelling. | Inspect the original photo (ASAA 45–46, 1967–68, fig. 45, p. 476) and compare the lettering. Migeotte (1993) locates the entry at the lower right of the block and cautions about its date; the gap length and locality alone cannot choose. |
 | **5. [Balboura, SEG 28.1217](cases/batch-lycia-pamphylia.md)** | **Στέφανος**, unnamed benefactor | A distinct local dedication by Stephanos names the same unusually specific wife, Ammia alias Tertia, daughter of Hermaios, in an imperial priesthood context. | Read the 1978 publication and check the damaged head. The connection may already be known; no physical reading is established. |
 | **6. [Thasos, SEG 17.422 (NA12)](cases/batch-north-aegean.md)** | **Ἀπολλόδωρος Κύκνου**, official | Another Thasian text appears to preserve complementary parts of the same rare name/patronymic combination. | Both records include supplements. Check original editions for circular dependence and assess adjacent officers, dates and surviving traces. |
 | **7. [Atrax, I.Atrax 17](cases/batch-thessaly.md)** | **Ἀλεξάνδρωι**, beneficiary of a decree | An independent dedication attests Alexandros son of Thrasylochos, a prominent local family of the right period. | Patronymic is conjectural; compare the 2016 corpus apparatus and actual fragment width. The city attribution (Phalanna/Pelinna) is also unresolved. |
@@ -50,12 +51,14 @@ Ordered by the strength and specificity of the available evidence and the practi
 
 Sixth-sweep follow-up:
 
-- **[Termessos, SEG 57.1524](cases/batch-inland-anatolia.md):** [Θεο]δότῃ fits the three missing letters of a wife's name on a sarcophagus; a separate Termessos inscription attests Θεοδότη. Other names fit too; the 2007 edition/plate is not inspected and this is not an identification of the same woman.
+- **[Termessos, SEG 57.1524](cases/batch-inland-anatolia.md): prior conjecture recovered.** [Θεο]δότῃ fits the approximately three missing letters, but direct inspection of the 2007 printed edition now confirms the authors explicitly proposed it alongside [Διο]δότῃ. The original figure 77 is too weathered to choose. Removed from the novelty shortlist, retained as a methodological cross-check.
 - **[Syros, IG XII.5 712,84](cases/batch-cyclades.md): candidate rejected.** The 2000 re-edition (Kiourtzian no. 117) instead reads Isidoros son of Apikrantios of Gyaros. A published concordance explicitly connects these records. Our earlier Eunomios proposal had been based on an obsolete transcription; it is removed from the novelty shortlist.
 
 **Seventh-sweep follow-up:** Samos IG XII 6.1.178 offers the tentative rare name Καλλιλάου in line 2 and Δεινοκράτης in line 7; the printed apparatus also offers the shorter Δημοκράτης for line 7. The public image is too worn to decide. A separate [Thessaloniki donor/victor comparison](cases/batch-macedonia-thrace.md) corroborates an existing reconstructed rare name (Baebius Terraeus Neikostratos) from a dated local victor list rather than establishing a new reading.
 
 **Eighth-sweep follow-up:** Agora XV 21 adds a new candidate locus after an exact-gap text test, original-edition check, and a full independent name-index search. The latter uncovered a viable alternative that the first corpus query missed. For Miletos VI.2 800, [Σέ]ξ̣του is a secondary exact-shape lead under the name-text constraints, but the original commentary and plate are still needed. The Delos hypothesis has been narrowed further: Bruneau's 1970 discussion already links the same inventory objects, and names Ktesippos from the later list; the specific missing name in ID 1442 remains the only potentially new supplement.
+
+**Ninth-sweep follow-up:** two additional candidate loci (Delphi Agon/Aristionos and Athens Telesphoros/Symphoros) and one reclassification (Termessos Theodote was already proposed). The main shortlist increases from seven to eight. Iasos's exact location on the architectural block and broader dating were established from Migeotte's full study; the physical gap remains unresolved.
 
 Other candidates, including the [Macedonian name Mantous](cases/batch-northern.md), [the Thessaloniki tomb penalty](cases/batch-northern.md) and the [Selinous curse tablet](cases/batch-western-greek.md), remain in the linked notes. Prioritization is provisional and can change after examining primary material.
 
@@ -76,6 +79,7 @@ These are positive checks of the **search and evidence-comparison method**, not 
 | **[Thyrrheion, IG IX.1² 2:243](cases/batch-western-mainland.md)** | **[Ἀλυ]πήτου**, possible patronymic | The [original printed apparatus](https://telota.bbaw.de/ig/digitale-edition/inschrift/IG%20IX%201%C2%B2,%202,%20243) explicitly considers this alongside [Ἀγα]πήτου. **Existing alternative recovered; choice not established.** |
 | **[Hermione and Nauplia, IG IV 720 and 672](cases/batch-argolid-corinthia.md)** | Marcus Aurelius Rufus son of Rufus, recurring rare combined civic-career description | Rizakis–Zoumbaki, *Roman Peloponnese I* (2001), ARG 53, groups both inscriptions under one individual. The published index text was located; official PDF images inaccessible. **Previously published identification independently recovered.** |
 | **[Prusias, IK 91](cases/batch-bithynia.md)** | Correction of the peace-keeping phrase | A. Martin's 1987 correction, indexed in PHI 279916, already gives the relevant reading. **Published correction recovered, not a new reading.** |
+| **[Termessos, SEG 57.1524](cases/batch-inland-anatolia.md)** | **[Θεο]δ̣ότῃ**, a missing wife's name | Original 2007 [printed edition, no. 70, p. 144](https://www.austriaca.at/0xc1aa5572%200x0016b04d.pdf#page=100) explicitly offers this and [Διο]δότῃ. [Figure 77](https://www.austriaca.at/0xc1aa5572%200x0016b052.pdf#page=41) was directly inspected; too worn to discriminate. **Prior conjecture recovered; not a verified reading.** |
 
 Additional sixth-sweep cross-checks of existing supplements: [Cyrene's Hera priestess roster](cases/batch-africa-diaspora.md) repeats six name/patronymic pairs in a separate list, and a separate Lepcis Magna dedication preserves the same household. [Tegea, Sparta and Megalopolis](cases/batch-peloponnese.md) supply matching civic officials and related annual records. These comparisons support existing readings; none is presented as a novel reconstruction.
 
@@ -94,7 +98,8 @@ This is why a corpus match is only the beginning. The Kos example is particularl
 | Lycia/Pamphylia, Phrygia/Lydia, Levant, Northern Aegean, western mainland Greece | 100 | 316 |
 | Inland and Northern Anatolia, Cyrenaica/North Africa, Cyclades, Peloponnese | 100 | 416 |
 | Aphrodisias, Samos/Ikaria, Roman diaspora, Attic sanctuaries, Macedonia/Thrace | 100 | 516 |
-| Ephesos, Miletos/Didyma, Bithynia, Attic rosters, Argolid/Corinthia/Achaia | 100 | **616** |
+| Ephesos, Miletos/Didyma, Bithynia, Attic rosters, Argolid/Corinthia/Achaia | 100 | 616 |
+| Smyrna/Erythrai, Delphi manumissions, Pisidia/Pamphylia, Attic ephebes, Kos/Rhodes | 100 | **716** |
 
 [Browse all case notes](cases/) · [Reproduce the search tests](scripts/README.md) · [Research protocol](PROTOCOL.md)
 
@@ -245,6 +250,27 @@ All five scripts independently reran successfully. The 100 IDs were checked agai
 - **Bithynia:** a published correction at Prusias and a bilingual road-inscription comparison provide useful tests: the parallel confirms the general clause but its imperial numeral differs, so it cannot simply be copied.
 - **Hermione/Nauplia:** our compelling common-name and career comparison was already published in the 2001 regional prosopography. Reclassified as a rediscovery, not novelty.
 - **Prior shortlist:** the complete Delian cult chapter (Bruneau 1970) confirms the object comparison and gives Ktesippos from the later list, but does not supply the name in the damaged target. Hypaipa's original chapter is now precisely located but is login-gated. No confirmed original decipherment yet.
+
+### Ninth research sweep
+
+| Research group | Distinct uncertain targets | Record |
+|---|---:|---|
+| Smyrna and Erythrai | 20 | [Batch notes](cases/batch-smyrna-teos.md) |
+| Delphi manumission transactions | 20 | [Batch notes](cases/batch-delphi-manumissions.md) |
+| Pisidia and Pamphylia | 20 | [Batch notes](cases/batch-pisidia-pamphylia.md) |
+| Attic ephebic and athletic records | 20 | [Batch notes](cases/batch-attic-ephebes.md) |
+| Kos and Rhodes | 20 | [Batch notes](cases/batch-kos-rhodes.md) |
+| **Ninth sweep total** | **100** | |
+| **All nine sweeps** | **716** | |
+
+All five new scripts were rerun. One new target (PHI 4230) had appeared previously only as a comparative record, not a target; no target ID was repeated across the nine sweeps. The Delphi transactions are distinct documents, not necessarily distinct architectural blocks.
+
+- **Delphi:** Agon son of Aristion is independently attested under the same priests in two close-dated witness lists; the ten-letter gap could be a patronymic or a different witness. The modern CID V corpus remains unchecked. Candidate locus added.
+- **Attic ephebes:** separately inscribed AD 169/70 roster records Telesphoros son of Symphoros of Kephisia. It supplies a strong candidate for a completely missing name in another list with compatible chronology. A second matching father/deme exists, although prior scholars already related that father. No physical name-width constraint; candidate locus added.
+- **Smyrna and Erythrai:** general Hermogenes with proposed father Hermogenes has an independent name and office comparator, but revised dating and duplicate-copy complexities prevent a secure association. Louvre photograph of a Smyrna inscription shows the right-edge loss.
+- **Pisidia:** distinct Tymandos dedication supports the rare Plouristr- ethnic stem; another Termessos monument corroborates a priest's daughter and son-in-law, and a Selge family dedication corroborates a long restored name. No uniquely established new reading.
+- **Kos and Rhodes:** five printed IG editions and a high-resolution squeeze were inspected. The squeeze shows that the geographical supplement in IG XII4.1.5 is a prior conjecture, not surviving letters. Local name and patronymic comparisons from dated civic lists corroborate several existing suggestions.
+- **Previous shortlist:** actual Termessos 2007 apparatus and photograph now checked: Θεοδότη was already proposed. Removed from potential novelty. The Iasos 1993 study supplies an exact stone location and wider dating, but no restored ethnic.
 
 **Leading comparisons from the fourth sweep:**
 

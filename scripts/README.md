@@ -120,3 +120,15 @@ python3 scripts/batch_attic_rosters.py data/iphi.json data/onomasticon_current.j
 ```
 
 This returned 17 eight-letter -ιος entries mentioning Lamptrai; the contemporary alternative Charisios demonstrates why a singleton direct-demotic regex is not a uniqueness result. The third-party dataset itself is not redistributed in this project.
+
+## Ninth sweep
+
+```sh
+python3 scripts/batch_smyrna_teos.py data/iphi.json
+python3 scripts/batch_delphi_manumissions.py data/iphi.json
+python3 scripts/batch_pisidia_pamphylia.py data/iphi.json
+python3 scripts/batch_kos_rhodes.py data/iphi.json
+python3 scripts/batch_attic_ephebes.py data/onomasticon_current.json
+```
+
+The last script tests the independent public [Athenian Onomasticon dataset](https://athnames.org/onomasticon_current.json) (version 20260803), rather than running a PHI corpus search. The paired case note records each PHI target and relevant distinct inscriptions. One record appeared earlier as a comparator only; all 100 are new targets. The Termessos and Iasos original-edition follow-ups are not counted as additional targets.
