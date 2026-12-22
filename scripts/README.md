@@ -144,3 +144,16 @@ python3 scripts/batch_eleusis_prosopography.py data/onomasticon_current.json dat
 ```
 
 The Eleusinian script uses the 20260803 Athenian Onomasticon snapshot and PHI corpus in that order. The 100 unique targets were checked against all earlier case notes. The case files report negative searches, edition supersessions and independent comparanda separately from potential new readings. The Delos and Chios primary-edition follow-ups were not counted as extra targets.
+
+
+## Eleventh sweep
+
+```sh
+python3 scripts/batch_italy_sicily_prosopography.py data/iphi.json --context
+python3 scripts/batch_arcadia_laconia.py data/iphi.json
+python3 scripts/batch_pontos_paphlagonia.py data/iphi.json
+python3 scripts/batch_attic_votives.py data/onomasticon_current.json data/iphi.json
+python3 scripts/batch_syria_phoenicia.py data/iphi.json data/Palmyra_Public_Inscriptions.xlsx
+```
+
+The Attic script uses the 20260803 [Athenian Onomasticon](https://athnames.org/onomasticon_current.json) snapshot. The last script accepts the 2026 Palmyra workbook from [Zenodo](https://doi.org/10.5281/zenodo.18934260) as an optional second argument and runs seven additional metadata searches; the workbook (SHA-256 `31f9418106f002db8f6cb0d15481df6fb3b19d864a4ecaa8042303e3875512fb`) is not redistributed. All five scripts ran successfully. The 100 distinct targets were checked against prior committed case notes and scripts, and the case notes separate independent comparanda, duplicate editions, previously published work and uncertain candidates.

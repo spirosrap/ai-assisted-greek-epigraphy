@@ -10,9 +10,9 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 
 ## Current status — 22 December 2026
 
-**816 distinct investigations completed across ten sweeps, with 51 reproducible search scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **Eight potentially novel restoration candidates remain, plus one concrete potential catalogue reconciliation. No novel reading or historical discovery has yet been verified.**
+**916 distinct investigations completed across eleven sweeps, with 56 reproducible search scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **Eight potentially novel restoration candidates remain, plus one concrete potential catalogue reconciliation. No novel reading or historical discovery has yet been verified.**
 
-The counts represent examined inscriptions, not successful restorations or 816 separate Ithaca inference runs. The initial experiments used the Ithaca interface; subsequent sweeps primarily used reproducible corpus searches, comparison with scholarly editions, and manual/AI-assisted evidence assessment. Known-answer controls, duplicate editions, and extra follow-ups are excluded from the total. The searchable corpus contains 178,551 records; records are not necessarily distinct artifacts, and some include editorial reconstructions.
+The counts represent examined inscriptions, not successful restorations or 916 separate Ithaca inference runs. The initial experiments used the Ithaca interface; subsequent sweeps primarily used reproducible corpus searches, comparison with scholarly editions, and manual/AI-assisted evidence assessment. Known-answer controls, duplicate editions, and extra follow-ups are excluded from the total. The searchable corpus contains 178,551 records; records are not necessarily distinct artifacts, and some include editorial reconstructions.
 
 ## Potentially novel contributions — awaiting specialist review
 
@@ -32,6 +32,10 @@ Eight particularly concrete candidate loci for specialist assessment are:
 | [Athens, IG II² 2095 (AE19)](cases/batch-attic-ephebes.md): [Τελεσφόρος] | A wholly lost personal name before the partially preserved father's name Symphoros of Kephisia. A separate roster of AD 169/70 identifies Telesphoros with this father and deme; another matching father/deme supports a possible cohort link. | No physical gap measurement or surviving personal-name letters. A later same-father/deme Philippos is also known. The target is a fragmentary name list, not a securely dated cohort; the linked catalogue and Onomasticon do not supply the proposed name for this line. |
 
 **What would count as a contribution?** A specialist can evaluate these proposals against the original stone, squeeze or photograph, letter placement, dialect and grammar, archaeological context, independent parallels, and all relevant editions. Two separate questions must be answered: (1) is the reconstruction justified by the evidence, and (2) has anyone already published it? A confirmed previously unknown reading or connection could become a new contribution; a confirmed known proposal is a positive methodological check, not novelty. Two focused questions were sent to the relevant editorial teams on 22 December 2026; no independent specialist assessment has yet been received. The source texts and reproducible searches are provided so a reviewer need not rely on an AI prediction.
+
+## Additional evidence for a published conjecture
+
+**[Locri, SEG 47.1483](cases/batch-italy-sicily-prosopography.md): a rare name on a curse tablet.** D’Amore’s 1997 paper (p. 96, n. 8) questioned whether the proposed M-name [Μ]ελανέα had appropriate historical attestations beyond the material she knew. A separate mid-third-century BCE civic decree from [Kyme, IK 7, line 12](https://epigraphy.packhum.org/text/268277) preserves the relevant name stem in a prytanis’s genitive, Μελάνεο[ς]. This is an independent historical name-form comparator, not a new decipherment or proof of the original nominative, nor evidence of the same person. Whether later scholarship has already compared the two texts remains to be checked. This is separate from the eight potentially novel supplements and the catalogue reconciliation.
 
 ## Catalogue corrections and duplicate records
 
@@ -115,7 +119,8 @@ This is why a corpus match is only the beginning. The Kos example is particularl
 | Aphrodisias, Samos/Ikaria, Roman diaspora, Attic sanctuaries, Macedonia/Thrace | 100 | 516 |
 | Ephesos, Miletos/Didyma, Bithynia, Attic rosters, Argolid/Corinthia/Achaia | 100 | 616 |
 | Smyrna/Erythrai, Delphi manumissions, Pisidia/Pamphylia, Attic ephebes, Kos/Rhodes | 100 | 716 |
-| Egypt/Nubia, Chios/Lesbos/Troas, Cilicia/Cappadocia, Eleusis, Lower Danube | 100 | **816** |
+| Egypt/Nubia, Chios/Lesbos/Troas, Cilicia/Cappadocia, Eleusis, Lower Danube | 100 | 816 |
+| Southern Italy/Sicily, Arcadia/Laconia, Pontos/Paphlagonia, Attic votives, Syria/Phoenicia | 100 | **916** |
 
 [Browse all case notes](cases/) · [Reproduce the search tests](scripts/README.md) · [Research protocol](PROTOCOL.md)
 
@@ -308,6 +313,27 @@ The 100 distinct PHI target IDs were checked against all earlier case notes; non
 - **Eleusis:** an uncommon ΤΥ?ΙΧΙΔΟΥ pattern has no literal match; the closest attested Boeotian form requires additional letters. The proposed Claudius Lysiades has an independently attested civic role but exceeds the apparent width. Both remain unpromoted.
 - **Lower Danube:** 2023 examination of the Bechet amphora supersedes an older conjecture; corrected stamps have independently attested parallels. Newer editions also correct other records and expose alternate editions as duplicate evidence.
 - **Delos follow-up:** the exact RICIS 202/0428 reference has been identified; digital retrieval failed for it and neighbouring controls. Roussel's 1915 study supplies independent known donor and gift evidence but not the particular lost name in ID 1442. Current candidate remains tentative.
+
+### Eleventh research sweep
+
+| Research group | Distinct uncertain targets | Record |
+|---|---:|---|
+| Southern Italy and Sicily | 20 | [Batch notes](cases/batch-italy-sicily-prosopography.md) |
+| Arcadia and Laconia | 20 | [Batch notes](cases/batch-arcadia-laconia.md) |
+| Pontos and Paphlagonia | 20 | [Batch notes](cases/batch-pontos-paphlagonia.md) |
+| Attic votives and dedications | 20 | [Batch notes](cases/batch-attic-votives.md) |
+| Syria and Phoenicia | 20 | [Batch notes](cases/batch-syria-phoenicia.md) |
+| **Eleventh sweep total** | **100** | |
+| **All eleven sweeps** | **916** | |
+
+All five new scripts reran successfully, including the 2026 Palmyra dataset and Athenian Onomasticon comparisons. All 100 target IDs are distinct and absent from prior committed case notes and scripts. No new reading is established, and the eight-candidate shortlist is unchanged.
+
+- **Locri:** primary 1997 paper and photograph examined; an independent Hellenistic name-form comparator from Kyme strengthens a published hypothesis. Novelty of the comparison requires a further literature check.
+- **Tegea:** Agetoridas fits two missing positions before doubtful eta; two complete Rhodian examples support that name. Expanding the search to allow the doubtful letter to be alpha uncovers local Onatoridas in another Tegean list (partially restored) and remote Nestoridas. The BBAW inventory lists squeezes for the target; no digital image inspected. No exclusive reading.
+- **Pontos/Paphlagonia:** inspected Mitford's and Bean's printed editions, separating competing restorations from apparent corroboration in duplicate records. Bilingual Latin confirms Carnuntum as origin without settling the precise lost Greek phrase.
+- **Athens:** Kalaides of Xypete is independently supported by the matching father and deme, but Paschidis already linked him in 2008. Two possible hoplite-general family leads have unresolved chronological or source problems.
+- **Palmyra:** the new open 2026 dataset ([DOI 10.5281/zenodo.18934260](https://doi.org/10.5281/zenodo.18934260)) helps recover already-published bilingual name readings and suggests two possible family clusters spanning generations. Neither genealogy nor a new supplementation is established.
+- **Delphi follow-up (not counted as a new target):** another decree places Agon son of Aristion and Teison together as councillors; their co-service does not resolve the lost patronymic in FD III.2 170. The printed modern entry is still needed.
 
 **Leading comparisons from the fourth sweep:**
 
