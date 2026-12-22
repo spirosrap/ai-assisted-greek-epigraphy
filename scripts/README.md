@@ -30,3 +30,15 @@ python3 scripts/batch_funerary.py data/iphi.json
 ```
 
 Each batch note documents its own normalization and query limits. The printed counts may include multiple editions or supplied text, never necessarily distinct stones. Each target inscription was counted once regardless of the number of queries or comparator occurrences.
+
+## Second sweep
+
+```sh
+python3 scripts/batch_attic_decrees.py data/iphi.json
+python3 scripts/batch_delos.py data/iphi.json
+python3 scripts/batch_crete.py data/iphi.json
+python3 scripts/batch_dodecanese.py data/iphi.json
+python3 scripts/batch_boeotia.py data/iphi.json
+```
+
+All five scripts ran successfully on the same snapshot. See the paired case notes for the precise target, candidate, competing readings and limits. Published-comparison checks distinguish existing supplementary readings from discoveries.
