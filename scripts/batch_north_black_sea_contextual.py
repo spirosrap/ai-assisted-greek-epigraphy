@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""Constrained PHI comparisons for twenty North Shore of the Black Sea damaged inscriptions."""
+import json,re,sys
+xs=json.load(open(sys.argv[1] if len(sys.argv)>1 else '/tmp/greek-epigraphy-corpus/iphi.json'))
+S='North Shore of the Black Sea'
+def norm(t,strict=False):
+ return re.sub(r'\[[^\]]*\]|\([^)]*\)', '#',t) if strict else re.sub(r'[\[\]()]','',t)
+cache=[(x,norm(x['text']),norm(x['text'],True)) for x in xs]
+def check(label,p,region=None,strict=False,limit=30):
+ r=re.compile(p);out=[]
+ for x,inc,exc in cache:
+  if region and x['region_main']!=region:continue
+  t=exc if strict else inc
+  if (m:=r.search(t)):out.append((x['id'],x['region_sub'],x['date_str'],t[max(0,m.start()-10):m.end()+15]))
+ print(label,p,'bracket-excluded' if strict else 'restored-inclusive',len(out),out[:limit])
+check("182721 pair 1",'λευκων[α-ω]+.{0,15}αφροδιτη[α-ω]*',S)
+check("182721 pair 2",'αρχοντος βοσπορου και θεοδοσιης',S)
+check("184378 pair 1",'βασιλευ[α-ω]+ καλλισθεν[α-ω]+',S)
+check("184378 pair 2",'στρατηγιον ανεσκευασ[α-ω]+',S)
+check("184542 pair 1",'λαμαχ[α-ω]+ δαματρι[α-ω]+',S)
+check("184542 pair 2",'αθαναι[α-ω]+ στρατονικ[α-ω]+',S)
+check("184581 pair 1",'θεαγε[α-ω]+ διογεν[α-ω]+',S)
+check("184581 pair 2",'αριστων[α-ω]* ζηθ[α-ω]+',S)
+check("183991 pair 1",'χοφαρν[α-ω]+ σανδαρζι[α-ω]+',S)
+check("183991 pair 2",'νιβλοβωρ[α-ω]+ δοσυμοξαρθ[α-ω]+',S)
+check("183775 pair 1",'αγυαι[α-ω]+.{0,100}παιρισαδ[α-ω]+',S)
+check("183775 pair 2",'βασιλευοντος σινδων',S)
+check("184966 pair 1",'αριστανδρ[α-ω]+ μελισσ[α-ω]+',S)
+check("184966 pair 2",'ορχομενι[α-ω]+.{0,15}αρκαδιας',S)
+check("184580 pair 1",'γαζουρι[α-ω]+ μητροδωρ[α-ω]+',S)
+check("184580 pair 2",'ιουλι[α-ω]+ αιμιλιαν[α-ω]+',S)
+check("183979 pair 1",'αντιμαχ[α-ω]+ χαριτων[α-ω]+',S)
+check("183979 pair 2",'αντιμαχ[α-ω]+.{0,30}πρεσβευτ[α-ω]+',S)
+check("184971 pair 1",'δηλοπτιχ[α-ω]+ μενισκ[α-ω]+',S)
+check("184971 pair 2",'βυζαντι[α-ω]+.{0,40}προξενιαν',S)
+check("184018 pair 1",'δημητρι[α-ω]+ χαριτων[α-ω]+',S)
+check("184018 pair 2",'ζωρθιν[α-ω]+ φαζιναμ[α-ω]+',S)
+check("183993 pair 1",'οφρασμ[α-ω]+ φοργαβακ[α-ω]+',S)
+check("183993 pair 2",'αρχιτεκτον[α-ω]+ αυρηλι[α-ω]+ αντωνειν[α-ω]+',S)
+check("182733 pair 1",'[α-ω]*σκι[ςσ] μολπαγορ[α-ω]+',S)
+check("182733 pair 2",'μοιροδωρ[α-ω]+ του υιου',S)
+check("339727 pair 1",'ιερο?[α-ω]* σπαρτοκ[α-ω]+',S)
+check("339727 pair 2",'γυνη αρχοντος παιρισαδ[α-ω]+',S)
+check("184355 pair 1",'αριστονεικ[α-ω]+ αρτεμων[α-ω]+',S)
+check("184355 pair 2",'αμναγ[α-ω]+ ραθαγωσ[α-ω]+',S)
+check("182799 pair 1",'παπα[α-ω]* δημητρι[α-ω]+ του μονοχορδ[α-ω]+',S)
+check("182799 pair 2",'γραμματεα δημητρι[α-ω]+',S)
+check("182808 pair 1",'ηρακλειδ[α-ω]+ αγαθ[α-ω]+',S)
+check("182808 pair 2",'ηρ[εα]+ μυρων[α-ω]+',S)
+check("184362 pair 1",'ζωρσαν[α-ω]+ νεικηρατ[α-ω]+',S)
+check("184362 pair 2",'καρζοαζ[α-ω]+ ατταλ[α-ω]+',S)
+check("184348 pair 1",'αμωρομαρ[α-ω]+ ευρησιβι[α-ω]+',S)
+check("184348 pair 2",'ηρακλειδ[α-ω]+ κρατειν[α-ω]+',S)
+check("183630 pair 1",'ιουλι[α-ω]+ ερωτ[α-ω]+ κοιντ[α-ω]+',S)
+check("183630 pair 2",'πυργ[α-ω]+ εκ θεμελιων',S)
+check('183991 Nibloboros pair strict',r'νιβλοβωρ[α-ω]+ δοσυμοξαρθ[α-ω]+',S,True)
+check('183993 Chophrasmos pair strict',r'χοφρασμ[α-ω]+ φοργαβακ[α-ω]+',S,True)
+check('184018 Zorthinos spelling variants',r'ζωρθιν[α-ω]+ φαζιναμ[α-ω]+',S,True)
+check('184362 Zorsanos pair strict',r'ζωρσαν[α-ω]+ νεικηρατ[α-ω]+',S,True)
+check('184362 Karzoazos Attalos strict',r'καρζοαζ[α-ω]+ ατταλ[α-ω]+',S,True)
+check('184580 Gazourios and Aemilianus in sequence',r'γαζουρι[α-ω]+ μητροδωρ[α-ω]+.{0,35}ιουλι[α-ω]+ αιμιλιαν[α-ω]+',S)
+check('184542 both officials strict',r'λαμαχ[α-ω]+ δαματρι[α-ω]+',S,True)
+check('184348 Amromaros pair strict',r'αμωρομαρ[α-ω]+ ευρησιβι[α-ω]+',S,True)

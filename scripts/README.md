@@ -198,3 +198,21 @@ python3 scripts/lgpn_ling_nameform_checks.py data/names.xml
 ```
 
 See [the cross-check](../cases/lgpn-ling-nameform-cross-check.md) for what the taxonomy does and does not establish. The XML is not redistributed.
+
+
+## Fourteenth sweep (200 targets)
+
+```sh
+python3 scripts/batch_aitolia_akarnania_contextual.py data/iphi.json
+python3 scripts/batch_lokris_phokis_contextual.py data/iphi.json
+python3 scripts/batch_kos_contextual_prosopography.py data/iphi.json --context
+python3 scripts/batch_cyclades_contextual_prosopography.py data/iphi.json --context
+python3 scripts/batch_lydia_contextual_prosopography.py data/iphi.json
+python3 scripts/batch_caria_contextual_prosopography.py data/iphi.json
+python3 scripts/batch_attic_ephebic_contextual.py data/onomasticon_current.json
+python3 scripts/batch_attic_funerary_contextual.py data/onomasticon_current.json
+python3 scripts/batch_thrace_danube_contextual.py data/iphi.json
+python3 scripts/batch_north_black_sea_contextual.py data/iphi.json
+```
+
+All ten scripts reran successfully on the pinned snapshots; all 200 target record IDs are distinct and absent from the previous committed case notes and scripts. The Attic scripts use the 20260803 Athenian Onomasticon index. The earlier LGPN-Ling script was expanded and rerun for the Thyrrheion and Amphissa conditional name-form comparisons, with the printed critical apparatus independently inspected. These are not added target counts.

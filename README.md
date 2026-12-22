@@ -10,11 +10,11 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 
 ## Current status — 22 December 2026
 
-**1,216 distinct investigations completed across thirteen sweeps, with 72 reproducible search and cross-check scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **Nine potentially novel restoration loci remain, plus one concrete potential catalogue reconciliation. No novel reading or historical discovery has yet been verified.**
+**1,416 distinct investigations completed across fourteen sweeps, with 82 reproducible search and cross-check scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **Nine potentially novel restoration loci remain, plus one concrete potential catalogue reconciliation. No novel reading or historical discovery has yet been verified.**
 
-The counts represent examined inscriptions, not successful restorations or 1,216 separate Ithaca inference runs. The initial experiments used the Ithaca interface; subsequent sweeps primarily used reproducible corpus searches, comparison with scholarly editions, and manual/AI-assisted evidence assessment. Known-answer controls, duplicate editions, and extra follow-ups are excluded from the total. The searchable corpus contains 178,551 records; records are not necessarily distinct artifacts, and some include editorial reconstructions.
+The counts represent examined inscriptions, not successful restorations or 1,416 separate Ithaca inference runs. The initial experiments used the Ithaca interface; subsequent sweeps primarily used reproducible corpus searches, comparison with scholarly editions, and manual/AI-assisted evidence assessment. Known-answer controls, duplicate editions, and extra follow-ups are excluded from the total. The searchable corpus contains 178,551 records; records are not necessarily distinct artifacts, and some include editorial reconstructions.
 
-**Latest 200-case sweep:** a rare Rhodian double patronymic, a possible Attic–Delian person match, and independent support for an old Phrygian spouse-name conjecture are documented as comparison leads, not new readings. A new [Oxford LGPN-Ling name-form cross-check](cases/lgpn-ling-nameform-cross-check.md) tests earlier candidates against 39,739 taxonomy entries; it exposes additional alternatives and checks apparent corpus singleton results. The main shortlist remains nine loci. See the [thirteenth sweep](#thirteenth-research-sweep) for all 200 cases and outcomes.
+**Latest 200-case sweep:** independently recovered the exact three proposed names in a 1957 critical apparatus for a damaged Thyrrheion inscription, including Rhomaios's 1916 restoration. We inspected the original printed apparatus and squeeze and found no basis for deciding which is correct. The Amphissa apparent singleton was weakened by the original apparatus and broader Oxford name-form checks. A published fragment join at Chersonesos also resolves a name that an older corpus record leaves uncertain. The main shortlist remains nine loci. See the [fourteenth sweep](#fourteenth-research-sweep) for all 200 cases and outcomes.
 
 ## Potentially novel contributions — awaiting specialist review
 
@@ -32,7 +32,7 @@ Nine particularly concrete candidate loci for specialist assessment are:
 | [Athens, Agora XV 21 (AR05)](cases/batch-attic-rosters.md): [Ἀρχέβ]ιος / [Χαρίσ]ιος | Two documented fourth-century men of Lamptrai fit a five-letter gap before ΙΟΣ in a civic list. Archebios is attested in dated Athenian records before and after the estimated date. | Stroud's original 1972 edition and current AIO leave this line unrestored. The complete 2026 Athenian Onomasticon reveals Charisios as a genuine competing candidate, with his contemporaneous Samian cleruchic council service a caveat. Neither reading is established. |
 | [Delphi, FD III.2 170 (DM03)](cases/batch-delphi-manumissions.md): Ἄγω[ν Ἀριστίωνος] | A ten-letter father-name candidate for a witness; two independent documents dated c. 130–129 BC name Agon son of Aristion as a witness under the same priests. | In the older text the missing area could contain a separate witness rather than a patronymic. The 2019/2022 CID V critical edition and stone/squeeze are not checked; no prior proposal ruled out. |
 | [Athens, IG II² 2095 (AE19)](cases/batch-attic-ephebes.md): [Τελεσφόρος] | A wholly lost personal name before the partially preserved father's name Symphoros of Kephisia. A separate roster of AD 169/70 identifies Telesphoros with this father and deme; another matching father/deme supports a possible cohort link. | No physical gap measurement or surviving personal-name letters. A later same-father/deme Philippos is also known. The target is a fragmentary name list, not a securely dated cohort; the linked catalogue and Onomasticon do not supply the proposed name for this line. |
-| [Athens, Theban woman's epitaph, IG II² 8891 (AF15)](cases/batch-attic-funerary-prosopography.md): [Τιμ]άνθα / [Μελ]άνθα | Two conditional three-letter prefixes: the Assos name Timantha is attested as feminine in the third century BCE; a fifth/early-fourth-century BCE Boeotian block at Kreusis prints Melantha, with grammatical interpretation still to be checked. | Ginestí Rosell's 2012 autopsy and photographs (figs. 72–73, inspected) leave the name incomplete; PHI prints three dots but physical width is not established. Longer Kydrantha also exists. No matched person, no new reading established. |
+| [Athens, Theban woman's epitaph, IG II² 8891 (AF15)](cases/batch-attic-funerary-prosopography.md): [Τιμ]άνθα / [Μελ]άνθα | Two conditional three-letter prefixes: the Assos name Timantha is attested as feminine in the third century BCE; a fifth/early-fourth-century BCE Boeotian block at Kreusis prints Melantha with a doubtful final alpha; its grammatical interpretation and gender remain uncertain. | Ginestí Rosell's 2012 autopsy and photographs (figs. 72–73, inspected) leave the name incomplete; PHI prints three dots but physical width is not established. Longer Kydrantha also exists. No matched person, no new reading established. |
 
 **What would count as a contribution?** A specialist can evaluate these proposals against the original stone, squeeze or photograph, letter placement, dialect and grammar, archaeological context, independent parallels, and all relevant editions. Two separate questions must be answered: (1) is the reconstruction justified by the evidence, and (2) has anyone already published it? A confirmed previously unknown reading or connection could become a new contribution; a confirmed known proposal is a positive methodological check, not novelty. Two focused questions were sent to the relevant editorial teams on 22 December 2026; no independent specialist assessment has yet been received. The source texts and reproducible searches are provided so a reviewer need not rely on an AI prediction.
 
@@ -90,6 +90,7 @@ These are positive checks of the **search and evidence-comparison method**, not 
 
 | Inscription | Result recovered independently | Published evidence and status |
 |---|---|---|
+| **[Thyrrheion, IG IX 1², 2, 251 (AA15)](cases/batch-aitolia-akarnania-contextual.md)** | **[Ἀλ]καίνετος**, with Νικαίνετος and Δικαίνετος as alternatives | The [1957 apparatus](https://digilib.bbaw.de/digilib/Scaler?mo=clip&fn=%2Fprojects%2Fig%2Finscriptions%2FIG-IX-12-2-251%2Fassets%2FIG-IX-12-2-251_editio01.jpg) explicitly credits Rhomaios (1916) for the first and Klaffenbach for the other two. Our exact local and global queries reproduced all three. The squeeze was inspected; missing letters are not resolved. **Previously published conjectures independently recovered, not novelty.** |
 | **[Kos, IG XII 4.3.2729 (D02)](cases/batch-dodecanese.md)** | **[Ση]ΐου** (Seius), a two-letter supplement | Segre's exact conjecture is cited in the 2016 [printed apparatus](https://telota.bbaw.de/ig/digitale-edition/inschrift/IG%20XII%204,%203,%202729). We inspected both the original squeeze and the edition image: the missing letters are not distinguishable. **Prior conjecture confirmed; reading and family identity still unproved.** |
 | **[Aigion / Thespiai, Rizakis Achaïe III 118 and IThesp 62](cases/batch-western-mainland.md)** | The hostage Nikias son of Korrinadas and later land commissioner | Rizakis (2008), citing Holleaux, explicitly gives the same identification. **Published identification independently reproduced.** |
 | **[Perge, PHI 313915](cases/batch-lycia-pamphylia.md)** | Diodoros son of Eumelos | Separate altar preserves the name; Şahin (1995) already proposes the identification. **Published suggestion reproduced.** |
@@ -125,7 +126,8 @@ This is why a corpus match is only the beginning. The Kos example is particularl
 | Egypt/Nubia, Chios/Lesbos/Troas, Cilicia/Cappadocia, Eleusis, Lower Danube | 100 | 816 |
 | Southern Italy/Sicily, Arcadia/Laconia, Pontos/Paphlagonia, Attic votives, Syria/Phoenicia | 100 | 916 |
 | Cyprus, Crete, Aeolis/Mysia/Pergamon, Attic funerary, Boiotia | 100 | 1,016 |
-| Attic civic and associations, Delphi, Olympia/Epidauros, Rhodes, Euboea, Phrygia, Lycia/Pamphylia, Macedonia, Thessaly | 200 | **1,216** |
+| Attic civic and associations, Delphi, Olympia/Epidauros, Rhodes, Euboea, Phrygia, Lycia/Pamphylia, Macedonia, Thessaly | 200 | 1,216 |
+| Aitolia/Akarnania, Lokris/Phokis, Kos, Cyclades, Lydia, Caria, Attic ephebic and funerary, Thrace/Danube, northern Black Sea | 200 | **1,416** |
 
 [Browse all case notes](cases/) · [Reproduce the search tests](scripts/README.md) · [Research protocol](PROTOCOL.md)
 
@@ -389,6 +391,35 @@ The 200 target identifiers were checked for uniqueness, corpus membership, and a
 - **Earlier-candidate recheck:** [LGPN-Ling taxonomy](cases/lgpn-ling-nameform-cross-check.md) gives eleven matching nominative patterns for Hypaipa (instead of the much smaller exact inflected-text shortlist); Kallilaos is the sole matching nine-letter headword for Samos under the assumed pattern. The taxonomy is not exhaustive and does not establish identities, region, or editorial independence. The Theban and Tegean alternatives remain open, and the 2017 Stratos study does not settle the damaged ethnic.
 
 No new high-priority candidate is added merely because a name matches; nine potentially novel loci and the separate catalogue reconciliation remain under review.
+
+### Fourteenth research sweep
+
+| Research group | Distinct uncertain targets | Record |
+|---|---:|---|
+| Aitolia and Akarnania | 20 | [Batch notes](cases/batch-aitolia-akarnania-contextual.md) |
+| Lokris and Phokis (excluding Delphi) | 20 | [Batch notes](cases/batch-lokris-phokis-contextual.md) |
+| Kos | 20 | [Batch notes](cases/batch-kos-contextual-prosopography.md) |
+| Cyclades (excluding Delos) | 20 | [Batch notes](cases/batch-cyclades-contextual-prosopography.md) |
+| Lydia | 20 | [Batch notes](cases/batch-lydia-contextual-prosopography.md) |
+| Caria | 20 | [Batch notes](cases/batch-caria-contextual-prosopography.md) |
+| Attic ephebic lists | 20 | [Batch notes](cases/batch-attic-ephebic-contextual.md) |
+| Attic funerary records | 20 | [Batch notes](cases/batch-attic-funerary-contextual.md) |
+| Thrace and Danube | 20 | [Batch notes](cases/batch-thrace-danube-contextual.md) |
+| Northern Black Sea | 20 | [Batch notes](cases/batch-north-black-sea-contextual.md) |
+| **Fourteenth sweep total** | **200** | |
+| **All fourteen sweeps** | **1,416** | |
+
+All 200 new target IDs were checked against the pinned corpus and previous committed notes and scripts. All ten new scripts executed successfully and independently reran. The extended name-form sensitivity checks and follow-ups for old candidates are not counted as new targets.
+
+- **Thyrrheion, IG IX 1², 2, 251 (AA15):** our independent corpus query suggested [Ἀλ]καίνετος from a contemporary local roster naming the same seer, with Νικαίνετος and Δικαίνετος as other exact-length possibilities. The original 1957 printed critical apparatus, retrieved and inspected, explicitly credits Rhomaios (1916) for [Ἀλ]καίνετος and Klaffenbach for the two alternatives. This is a particularly direct positive retrospective test of the method. The archival squeeze is worn and broken; the two different fathers preclude equating the two known men. All three are *published conjectures*, not a discovery.
+- **Amphissa, IG IX 1², 3, 758 (LP07):** Iphidamas appears to be the only exact PHI name match, but the original 1968 apparatus is based on Jamot's handwritten copy; the stone was sought unsuccessfully in 1933 and the two-letter gap and letter Μ are editorial. Oxford LGPN-Ling adds an archaic exact-form alternative and eight name forms when the doubtful iota is relaxed. The 1968 text does not explicitly propose Iphidamas, but the evidence does not justify promoting it to the main shortlist.
+- **Naxos and Paros:** Kalleas son of Epiktetos is a possible connection between the Naxian theatre dedication and a civic crown inscription; both names have editorially supplied sections. The Diphanes comparison uses the actual published Parian relief from the Museum of Cycladic Art. Neither identification establishes a new reading. **Kos:** later IG editions withdraw older supplied names and confirm established family relationships, including Bassus.
+- **Lydia and Caria:** independent records confirm a married pair Diadochos and Hermonassa but disqualify two tempting same-name identifications of their unnamed son. The apparent Julian name restoration in an Aphrodisian gate erasure was already proposed; the original apparatus was checked. The damaged physician title at Blaundos has competing published interpretations.
+- **Thrace/Danube and northern Black Sea:** Makarov's 2015 physical fragment join at Chersonesos identifies Xenon son of Timotheos where an older text was uncertain. A seemingly compelling sequential name match elsewhere fails against a later corrected edition. Independent building inscriptions corroborate already published names at Tanais; a separate Olbian inscription corroborates two restored name/patronymic pairs; a bilingual record confirms a Greek name from its Latin counterpart. Prior scholarship and duplicate-text dependencies are distinguished.
+- **Attic ephebic and funerary lists:** multiple generations of similarly named families and dating conflicts prevent restoration of the lost names. A joined composite already accounts for two consecutive names.
+- **Earlier-candidate rechecks:** the 1987 regional LGPN I forward index does not list Kallilaos in the relevant interval; it predates the 1999 publication of the Samian name fragment, so is not proof of absence. Direct visual inspection of I.Thespies 595 corrects a prior OCR interpretation: the final alpha of the comparative name is doubtful and the capital letters below it are a facsimile, not a second line. Timantha remains the stronger exact-shape female comparator; Melantha remains conditional. The nine-locus shortlist is unchanged.
+
+No verified novel decipherment. All source checks are linked in the case notes, and comparison-only results are retained separately from the principal review candidates.
 
 **Leading comparisons from the fourth sweep:**
 

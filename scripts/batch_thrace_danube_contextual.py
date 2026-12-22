@@ -1,0 +1,60 @@
+#!/usr/bin/env python3
+"""Constrained PHI comparisons for twenty Thrace damaged inscriptions."""
+import json,re,sys
+xs=json.load(open(sys.argv[1] if len(sys.argv)>1 else '/tmp/greek-epigraphy-corpus/iphi.json'))
+S='Thrace'
+def norm(t,strict=False):
+ return re.sub(r'\[[^\]]*\]|\([^)]*\)', '#',t) if strict else re.sub(r'[\[\]()]','',t)
+cache=[(x,norm(x['text']),norm(x['text'],True)) for x in xs]
+def check(label,p,region=None,strict=False,limit=30):
+ r=re.compile(p);out=[]
+ for x,inc,exc in cache:
+  if region and x['region_sub']!=region:continue
+  t=exc if strict else inc
+  if (m:=r.search(t)):out.append((x['id'],x['region_sub'],x['date_str'],t[max(0,m.start()-10):m.end()+15]))
+ print(label,p,'bracket-excluded' if strict else 'restored-inclusive',len(out),out[:limit])
+check("170776 pair 1",'σαλλουστι[α-ω]+ λουπ[α-ω]+',S)
+check("170776 pair 2",'ασκληπι[α-ω]+ κειλαισκην[α-ω]+',S)
+check("295346 pair 1",'κασσι[α-ω]+ αγριππ[α-ω]+',S)
+check("295346 pair 2",'αβδηρ[α-ω]+.{0,100}ορ[α-ω]+',S)
+check("295352 pair 1",'φλαου[ι]?[α-ω]+ σαβειν[α-ω]+',S)
+check("295352 pair 2",'κλαυδι[α-ω]+ δινι[α-ω]*',S)
+check("170366 pair 1",'ιουλι[α-ω]+ σεουηρ[α-ω]+.{0,40}χαιρ[α-ω]+',S)
+check("170366 pair 2",'συνδικ[α-ω]+ της πολεως',S)
+check("168703 pair 1",'ουιτεννι[α-ω]+ ιουβενι[α-ω]+',S)
+check("168703 pair 2",'ιουλι[α-ω]+ ευτυχ[α-ω]+ αρχιερατικ[α-ω]+',S)
+check("169150 pair 1",'αυρηλι[α-ω]+ μουκιαν[α-ω]+ πρετωριαν[α-ω]+',S)
+check("169150 pair 2",'ιουλι[α-ω]+ ιουλιαν[α-ω]+.{0,60}κεντουρει[α-ω]+',S)
+check("169193 pair 1",'ασκληπι[α-ω]+ ζυλμυζδριην[α-ω]+',S)
+check("169193 pair 2",'πατριδος και στρατηγιας',S)
+check("167960 pair 1",'ηρωι καραβαζμ[α-ω]+',S)
+check("167960 pair 2",'μενανδρ[α-ω]+ απολλωνι[α-ω]+.{0,45}θεοδωρ[α-ω]+ θεοδωρ[α-ω]+',S)
+check("309597 pair 1",'απολλωνι τοροντην[α-ω]+',S)
+check("309597 pair 2",'σαλμ[α-ω]+ και γετ[α-ω]+',S)
+check("168258 pair 1",'ανται[α-ω]+ θεσσαλ[α-ω]+',S)
+check("168258 pair 2",'καλως και δικαιως εταμιευσ[α-ω]+',S)
+check("166705 pair 1",'αρκεσ[α-ω]+ διονυσοδωρ[α-ω]+',S)
+check("166705 pair 2",'στρατηγοι οι επι ιερεως.{0,25}αναιωι',S)
+check("169559 pair 1",'αυρηλι[α-ω]+ καρδενθ[α-ω]+',S)
+check("169559 pair 2",'φυλαρχ[α-ω]+ φυλης εβρηιδ[α-ω]+',S)
+check("170008 pair 1",'ιουλι[α-ω]+ φιλοπαππ[α-ω]+',S)
+check("170008 pair 2",'φουλβι[α-ω]+ αστικ[α-ω]+',S)
+check("170578 pair 1",'αυρηλι[α-ω]+ χρηστ[α-ω]+ γλαυκ[α-ω]+',S)
+check("170578 pair 2",'αυρηλι[α-ω]+ πωλλιων[α-ω]+ του και γεωργ[α-ω]+',S)
+check("170154 pair 1",'ουλπι[α-ω]+ αρπαλ[α-ω]+',S)
+check("170154 pair 2",'φιλοτειμ[α-ω]+ και ευσεβ[α-ω]+.{0,20}τηρου',S)
+check("170425 pair 1",'πομπει[α-ω]+ διογενιαν[α-ω]+',S)
+check("170425 pair 2",'επιστ[α-ω]+ στατιων[α-ω]+',S)
+check("171883 pair 1",'καττι[α-ω]+ κελερ[α-ω]+',S)
+check("171883 pair 2",'ηγεμονευοντος της θρακων επαρχειας',S)
+check('295804 physician Hadrian',r'ιατρ[α-ω]+.{0,90}αδριαν[α-ω]+',None)
+check('295804 Publius Aelius Nonnos',r'αιλι[α-ω]+.{0,45}νωνν[α-ω]+|αιλι[α-ω]+.{0,45}νονν[α-ω]+',None)
+check('295939 Basilianos merchant',r'βασιλιαν[α-ω]+ πραγ[α-ω]+',None)
+check('295939 joint consul formula',r'κωνσταντι[α-ω]+ ανικητ[α-ω]+ σεβαστ[α-ω]+.{0,45}κωνσταντι[α-ω]+ επιφανεστατ[α-ω]+',None)
+check('301464 centesima loan',r'εκατοστην τισειν',None)
+check('301464 October calends',r'καλανδας οκτωβριας',None)
+check('169193 deity intact',r'ασκληπι[α-ω]+ ζυλμυζδριην[α-ω]+',S,True)
+check('170366 syndikos vs ekdikos',r'(?:συν|εκ)δικ[α-ω]+ της πολεως',S)
+check('171883 Attius Celer variant',r'αττ?ι[α-ω]+ κελερ[α-ω]+',S)
+check('170008 Fulvius Astikos intact',r'φουλβι[α-ω]+ αστικ[α-ω]+',S,True)
+check('170776 deity spelling strict',r'ασκληπι[α-ω]+ κειλαισκην[α-ω]+',S,True)

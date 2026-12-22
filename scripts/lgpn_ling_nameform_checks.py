@@ -20,6 +20,9 @@ QUERIES = {
     "Hypaipa_nominative_equivalent": r"ον[α-ω]{5}ροσ",
     "Samos_nominative_equivalent": r"[α-ω]{2}λ[α-ω]{2}λαοσ",
     "Tegea_uncertain_third_letter": r"[α-ω]{3}τοριδασ",
+    "Thyrrheion_exact_two_prefix": r"[α-ω]{2}καινετοσ",
+    "Amphissa_exact_two_prefix": r"[α-ω]{2}ιδαμασ",
+    "Amphissa_relax_iota": r"[α-ω]{3}δαμασ",
     "Locri_nominative_options": r"μελανευσ|μελανησ|πελλανευσ|πελανευσ|πελληνευσ",
 }
 
