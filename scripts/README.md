@@ -1,0 +1,17 @@
+# Reproducing corpus searches
+
+Python 3.8+; standard library only. The corpus is not included in this repository.
+
+Obtain I.PHI from the public resource linked by [Google DeepMind's Predicting the Past project](https://github.com/google-deepmind/predictingthepast), whose underlying inscription source is PHI (Packard Humanities Institute); see [I.PHI project](https://github.com/sommerschield/iphi).
+
+```sh
+mkdir -p data
+curl -L https://storage.googleapis.com/ithaca-resources/models/iphi.json -o data/iphi.json
+shasum -a 256 data/iphi.json
+python3 scripts/corpus_search.py data/iphi.json
+```
+
+The file used on 22 December 2026 contains 178,551 records (216,735,767 bytes). SHA-256:
+`9b3173637b7e31871fd1ee94c0509a185af1d6482ed322cb16c439825c35c4c3`.
+
+Use `--case 03` or `--case 04` to repeat individual searches. Output contains only counts, query fragments and record identifiers. Data licensing and institutional credits belong to the respective source providers. The corpus contains editorial restorations and duplicate editions; searches are exploratory filters, not automated decipherments.

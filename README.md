@@ -16,6 +16,8 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 |---|---|---|
 | [Thessaloniki–Delos diplomatic inscription](cases/01-thessaloniki-delos.md) | Hide a known city name | Generative restoration missed the known word; retrieval found the exact source. |
 | [AIO 3709: a damaged agricultural lease](cases/02-aio-3709.md) | Examine an unresolved potential month name, compare readings and test a known rental clause | No month in the two exploratory restoration lists; the control also missed its known month but retrieved the source. Published photograph inspected, letter not independently resolved. |
+| [SEG 70.39: honorand Medon?](cases/03-medon.md) | Search for repeated names and inscription layout across 178,551 corpus records | Two broader formula parallels found; neither resolves the name or exact formula. |
+| [AIUK 4.7 no. 4: possible imperial letter](cases/04-imperial-letter.md) | Test chronological distribution of proposed proclamation language | 54 exact-form records; no securely dated late-antique match located. Supports editorial caution, not a new reading. |
 
 The next useful question is whether retrieval across an inscription corpus, combined with independent visual and historical constraints, can reveal a connection not already identified in the literature. We will distinguish hypotheses, sources, negative results and independently checkable evidence.
 
@@ -28,12 +30,13 @@ The next useful question is whether retrieval across an inscription corpus, comb
 5. Check predictions against photographs or squeezes (impressions of the carved text), layout and historical context.
 6. Call a reading new only after checking earlier scholarship. Invite specialist review when there is a concrete, reproducible finding.
 
-See [research protocol](PROTOCOL.md). This is a research notebook, not a validated edition of any inscription.
+See [research protocol](PROTOCOL.md) and [reproducible corpus search](scripts/README.md). This is a research notebook, not a validated edition of any inscription.
 
 ## Sources and credit
 
 - Assael et al., [Restoring and attributing ancient texts using deep neural networks](https://www.nature.com/articles/s41586-022-04448-z), *Nature* (2022).
 - [Ithaca interactive interface](https://predictingthepast.com/ithaca) and [Predicting the Past repository](https://github.com/google-deepmind/predictingthepast).
+- [I.PHI processed corpus project](https://github.com/sommerschield/iphi).
 - [Packard Humanities Institute Greek Inscriptions](https://epigraphy.packhum.org/).
 - [Attic Inscriptions Online](https://www.atticinscriptions.com/).
 - [Krateros at the Institute for Advanced Study](https://albert.ias.edu/communities/d0bded61-66b7-4f14-aa5d-ba45d9dcf31a).
