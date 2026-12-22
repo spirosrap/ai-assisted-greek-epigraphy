@@ -85,3 +85,7 @@ Targets: Thasos, Samothrace, Lemnos, Imbros and Lesbos. All were selected after 
 ## Result
 
 Twenty physically independent uncertain targets. The most informative is NA12, where two different Thasian records preserve complementary portions of the same probable name; this requires checking whether editorial restoration is circular. NA17 offers a close onomastic comparator with a meaningful letter-count caveat; NA15 shows corroboration for the Antianor-name but not his son; NA14 demonstrates useful independent local formula. No certified new decipherment or claim of novelty. No external contact, commit or README edit.
+
+### Sixth-sweep follow-up on NA12
+
+A different, fully recorded Thasian list [IG XII.8 354 (PHI 79545)](https://epigraphy.packhum.org/text/79545?hs=633-641) contains the reverse nominative/patronymic pair Κύκνος Ἀπολλοδώρου as well as Ἀκαρνὰν Κύκνου. These support both names as local and illustrate the possible recurrence of names across generations; they do not supply an independent complete nominative Ἀπολλόδωρος Κύκνου, a dated relationship, or identity with the target officeholder. The precise original apparatus of the two reciprocal fragment readings remains the decisive check. No new target counted.

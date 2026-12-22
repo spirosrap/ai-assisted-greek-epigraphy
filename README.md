@@ -10,7 +10,7 @@ We are experimenting with **Ithaca**, Google DeepMind's model for restoring, dat
 
 ## Current status — 22 December 2026
 
-**316 distinct investigations completed across five sweeps, with 26 reproducible search scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **No novel reading or historical discovery has yet been verified.**
+**416 distinct investigations completed across six sweeps, with 31 reproducible search scripts successfully executed.** We have recovered several suggestions and identifications independently that were already published by specialists. We have also narrowed several genuine uncertainties. **No novel reading or historical discovery has yet been verified.**
 
 The counts represent examined inscriptions, not successful restorations. Known-answer controls, duplicate editions, and extra follow-ups are excluded from the total. The searchable corpus contains 178,551 records; records are not necessarily distinct artifacts, and some include editorial reconstructions.
 
@@ -20,7 +20,7 @@ Ordered by the strength and specificity of the available evidence and the practi
 
 | Priority / inscription | Candidate | Why it is interesting | What remains to check |
 |---|---|---|---|
-| **1. [Delos, ID 1442 (DE04)](cases/batch-delos.md)** | **Κτησίππου** (Ktesippos), donor of votive eyes | Two later inventories preserve the same donor in the same unusually specific sequence of gifts. | Van Straten already linked the objects in 1981. Check the 1935 apparatus for the exact donor supplement and measure the gap; registers may share a source. |
+| **1. [Delos, ID 1442 (DE04)](cases/batch-delos.md)** | **Κτησίππου** (Ktesippos), donor of votive eyes | Two later inventories preserve the same donor in the same unusually specific sequence of gifts. | Van Straten already linked the objects in 1981. The [EFA archival photograph](https://archimage.efa.gr/?r=fiche_publique&id=1135555) has now been inspected at full resolution, but its crowded, weathered lines could not be securely registered to the exact lacuna. Check the 1935 apparatus and gap; registers may share a source. |
 | **2. [Hypaipa, SEG 57.1168 (PL17)](cases/batch-phrygia-lydia.md)** | **Ὀν[ησιφό]ρῳ** (Onesiphoros), foster child | Fits the five missing letters; both exact Lydian name matches have this form. The neighbouring name Elpidephoros lends a suggestive thematic parallel. | Other names fit the letters. Inspect Herrmann–Malay 2007, no. 101, including its original photograph and commentary. |
 | **3. [Olympia, IvO 112 (O05)](cases/batch-olympia.md)** | **Εὔπορος Διός**, sacred flute player | Two lists give the same two preceding flute players followed by Euporos son of Dios; IvO 110 preserves the three names. | First two names in the damaged target are partly supplied. Check the surviving trace and gap size, and whether the editions already connect the rosters. A later homonym is possible. |
 | **4. [Iasos, I.Iasos 217 (CA07)](cases/batch-caria.md)** | **Κρυασσεύς** or **Μυλασσεύς**, donor's place of origin | Both fit the approximate five-letter gap before -σεύς; regional examples support each. Another donor on the same block has the shorter Μυλασεύς spelling. | Inspect the original photo (ASAA 45–46, 1967–68, fig. 45, p. 476) and compare the lettering. The gap length and locality alone cannot choose. |
@@ -29,6 +29,11 @@ Ordered by the strength and specificity of the available evidence and the practi
 | **7. [Atrax, I.Atrax 17](cases/batch-thessaly.md)** | **Ἀλεξάνδρωι**, beneficiary of a decree | An independent dedication attests Alexandros son of Thrasylochos, a prominent local family of the right period. | Patronymic is conjectural; compare the 2016 corpus apparatus and actual fragment width. The city attribution (Phalanna/Pelinna) is also unresolved. |
 | **8. [Stratos, IG IX.1² 2:393](cases/batch-western-mainland.md)** | **Φοι[τιανός]**, ethnic designation | Fits the approximate missing letters and two regional attestations. The printed apparatus inspected so far leaves the word incomplete. | Only ΦΟΙ is secure. The role of the person is debated and the editor could not locate the stone; compare earlier and later editions. |
 | **9. [Olbia, IosPE I² 117 (B07)](cases/batch-black-sea.md)** | **Πουρθάκης Μανιάγου**, magistrate | A separate local list names a strategos with the matching uncommon patronymic in an overlapping period. | Given name is entirely lost; another Maniagos is documented. Check original apparatus, chronology and prosopography rather than transferring an identity. |
+
+Two additional sixth-sweep candidates merit follow-up:
+
+- **[Termessos, SEG 57.1524](cases/batch-inland-anatolia.md):** [Θεο]δότῃ fits the three missing letters of a wife's name on a sarcophagus; a separate Termessos inscription attests Θεοδότη. Other names fit too; the 2007 edition/plate is not inspected and this is not an identification of the same woman.
+- **[Syros, IG XII.5 712,84](cases/batch-cyclades.md):** [Εὐνομ]ίου fits the five missing letters before -ίου in a voyage prayer. A separate local maritime prayer attests Eunomios; different religious markers and uncertain dates prevent assuming that the voyages or people are identical.
 
 Other candidates, including the [Macedonian name Mantous](cases/batch-northern.md), [the Thessaloniki tomb penalty](cases/batch-northern.md) and the [Selinous curse tablet](cases/batch-western-greek.md), remain in the linked notes. Prioritization is provisional and can change after examining primary material.
 
@@ -48,6 +53,10 @@ These are positive checks of the **search and evidence-comparison method**, not 
 | **[Evron, SEG 37.1516](cases/batch-levant.md)** | **Σαμάκωνος**, priest Samakon | The name is complete on a later local mosaic; Meimaris et al. already print the restoration in their chronology. **Published reading independently recovered.** |
 | **[Thyrrheion, IG IX.1² 2:243](cases/batch-western-mainland.md)** | **[Ἀλυ]πήτου**, possible patronymic | The [original printed apparatus](https://telota.bbaw.de/ig/digitale-edition/inschrift/IG%20IX%201%C2%B2,%202,%20243) explicitly considers this alongside [Ἀγα]πήτου. **Existing alternative recovered; choice not established.** |
 
+Additional sixth-sweep cross-checks of existing supplements: [Cyrene's Hera priestess roster](cases/batch-africa-diaspora.md) repeats six name/patronymic pairs in a separate list, and a separate Lepcis Magna dedication preserves the same household. [Tegea, Sparta and Megalopolis](cases/batch-peloponnese.md) supply matching civic officials and related annual records. These comparisons support existing readings; none is presented as a novel reconstruction.
+
+**Published resolution located in a stale corpus entry (not independently predicted):** the old Naxos Artemis boundary stone SEG 25.937 was solved by Angelos Matthaiou in 2023 as Δολομεδείας, a previously unknown cult epithet, through repeated autopsy ([published article](https://grammateion.gr/sites/grammateion.gr/files/articles/grammateion_12_2023_49-52_0.pdf)). Our search found the paper, not the reading independently. This and a later-corrected Tenian epitaph are excluded from the 100 new uncertain targets.
+
 This is why a corpus match is only the beginning. The Kos example is particularly useful: the searchable Greek transcription left the gap open, while the printed commentary revealed that Segre had made the very same suggestion. Without inspecting the latter, we might have mistaken an independent rediscovery for a new contribution.
 
 ## Research log
@@ -58,7 +67,8 @@ This is why a corpus match is only the beginning. The Kos example is particularl
 | Attic decrees, Delos, Crete, Rhodes/Kos, Boeotia | 51 | 114 |
 | Euboea, Olympia, Cyprus, Black Sea, Thessaly | 51 | 165 |
 | Ionia, Caria, Egypt, Sicily/Magna Graecia, Aeolis/Mysia | 51 | 216 |
-| Lycia/Pamphylia, Phrygia/Lydia, Levant, Northern Aegean, western mainland Greece | 100 | **316** |
+| Lycia/Pamphylia, Phrygia/Lydia, Levant, Northern Aegean, western mainland Greece | 100 | 316 |
+| Inland and Northern Anatolia, Cyrenaica/North Africa, Cyclades, Peloponnese | 100 | **416** |
 
 [Browse all case notes](cases/) · [Reproduce the search tests](scripts/README.md) · [Research protocol](PROTOCOL.md)
 
@@ -153,6 +163,20 @@ Reproducible corpus comparisons and checks against editions were performed for a
 - **Iasos follow-up:** the first publication and exact photographic figure reference for I.Iasos 217 were located; the two nine-letter regional ethnics remain possibilities. Another donor on the same block uses the shorter single-sigma Mylasian spelling, so the approximate gap length alone cannot decide. The figure itself remains uninspected.
 
 These are 100 further actual investigations, not 100 successful readings. The five new groups exclude previous targets and their scripts preserve the specific search tests. No new reading has been established.
+
+### Sixth research sweep
+
+| Research group | Distinct uncertain targets | Record |
+|---|---:|---|
+| Inland southern Anatolia | 20 | [Batch notes](cases/batch-inland-anatolia.md) |
+| Northern Anatolia | 20 | [Batch notes](cases/batch-northern-anatolia.md) |
+| Cyrenaica and other North Africa | 20 | [Batch notes](cases/batch-africa-diaspora.md) |
+| Cyclades and southern Aegean | 20 | [Batch notes](cases/batch-cyclades.md) |
+| Eastern/southern Peloponnese | 20 | [Batch notes](cases/batch-peloponnese.md) |
+| **Sixth sweep total** | **100** | |
+| **All six sweeps** | **416** | |
+
+The 100 target IDs are distinct and absent from the preceding committed case notes. All five new scripts independently reran successfully. Existing supplements were corroborated through the Cyrene priestess and Lepcis household records, the Tegea and Sparta name comparisons, and the Megalopolis annual wall-repair lists. Northern Anatolia produced several plausible name completions and an occupational-term countercheck against recent scholarship. Two already-solved Cycladic controls are explicitly excluded. The Delos archival photograph and Thasian family-name follow-up concern old targets and are not additional investigations. No new decipherment established.
 
 **Leading comparisons from the fourth sweep:**
 

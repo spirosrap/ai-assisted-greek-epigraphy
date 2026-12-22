@@ -78,3 +78,15 @@ python3 scripts/batch_western_mainland.py data/iphi.json
 ```
 
 Each group tests twenty distinct genuinely uncertain targets, excludes earlier targets, and distinguishes literal search matches from secure independent attestations. Where an older or updated edition supplies the same proposed reading, it is a retrospective comparison, not novelty. Inspection of the Kos squeeze and printed apparatus is documented in the existing Dodecanese case note.
+
+## Sixth sweep
+
+```sh
+python3 scripts/batch_inland_anatolia.py data/iphi.json
+python3 scripts/batch_northern_anatolia.py data/iphi.json
+python3 scripts/batch_africa_diaspora.py data/iphi.json
+python3 scripts/batch_cyclades.py data/iphi.json
+python3 scripts/batch_peloponnese.py data/iphi.json
+```
+
+All five passed a fresh execution on the pinned snapshot. Twenty targets per group, with no repeated target ID across the five groups or the prior committed case notes. The two Cycladic stale-index controls are excluded from the total. Primary source availability and physical evidence are documented separately from lexical counts.
