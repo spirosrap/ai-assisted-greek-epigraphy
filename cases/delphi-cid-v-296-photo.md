@@ -13,6 +13,14 @@ The EFA viewer previously failed to render its photograph. Its public [photograp
 
 The full photograph and exact crop were directly inspected. The damaged line can be registered using the flanking ΑΡΙΣ and ΗΣ ΝΙΚΕΑ ΛΙΛΑΙΕΥΣ, consistent with the older transcription. A conspicuous eroded patch interrupts the name. No reliable reading of any of the five proposed letters ΤΟΓΕΝ is possible from this photograph. The photo independently locates the actual damage; it does not confirm the reconstructed name. No image has been copied into this repository.
 
+## Modern critical edition inspected — 23 December 2026
+
+The Archaeology and Art History Library of Aristotle University of Thessaloniki kindly supplied a scan of the requested entry for personal research. We visually checked the title and publication pages, entry no. 296 on p. 265, and its continuation on p. 266 in Dominique Mulliez, *Corpus des inscriptions de Delphes V: Les actes d’affranchissement*, vol. 1, *Prêtrises I à IX (nos 1–722)* (Athens: École française d’Athènes, 2019; ISBN 978-2-86958-317-7; [publisher](https://editions.efa.gr/?id=799&r=publication), [library catalogue](https://search.lib.auth.gr/Record/171283)).
+
+- **Exact match:** p. 265, line 10 prints **Ἀρισ[τογέν]ης Νικέα Λιλαιεύς**, identical to the candidate independently generated from corpus parallels on 22 December.
+- The critical apparatus to line 10 explicitly credits C. Wendel with the restoration in the SGDI index, based on prosopographical indications. Mulliez adopts that restoration in the text; he is not claiming an original discovery of it. We have not inspected Wendel’s index itself.
+- The brackets still mark supplied letters; this is agreement with the published scholarly restoration, not an independent physical reading of the damaged letters. The older [PHI transcription](https://epigraphy.packhum.org/text/241258) still displays the five-letter lacuna. The published photograph does not resolve it.
+
 ## Status
 
-Candidate remains a strong contextual proposal, not a verified novel reading. Check the modern CID V.1 no. 296 apparatus, LGPN person entry, and any better photograph or historical squeeze before claiming more. No increase to the number of investigated inscriptions or candidate loci.
+**Independently rediscovered published restoration — not novel.** Reclassify CG17-006 from potentially novel to a positive retrospective validation of context-based corpus search. The two separate name, patronymic and ethnic matches explain how the candidate was generated before accessing the modern edition. The agreement validates the specific reconstruction method in this case, not the correctness or novelty of every other candidate. No additional investigation is counted; remaining potentially novel loci decrease from eleven to ten. The library scan has not been redistributed.
