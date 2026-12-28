@@ -18,6 +18,16 @@ The counts represent examined inscriptions, not successful restorations or 2,616
 
 The latest 500-case sweep also found a reproducible cross-reference discrepancy in I.Sicily’s XML and reinforced the Thespian name-gap investigation. See the [seventeenth sweep](#seventeenth-research-sweep).
 
+## Methodology update — 28 December 2026
+
+A small, fixed-sample masking pilot tested whether independently sourced name candidates could recover the spelling of known personal names. It compared a deterministic frequency ranking with a contextual ranking; it did **not** measure Ithaca's restoration accuracy or establish historical identities.
+
+- Four of the 12 masked answers were absent from the candidate inventory. Among the 11 non-control cases, the initial top-five counts were 4/11 for frequency and 5/11 for context. An audit identified editorially supplied occurrences that affected ranking; after removing those occurrences, both rankings reached 5/11. This sensitivity check is not a comprehensive corrected benchmark, and the small convenience sample does not demonstrate a reliable contextual advantage.
+- Both saved ranking runs were independently reproduced. Reproducibility is not the same as independence: alternate editions of the same object, editorial restorations, later attestations and contextual attributions potentially derived from a held-out inscription can contaminate the evidence. An answer-key-blind ranking program also does not establish that a pretrained language model has never seen the answer.
+- Future tests should use systematically selected, held-out objects, an explicit source and edition concordance, preserved editorial markup, independently sourced contextual attributes, a closed evidence-only baseline and active leakage controls. Candidate coverage and ranking accuracy should be reported separately.
+
+The practical conclusion is that these tools can generate spelling shortlists for expert review, but we have not established a dependable improvement over a simple frequency baseline, or verified a new decipherment. Plausible names remain hypotheses until the physical and scholarly evidence supports them.
+
 ## Potentially novel contributions — awaiting specialist review
 
 **We have generated plausible candidate readings for real, damaged inscriptions that we have not found stated in the sources examined so far.** These are potentially novel *proposals*, not verified novel discoveries. The prior-publication search is incomplete, especially where the full original commentary or later corpora are unavailable. The searchable transcription alone cannot establish novelty.
