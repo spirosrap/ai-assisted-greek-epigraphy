@@ -28,6 +28,22 @@ A small, fixed-sample masking pilot tested whether independently sourced name ca
 
 The practical conclusion is that these tools can generate spelling shortlists for expert review, but we have not established a dependable improvement over a simple frequency baseline, or verified a new decipherment. Plausible names remain hypotheses until the physical and scholarly evidence supports them.
 
+### Follow-up systematic test — 28 December 2026
+
+A second, pre-specified experiment used raw [I.Sicily EpiDoc editions at a pinned revision](https://github.com/ISicily/ISicily/tree/baab6679196e9281716de86af73a26c43d681041), not the normalized I.PHI corpus or a pretrained language model. It held out 367 eligible name forms across 213 conservatively grouped inscription clusters. The frequency-only and contextual rankers used the same evidence-only candidate inventory.
+
+| Outcome (all 367 cases) | Frequency | Context |
+|---|---:|---:|
+| Correct spelling in candidate pool | 47 | 47 |
+| First place (secondary endpoint) | 23 | 30 |
+| Top five (primary endpoint) | 47 | 47 |
+
+**The primary endpoint shows no improvement.** Candidate coverage was the main constraint: 320 answers were absent, 153 cases had no candidates, and the median pool contained just one candidate. The secondary first-place improvement is a possible signal, not a validated performance advantage.
+
+The frozen results and paired uncertainty calculation were reproduced in a separate audit. That audit identified imperfect object grouping (both over-merging and under-merging), a normalization-order issue affecting 23 accepted occurrences including four held-out cases, and a cyclic-shuffle control that left context unchanged for all nine discordant first-place cases. No direct answer leakage was established; nevertheless the object split and associated uncertainty require repair. Place-only ranking matched full context on first-place correctness, and randomized tie handling attenuated the gain. Further case-level permutations were exploratory, not preregistered cluster-level validation. No corrected scores have been claimed for the identified normalization or grouping defects.
+
+The next step is to improve coverage using independently attested names, establish an object-level edition concordance, and freeze consistent normalization and a stronger cluster-level control before evaluating a fresh holdout. This is a methodological experiment, not a new inscription reading or an assessment of Ithaca's general accuracy. The case-level data and detailed audit remain private.
+
 ## Potentially novel contributions — awaiting specialist review
 
 **We have generated plausible candidate readings for real, damaged inscriptions that we have not found stated in the sources examined so far.** These are potentially novel *proposals*, not verified novel discoveries. The prior-publication search is incomplete, especially where the full original commentary or later corpora are unavailable. The searchable transcription alone cannot establish novelty.
