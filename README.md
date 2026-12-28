@@ -44,6 +44,22 @@ The frozen results and paired uncertainty calculation were reproduced in a separ
 
 The next step is to improve coverage using independently attested names, establish an object-level edition concordance, and freeze consistent normalization and a stronger cluster-level control before evaluating a fresh holdout. This is a methodological experiment, not a new inscription reading or an assessment of Ithaca's general accuracy. The case-level data and detailed audit remain private.
 
+### Coverage-first transfer test (later on 28 December 2026)
+
+A new fixed sample of 275 Sicilian name forms, one per conservative dependency family, tested whether independently attested names from another region improve candidate coverage. The eligibility rules now admit strictly legible complete word wrappers, normalize Greek consistently before casefolding, and distinguish support-level grouping from weaker links used to block potentially dependent records from opposite sides of the split. The previously scored holdout families were excluded from fresh target selection. This is a retrospective experiment on known public material, not an unseen-source model benchmark.
+
+The expanded inventory combined the revised I.Sicily training evidence with 1,033 screened edition-surface attestations from Catherine Dobias-Lalou and collaborators' 2024 [IGCyr2/GVCyr2 dataset](https://doi.org/10.6092/unibo/amsacta/7796), [second critical edition](https://doi.org/10.60760/unibo/igcyrgvcyr2) (consulted 2026). Authority-list headwords, supplied text and normalized person/name references were not used as attestations.
+
+| Outcome (same 275 targets) | Sicily only | Sicily + Cyrenaica |
+|---|---:|---:|
+| Correct spelling in candidate pool (primary endpoint) | 52 | 57 |
+| Frequency top one / top five | 30 / 49 | 29 / 50 |
+| Place-context top one / top five | 31 / 48 | 34 / 49 |
+
+**Five previously unavailable spellings were recovered, but 218 remained unavailable.** Coverage increased from 18.9% to 20.7% (+1.82 percentage points; descriptive paired bootstrap interval +0.36 to +3.64 points). Expansion added 313 case-candidate slots, including 308 distractors. The median candidate pool still contained one name. The location-based secondary result is worth investigating: in 200 pre-specified metadata permutations over the sampled families, none reached the observed expanded-context first-place count of 34. The top-five comparison did not demonstrate a contextual advantage. These are bounded corpus results, not validated general restoration performance.
+
+The revised identity checks joined previously identified same-support examples and separated a known bibliography-year collision; the frozen experiment replayed byte-for-byte, with separate source and numerical checks. Unencoded object aliases, incomplete editorial markings and retrospective metadata can still undermine independence. The most promising next step is to improve coverage through geographically relevant, inscription-backed name attestations, while recording the added distractors and keeping source-object independence explicit. No new decipherment has been verified. Detailed case data and local audit files remain private.
+
 ## Potentially novel contributions — awaiting specialist review
 
 **We have generated plausible candidate readings for real, damaged inscriptions that we have not found stated in the sources examined so far.** These are potentially novel *proposals*, not verified novel discoveries. The prior-publication search is incomplete, especially where the full original commentary or later corpora are unavailable. The searchable transcription alone cannot establish novelty.
