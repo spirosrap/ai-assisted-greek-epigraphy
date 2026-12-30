@@ -1,6 +1,6 @@
 # Attic public rosters: 20 distinct further attempts
 
-Ancient Athenian councillor lists (Agora XV), other civic rosters and imperial ephebic records. Sources link the modern AIO commentary and PHI transcription; image sources where listed are navigable from AIO. The strongest case below checks the original archaeological edition and its layout. A query hit containing a restored name is not independent attestation; a duplicate edition is not another stone. Run `python3 scripts/batch_attic_rosters.py /tmp/greek-epigraphy-corpus/iphi.json`. Counts refer to normalized Attic records, not distinct physical objects. No autopsy, no image licensing claims, no contact.
+Ancient Athenian councillor lists (Agora XV), other civic rosters and imperial ephebic records. Sources link the modern AIO commentary and PHI transcription; image sources where listed are navigable from AIO. The strongest case below checks the original archaeological edition and its layout. A query hit containing a restored name is not independent attestation; a duplicate edition is not another stone. Run `python3 scripts/batch_attic_rosters.py /tmp/greek-epigraphy-corpus/iphi.json`. Counts refer to normalized Attic records, not distinct physical objects. No autopsy or image licensing claims; subsequent source-access follow-ups are documented under AR05.
 
 ## AR01 — Hippothontis roster, missing patronymics (230881)
 
@@ -36,7 +36,15 @@ Original publication and AIO do not offer this supplement. A targeted web search
 
 **Current classification: two plausible, non-exclusive conjectural supplements; no established new reading or historical identification.** Archebios remains a reasonable contextual preference, but Charisios is also chronologically plausible. His [public arbitration service in 325/4](https://www.atticinscriptions.com/inscription/IGII34/35) suggests a birth around 384/3 if the normal age requirement applied, and his Samian council role near 350 is a geographic caution, not an exclusion. The fact that a candidate is known independently does not establish that he occupied line 5; unattested people can have compatible names.
 
-Next useful evidence: a higher-quality photograph with multiple directions of raking light, or an existing squeeze of **EM 12995** (a paper impression of the carved surface that may preserve shallow letter traces, potentially made before further erosion), followed by a direct check of Humphreys's full relevant pages. Until then retain `[.....]ΙΟΣ` in the diplomatic text and list both candidate supplements separately. No correspondence or private images are reproduced here.
+### 30 December 2026 — museum source-access update
+
+The Epigraphic Museum confirmed the object identification (EM 12995 = Agora XV 21) and provided its available archival photograph for study and research. Comparison with Stroud's published plate indicates an apparently distinct photographic view, rather than merely an enlargement of the printed image. The date of the archival exposure is not established.
+
+The preserved ending is consistent with ΙΟΣ, but weathering of the preceding region still prevents identification of diagnostic letter strokes. The five missing positions are an editorial count, not an independently verified physical measurement. The photograph does not distinguish [Ἀρχέβ]ιος from [Χαρίσ]ιος or establish any other supplement. Retain `[.....]ΙΟΣ`; the candidates remain conjectures supported by contextual evidence, not readings or identifications.
+
+The museum indicated that the condition of the inscribed surface prevents making a new squeeze. An in-person study and photography request is possible, subject to authorization and scheduling; no visit is approved or booked. Examination under multiple controlled lighting directions, if permitted, could provide further evidence. The separate inquiry about pre-existing archive material remains pending, as does a full check of the relevant Humphreys pages and notes.
+
+The archival photograph is restricted to research use; reproduction or online publication requires separate permission. No museum image, derivative, or correspondence is reproduced here. This is progress in access to primary evidence, not verification of a novel restoration.
 
 ## AR06 — Antiochis roster, father alternatives (230893)
 

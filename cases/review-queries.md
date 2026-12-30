@@ -1,6 +1,6 @@
 # Narrow questions for specialist review
 
-These are narrow research questions, not claims of new readings. The first two were sent on 22 December 2026; no specialist response has yet been received. The third is deferred pending the modern edition. A database correction and a conjectural supplement are different types of possible contribution. Both can be evaluated without asking a specialist to review the entire project. Source links are public; no permission to reproduce images is implied.
+These are narrow research questions, not claims of new readings. The first two were sent on 22 December 2026; neither specialist confirmation of the reading nor acceptance of the catalogue correction has been established. The third is deferred pending the modern edition. A database correction and a conjectural supplement are different types of possible contribution. Both can be evaluated without asking a specialist to review the entire project. Source links are public; no permission to reproduce images is implied.
 
 ## 1. Copenhagen Inventory of Ancient Associations: potential duplicate record
 
@@ -24,6 +24,8 @@ Stroud's original [Hesperia 41 (1972), pp. 428–430, no. 60](https://www.ascsa.
 Suggested question: Has either [Ἀρχέβ]ιος or [Χαρίσ]ιος been proposed for Agora XV 21, line 5? I found both while comparing the explicitly five-letter lacuna with the Athenian Onomasticon. Are there independent constraints from spacing, chronology, deme quotas or the monument type that make one impossible or more likely? I am not claiming to have read the lost letters.
 
 [Full investigation](batch-attic-rosters.md#ar05--lamptrai-list-exact-five-letter-gap-candidate-230892).
+
+**30 December 2026 evidence status:** the museum provided an archival research photograph, but it does not resolve line 5. A new squeeze is not possible owing to the condition of the stone; authorized in-person examination may be requested. Other archive inquiries remain pending. [Text-only update](batch-attic-rosters.md#30-december-2026--museum-source-access-update).
 
 ## 3. Delphi witness name
 
